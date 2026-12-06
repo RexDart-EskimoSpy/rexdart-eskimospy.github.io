@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Crypt of 100 Kings - The Wardens of Stoneford</title>
+<style>
+@font-face{font-family:'UnifrakturCook';font-weight:700;src:url(fonts/unifrakturcook-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:600;src:url(fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English SC';font-weight:400;src:url(fonts/im-fell-english-sc-latin-400-normal.woff2) format('woff2')}
+body{margin:0;background:#e9d9ae;color:#2b1d10;font-family:'EB Garamond',Georgia,serif}
+header{background:#2a160c;border-bottom:6px double #b8892b;padding:28px 24px 18px;text-align:center}
+h1,h2{font-family:'UnifrakturCook',Georgia,serif;font-weight:700}
+h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.15;color:#f3d58a}
+header p{margin:6px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#f6ebcd}
+main{max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-direction:column;gap:40px}
+section{background:#f6ebcd;border:1px solid #b8892b;outline:3px double #b8892b;outline-offset:4px;padding:24px 28px}
+h2{margin:0 0 18px;font-size:30px;color:#8e1f14;border-bottom:2px solid #b8892b;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:#fbf3da;border:2px solid #b8892b;display:flex;flex-direction:column}
+.card img{display:block;width:100%;height:auto;border-bottom:4px double #b8892b}
+.body{padding:14px 16px 18px}
+h3{margin:0;font-size:24px;color:#1f3a6e}
+.kind{margin:4px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:17px;color:#8e1f14}
+.meta{margin:2px 0 0;font-size:16px}
+.bio{margin:12px 0 0;padding-top:12px;border-top:1px dotted #b8892b;font-size:18px;line-height:1.5}
+.associate{max-width:520px;flex-direction:row}
+.associate img{width:170px;object-fit:cover;align-self:stretch;border:0;border-right:4px double #b8892b}
+.associate h3{font-size:21px}
+.associate .bio{font-size:17px}
+@media (max-width:520px){section{padding:18px 14px}main{padding:28px 14px}.associate{flex-direction:column}.associate img{width:100%;border-right:0;align-self:auto}}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:12px}nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;font-family:'IM Fell English SC',Georgia,serif;font-size:18px;text-decoration:none;color:#f6ebcd;border-bottom:2px solid #1f3a6e}nav a[aria-current]{border-color:#b8892b}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.jump a{display:flex;align-items:center;min-height:44px;padding:0 14px;background:#f6ebcd;border:1px solid #b8892b;color:#8e1f14;text-decoration:none;font-family:'IM Fell English SC',Georgia,serif;font-size:17px}
+.npc{padding:14px 16px 16px}.last{margin:auto 0 0;padding-top:12px;font-size:16px;color:#1f3a6e}
+.home a{text-decoration:none;text-align:center;color:inherit;min-height:90px;justify-content:center}
+.story{max-width:780px;width:100%;box-sizing:border-box;margin:0 auto;font-size:19px;line-height:1.6;overflow-wrap:break-word}
+.story h2{margin-top:36px}.story h2:first-of-type{margin-top:8px}.story h3{margin:26px 0 6px;font-size:23px}
+.story a{color:#1f3a6e}.story ul{padding-left:22px}.story li{margin-bottom:8px}
+.story blockquote{margin:16px 0;padding:6px 18px;background:#fff;border:1px solid #b8892b}.story hr{border:0;border-top:1px dotted #b8892b}
+.when{text-align:center;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#8e1f14;margin:0}
+.chap{max-width:780px;width:100%;margin:0 auto;box-sizing:border-box}.chap h3{margin-bottom:6px}.chap p{font-size:18px;line-height:1.5;margin:8px 0 0}
+a.chap{display:block;text-decoration:none;color:inherit}.chap .kind{margin:0}
+a.chap{box-sizing:border-box;min-width:0}
+.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:520px){.story{font-size:18px}}
+footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-size:15px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>The Wardens of Stoneford</h1>
+<p>Part VI: The Crypt of 100 Kings</p>
+<nav aria-label="Pages"><a href="index.html">Great Hall</a><a href="chronicle.html" aria-current="page">The Chronicle</a><a href="party.html">The Party</a><a href="npcs.html">Persons of Note</a><a href="locations.html">Locations</a><a href="maps.html">Map Room</a><a href="handouts.html">Handouts</a><a href="lore.html">World Lore</a><a href="gods.html">The Gods</a></nav>
+</header>
+<main>
+<p class="when">Late in the Month of Ready’reat</p>
+<div class="jump"><a href="#the-weight-is-yours-now">The Weight Is Yours Now</a><a href="#the-healing-arts">The Healing Arts</a></div>
+<section class="story">
+<h2 id="the-weight-is-yours-now">The Weight Is Yours Now</h2>
+<h3>The Cave Fisher</h3>
+<ul>
+<li>The Wardens are underground in the <strong>Crypt of 100 Kings</strong> and bracing themselves in a corridor leading from the Rotunda to the east.</li>
+<li>Vesper was scouting ahead and just managed to discover and disarm a bladed trap in the corridor.  As he advanced past the trap, he discovered a victim of the blades on the floor — a male orc soldier in <strong>Iuz’s Army</strong>.  A member of Iuz’s tomb raiding party that are probably somewhere in this sacred ruin.</li>
+<li>Before Vesper can get much further, the elvish rogue gets tangled in translucent filament and pulled 5 feet to the ceiling!  Corvus the Imp, who was with Vesper, immediately notifies Dell and the rest of the party, who advance to rescue their friend.</li>
+<li>Corvus also reports that he heard footsteps, at a distance, in the room at the end of the corridor.</li>
+<li>The Party reaches the eastern end of the corridor to find Vesper dangling in the air, and a <strong>cave fisher</strong> hiding in the deep shadows of the ceiling.</li>
+<li>The Wardens quickly gather their wits and get to work.  They attack the filament to free Vesper and chase the man-sized, ghost-white crustacean around ceiling with ranged attacks.  The cave fisher eventually drops Vesper and entangles Frances, who cuts through the filament and frees himself.  Jasper, Brother Jacques, and Topher (in black bear form) continue their relentless attacks.</li>
+<li>Trying to escape, the cave fisher quickly crawls to the closest exit but is grabbed by Frances.  The warrior farmer holds the creature down on the floor and points it in the direction of the next room.  If Corvus heard footsteps ahead, then they would soon meet this cave fisher.  Frances lets it go and the massive crab speeds into the next room and out of sight.</li>
+<li>The clashing noise of this fight could be heard throughout the Crypt complex.  Prior to the fight, there was complete silence.  Even the sound of footsteps could carry a distance.  Now that quiet falls on the underground complex again.  Whoever else is in here, they are now well aware of the Wardens’ arrival.</li>
+<li>One the dead soldier’s body you find:
+<ul>
+<li>Shortsword (mundane)</li>
+<li>14 sp</li>
+<li>Carved bone talisman (personal item and doesn’t appear associated with Iuz)</li>
+<li>Folded parchment.  An unfinished sketch of crypt.  The hasty map shows the Rotunda, part of the southern passage from the Rotunda, and the bladed eastern corridor. ENDS HERE. Annotated at the bottom: <em>“trap — blades — don’t”</em></li>
+<li>Clay token: Iuz spiral symbol.  Likely a calling sign for the Iuz network.</li>
+</ul>
+</li>
+<li>The Wardens assemble a narrative of the Iuz Party at this point.
+<ul>
+<li>Most arrived about a week ago, especially the riders on the warhorses.  Given the brands on the horses and the armor on the dead orc in the corridor, they are soldiers in the Iuz Army.  Infiltrators deep in enemy territory.</li>
+<li>They likely spent several days inspecting the outside of the site and removing rubble from the entrance area.  Then they sent a scout into the Crypt to map out the complex and identify where the unidentified relic might be stashed.</li>
+<li>The scout now lies dead on floor of the corridor.  On one the bone talisman, someone carved “Mace.”  Probably this soldier’s name.</li>
+<li>After Mace didn’t return, the rest of the group gave up waiting and entered.  They traveled through the southern corridor from the Rotunda, based on the footprints.  This meant they went down into the lower floor(s) of the Crypt first.</li>
+<li>After not finding what they were looking for, they returned to the Rotunda and went east through the bladed corridor.  Finding the trap sprung and Mace dead on the floor, someone resets the trap and marks the wall in chalk.  They didn’t want someone sneaking up behind them.</li>
+<li>Based on the footsteps ahead, it appeared to the Wardens that Iuz Party is now straight ahead to the east.  Hopefully, they have not found this mysterious Flannish relic.</li>
+<li>The final mystery of this rival group.  Someone arrived late to the tomb raid — only two days or so before the Wardens.  Someone on a standard riding horse.</li>
+</ul>
+</li>
+<li>The Wardens press east into next room, a massive open chamber of multiple levels.</li>
+</ul>
+<h3>The Stormreader</h3>
+<ul>
+<li>The corridor opens into the largest room in the Crypt — eighty feet east to west, the ceiling rising to 15 feet and then stepping up to 30 feet at the far end where a wide dais dominates. The walls on either side are lined with alcoves, each one holding an armored figure standing at attention. They are not stone effigies. They are the dead — mummified, still wearing the armor and weapons of their service, faces partially visible behind corroded visors. Sixteen of them. Between the alcoves, battle scenes are painted on the walls — Flan warriors against nameless enemies, lightning blazing in every painted sky.</li>
+<li>At the far end, on the raised dais, a figure in ancient plate armor stands at the western edge of a broad stone altar. It is eight feet tall. It is not moving. But it is watching you.</li>
+<li>The Wardens make their way into first section of the room.  A lower-level gallery of these 16 dead warriors.  They are not kings or warlords.  They are esteemed warriors from Flannish history.  The most trusted men and women of the Flannish kings.</li>
+<li>Frances leading the way, the Wardens advance into the room by taking both stone staircases on either side of the gallery (one north-side and one south-side), which both lead up to the upper-level of the room and the large dais to the east.</li>
+<li>Along the way, Topher (still in black bear form) sniffs one of the interred warriors and firmly believes that the warrior slightly moved while standing in the alcove.  Under closer examination, Topher sees no other signs of movement.</li>
+<li>At the upper level, the Wardens see a large stone table on the dais.  On this table is a bronze brazier and a clay jar sealed in wax and the sign of the circle and the lighting bolt.  Behind the table is a stone chair that looks like a throne.  Behind the throne is a stone wall with Flannish decorative carvings.  No scenes or stories in the carvings, just more knotwork and other Flannish designs.</li>
+<li>On the chair-back of the Throne itself is carved the symbol of a circle bisected by a lighting bolt.</li>
+<li>Standing about 10 yards to the north of the throne is the undead sentry, in full Flannish armor, very still, and staring at Frances Smith.</li>
+<li>While the Wardens carefully watch the eight-foot tall wight and the rest of the silent room, Frances gathers fuel and lights the ceremonial brazier which fills the area with a warm light.</li>
+<li>A noise of clatter comes from the gallery where the Wardens entered this chamber.  Then the Wardens see the warriors from the alcoves slowly march up the stairs to each side of the alcove.  Before approaching the dais, these undead Flannish soldiers form a line behind the Wardens and quietly face the dais.  They stand at attention and wait for orders.</li>
+<li>The wight gestures for Frances to approach.</li>
+<li>The wight says:</li>
+</ul>
+<blockquote>
+<p><em>You. The one who smells of old iron. Come forward. I can smell your <strong>brynn-keth</strong>, your bloodline, from here. I have been waiting for it longer than you have been alive.</em></p>
+</blockquote>
+<blockquote>
+<p><em>Your blood is right. Blood alone is not enough — it never was. Tell me one thing you have done in service of others at cost to yourself. Not in service of glory. Not in service of reward. In service of the people who needed you.</em></p>
+</blockquote>
+<ul>
+<li>Frances struggles to understand the intent of this long dead warrior.  He discusses hard work on the farm and helping his family.  As Frances is talking, he senses that his answer is not what the wight is expecting.  Frances begins discussing the danger that Iuz presents the good people of the region, and that he and the Wardens have fought to protect the innocent along the Vallorca River Valley.</li>
+</ul>
+<p>The wight responds:</p>
+<blockquote>
+<p><em>Yes. That is what it sounds like.</em></p>
+</blockquote>
+<ul>
+<li>The piercing glowing eyes of the warrior focus on Frances, and he says:</li>
+</ul>
+<blockquote>
+<p>I must teach you the <strong>Steward’s Oath</strong> and the <strong>Word of Return</strong>.  Repeat after me:</p>
+</blockquote>
+<blockquote>
+<p><em>Ash en toval, brynn ke sorath.</em><br />
+<em>Myn keth en duur, val sorath en duur.</em><br />
+<em>(I am of the earth, born of the ancient line. My blood is freely given, my name is freely spoken).</em></p>
+</blockquote>
+<blockquote>
+<p><em><strong>Drenavar</strong></em> (I have returned).</p>
+</blockquote>
+<ul>
+<li>Frances carefully repeats the Steward’s Oath and the Word of Return with this wight until he has mastered the archaic Flannish words.</li>
+<li>Then the wight says:</li>
+</ul>
+<blockquote>
+<p><em>In the old days the sword and the <strong>stormreader</strong> would name you together. I am the last stormreader and the sword is behind a door you cannot open without three keys.  The Oath, the Word, and the Blood.</em></p>
+</blockquote>
+<blockquote>
+<p><em>I will name you alone and trust that the sword will confirm the truth when you stand before it.</em></p>
+</blockquote>
+<blockquote>
+<p><em>The sword is called <strong>Valdrek.</strong> It was consecrated on this altar before the campaign of the last <strong>Thrommel</strong>. He asked that it be buried with him so that it would be here when you came. He knew you were coming. He did not know when. Neither did I. But here you are.</em></p>
+</blockquote>
+<blockquote>
+<p><em>Take what lies beyond that door. Carry the weight. That is all the Thrommel has ever been asked to do.</em></p>
+</blockquote>
+<ul>
+<li>The wight then turns and walks down the steps of the dais and across the room towards the other undead warriors, still lined up.  They part, making a place for wight to walk through.  The other warriors wait in deference until he passes and then they follow him.  He walks to the nearest alcove, an alcove that was previously empty and untouched, and the wight enters the alcove, turns to face front, and halts into a statue-like form.  The remaining warriors all return to their alcoves to maintain their vigil.</li>
+<li>As silence falls over the chamber again, Frances seems to know the following.  The wight’s name is <strong>Halden</strong> and he was the lieutenant of the last Thrommel.  His task was to stand vigil until the next Thrommel were to appear.  According Halden, the greatsword of the Thrommels, Valdrek, is waiting for Frances somewhere in the Crypt.  The sword is behind a door that requires three keys to open — the Steward’s Oath, the Word of Return, and the blood.</li>
+<li>Before leaving the dais, the Wardens examine the clay container sealed in wax.  After Brother Jacques determines the contents are enchantment magic.  After Topher takes a taste, the party learns that this is a <em><strong>potion of heroism.</strong></em></li>
+</ul>
+<h3>Meeting the Last Thrommel</h3>
+<ul>
+<li>The Wardens push forward into the next room to the east of the chamber with Halden.  Here in the dim light, they find through a door on the north wall a staircase to the surface that is filled with collapsed rubble.  There’s a similar door on the southern wall that has a staircase leading down — deeper into the Crypt.  There is flickering light coming from the bottom of the southern stairs, and Topher (still in black bear form) thinks he hears whispers.</li>
+<li>The eastern wall carries an unbroken carved relief running its full length — a procession of crowned figures in profile, each one individual, each one moving southward toward the descending stairwell. They are portraits, more than a hundred of them, rendered with a patience that borders on obsession: distinct faces, distinct ages, distinct regalia, the oldest near the northern end and the most recently buried approaching the stairs. Six figures distributed across the procession are given more space, more weight, and each carries the same sword at their hip. The last of the six stands near the southern end, his stone less weathered than his neighbors, dressed in plain war-dress with the sword at his hip. Unlike every other figure in the procession, his face is not turned toward the south. He is looking outward — directly at whoever stands before him.</li>
+<li>The six figures with the same greatsword are the Thrommels and the sword is presumably Valdrek. The sixth one at the southern end is the Last Thrommel.</li>
+</ul>
+<h3>Whispers of the Foe</h3>
+<ul>
+<li>By this time, Topher is sniffing down the stairs to the south.  He can smell people, living people.  He starts to creep down the stairs and listen carefully.  He can hear whispering that barely registers above the silence.  The black bear hears:</li>
+</ul>
+<blockquote>
+<p>…we’ve been here for over a week…now we have company…what’s the plan?…<strong>Sila</strong>, stay down behind the sarcophagus…</p>
+</blockquote>
+<ul>
+<li>Topher slowly creeps back up the stairs.  The Wardens choose to backtrack and investigate the southern passageway from the Rotunda.</li>
+</ul>
+<h3>The Descent</h3>
+<ul>
+<li>Passing through the Rotunda, the ghosts in the top of the dome are still there and continue to take no notice of the party.</li>
+<li>The Wardens enter the southern passage and descend down the stone stairs.  At the bottom they reach a room that appears to be a place for cleansing prior to entering a sacred place.</li>
+<li>The room has a shelf on a wall to the west and a stone wash basin standing at the wall to the east.  Above the wash basin is a carved saying in ancient Flan:</li>
+</ul>
+<blockquote>
+<p><em>You have passed among the great dead. Now you descend among the greater. Walk quietly. Carry only clean purpose. Leave everything else at the threshold.</em></p>
+</blockquote>
+<ul>
+<li>The Wardens take fresh water and ritual oil found on the shelf along the western wall and pour them into the basin.  Then they each wash their faces and hands.  For a moment, the Wardens actually feel clean.</li>
+<li>On the western shelf is another object of interest.  A small figurine that matches the statue in the Rotunda.  The clay figurine shows a Flannish man in warrior dress, right arm reaching for the sky with two fingers pointed upward, and a greatsword on his hip.  Frances looks closely at the figure and can still see the fingerprints of the maker.</li>
+<li>The Wardens carry on, heading through a door to the south and down another set of stone stairs.  Along the way, they see notes written in chalk on the wall.  A message from the Iuz Team.</li>
+</ul>
+<blockquote>
+<p><em>Below — water smell, standing water, something in the eastern section. Lost a torch at the base. Did not proceed far. Passage continues south beyond the water.  Water passage unavoidable. Something lives in it. Bypassed along eastern ledge — possible but difficult.</em><br />
+<em>Leave the water alone. Go south. Come back the same way.</em></p>
+</blockquote>
+<h3>The Flooded Room</h3>
+<ul>
+<li>The Wardens continue down the staircase to the bottom and see a large, half-flooded room.  According to their rivals, something lives in the water and guards the room.  Scanning for other ways across, the party takes notice of the “ledge” along the eastern wall — a narrow shelf jutting out from the wall.</li>
+<li>Frances dons River’s Grasp, the magical gloves of swimming and climbing, that he collected under the Weeping Stones and climbs the wall along the ledge.  On the other side, he ties off a rope to aid the rest of the party with the ledge.  Jasper starts to make his way across.  As a trained acrobat, this task is simple.  Maybe too simple, as Jasper slips and nearly falls into the dark, still water below.  Topher (no longer in black bear form) manages to grasp and steady Jasper.  Then the two compatriots make their way across the ledge.</li>
+<li>On the other side is an opening to an antechamber.  Two sets of stairs lead up out of the water onto dry floor.  This space is barely decorated, except for three things — a statue near the water, standing between the two sets of stairs, a carved vault door at the center of the western wall, and more chalk notes on the wall.</li>
+</ul>
+<h3>The Antechamber</h3>
+<ul>
+<li>The statue is made from the same dark stone as the large ancient statue in the Rotunda, but this statue is of a different man.  This statue shows a person stepping towards the vault door on the other side of the room.  He is dressed in modest Flannish war-dress and carries the now familiar greatsword at his hip.  His face is not carved.  It is left blank to represent anyone, that is anyone carrying the <em>brynn-keth,</em> the bloodline.  He is the Thrommel.</li>
+<li>One the back of the statue and on the base is carved the following:</li>
+</ul>
+<blockquote>
+<p><em>You have come through the earth and the water. You carry the right blood and the right name. The weight is yours now. Take it.</em></p>
+</blockquote>
+<ul>
+<li>On the front is a more recent (and hasty) carving.  A message from the last Thrommel to his trusted lieutenant:</li>
+</ul>
+<blockquote>
+<p><em>Halden. Until the next.</em></p>
+</blockquote>
+<ul>
+<li>On the wall to the north are notes, written in chalk, scribbled on blank limestone.</li>
+</ul>
+<blockquote>
+<p><em>Door inscription — three panels.</em><br />
+<em>Upper: the kings lie here in peace, the last holds what was promised.</em><br />
+<em>Middle: blood of the ancient earth, freely given, not taken in war.</em><br />
+<em>Lower: speak the Steward’s Oath — unknown form — name the one you seek. Speak in honesty.</em></p>
+<p><em>Steward’s Oath — NOT in any text. Pre-Oeridian ceremonial? Requires source. Blood confirmed Flan descent — WHOSE? Specific line or any Flan?</em></p>
+<p><em>We know where. Fortunes be damned, we must go back up.</em> [written in someone else’s hand]</p>
+</blockquote>
+<ul>
+<li>The notes are from the Iuz Party.  They came down into this room, found the vault, and then got stuck.  They lacked a complete picture of the three keys — the oath, the word, and the blood.  Up they went to find another way.</li>
+<li>The Wardens now face the vault door, which is decorated by three panels that are aligned vertically.
+<ul>
+<li><em>Upper panel:</em> 100 crowned figures in procession. Last figure: slightly larger, crown unadorned, the greatsword at his hip — facing the door rather than walking in procession.</li>
+<li><em>Middle panel:</em> Figure pressing palm to circular stone, blood visible. Storm above. Figure’s face: blank oval — meant to be filled by whoever stands here.</li>
+<li><em>Lower panel</em>: An inscription carved into the panel.</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><em>One hundred kings and more lie here in peace. The last of the hundred holds what was promised to the living.</em><br />
+<em>Speak the Steward’s Oath and press living blood of the ancient earth to the stone.</em><br />
+<em>Speak the name of the one you seek. The door knows honest purpose from false.</em><br />
+<em>Speak the Word of Return and the way opens. Deceive the stone and the stone will not yield.</em></p>
+</blockquote>
+<ul>
+<li>Frances Smith approaches the vault door and proceeds to recite the Steward’s Oath and the Word of Return (drenavar), just as Halden taught him.  Then he slices his palm with a blade and presses it to a carved circle in the middle panel — just like the man in the carving.  The grinding of stone can be heard and each of the panels retract into the wall, revealing an entrance into the vault.</li>
+</ul>
+<h3>The Vault of the Last King</h3>
+<ul>
+<li>The room exhales — a breath of air so still and dry it seems borrowed from another century. The sanctum is small after everything that came before: thirty feet wide, twenty deep, ceiling pressing close at ten feet. But the walls. Every inch of the walls at eye height is carved with faces — one hundred of them, each different, each crowned, each turned inward. They are not looking at the sarcophagus at the far end. A creature standing at the center of this room would realize: they are looking at you.</li>
+<li>On the dais at the western wall, in a carved rack built into the stone itself, lies a sword. It is not dusty. In a room sealed for three centuries, it is clean and sharp and ready. The pommel stone catches your torchlight and holds it longer than metal should.</li>
+<li>At the western end of the sanctum, raised on a two-step dais, sits the plainest sarcophagus in the entire crypt. No portrait on the lid, no carved regalia, no procession of deeds. Only the ubiquitous symbol — the lightning bolt bisecting the crown-circle — and beneath it a single line of archaic Flan: <em>&quot;He carried the weight. He set it down. He rests.&quot;</em> The lid is sealed with iron pins.</li>
+<li>Frances opens the sarcophagus.  Inside, the last Thrommel lies exactly as he was placed. The sanctum's sealed air has preserved him beyond anything seen in the wall niches above — not mummified, not desiccated, but still and composed, a man of middle years with a weathered face and old scars along his jaw and left temple. He is dressed in plain war-dress, not ceremonial regalia. He was buried as a soldier. His hands are folded over his chest, and beside his right hand the stone is bare — an empty space where a sword might have lain but doesn't. He knew the sword wasn't his to keep.</li>
+<li>Under the dead king’s left hand is a piece of vellum.  A letter intended for the next person called to carry the weight of his people.</li>
+</ul>
+<blockquote>
+<p><em>I do not know your name. I do not know what has brought you to this room. I know only that the door opened for you, which means the earth recognizes your blood. That is enough.</em></p>
+<p><em>What lies on the dais is yours — it was never truly mine. I held it until you came. I am glad the waiting is over. Carry it well. The weight is real but it is not unbearable. I know because I bore it.</em></p>
+<p><em>Written in the forty-first year of my reign, the last year of my life, by my own hand.”</em></p>
+</blockquote>
+<ul>
+<li>While the Wardens take in the unnerving scene in the vault, with the 100 faces all staring at them, Frances approaches the sword on display next to the sarcophagus.  He picks it up and his head rears back, as if a bolt of lightning struck through his spine.  The ancient Flan scabbard, an heirloom from Frances’ father, begins glowing a bright light!</li>
+</ul>
+<h2 id="the-healing-arts">The Healing Arts</h2>
+<h3>Crypt of 100 Kings - the Aftermath</h3>
+<ul>
+<li>The Wardens manage to defeat a treasure hunting party of Iuz, part of an organization called <strong>The</strong> <strong>Seekers.</strong>  They were aware of the legend of the <strong>Crypt of 100 Kings</strong> but did not know what artifacts might be found unground.</li>
+<li>The entire Party of heroes survived the fight, but <strong>Frances Smith</strong>, the farmer/fighter of Stoneford, was still unconscious from his episode in the Vault of Kings.  He picked up the greatsword of the Last <strong>Thrommel</strong> and appeared to break under the sword’s mystical powers.</li>
+<li>Once outside the Crypt, the Wardens were able to retreat to their cart, and the Seekers’ horses.  The land convulsed under their feet.  Hearing rock grate on rock, the Party turned to watch the burial mound of the Crypt corkscrew back down into the ground — standing stones and all — until the ground covered it back over.  The Crypt was once again hidden from all that search to find it.</li>
+<li>All but one Seeker was dead and buried.  Their leader was still alive, but unconscious and in the custody of the Wardens.  The heroes chose not to wake and interrogate <strong>Vrath</strong>, the Orc Captain in the Army of Iuz.  Instead, they secured him and planned to hand him over to the <strong>Bailiff of Morrowick, Gisela Bigge.</strong></li>
+<li>The Wardens get an uninterrupted sleep for the remainder of the night.</li>
+</ul>
+<h3><strong>Frances Smith, Thrommel</strong></h3>
+<ul>
+<li>In the morning, Frances wakes up but still has some injuries.  He shares with the Party that he had a vivid dream that he believed was more of a vision.</li>
+<li>In his dream:
+<ul>
+<li>He found himself a night and on top of the top of the mound over the Crypt of 100 Kings.  The sky was clear and full of stars, and the Menhir (Standing Stones) were upright and unbroken.</li>
+<li>He was not alone.  With him was another man, a serious man who managed to embody the fierceness of a seasoned warrior and a kindness in his eyes that indicated wisdom from a long life.</li>
+<li>Frances did not share much more about this man, but he did share some of what the man told him.  That Frances is the next Thrommel, but a <strong>Thrommel is not a king</strong>.  Frances stressed this point to his fellow heroes.</li>
+<li>Instead, the Thrommel is like the farmer who must turn neglected land into a farm and pastures of abundance.  This requires the hard work of removing the rocks and stones, irrigating water, tilling the soil and adding nutrients, and then ultimately farming.</li>
+<li>They work takes the efforts of many, but it must start with one farmer.  One person to <strong>carry the weight</strong> of clearing the field of obstacles.  Then the people can see the way and work together to produce abundance.</li>
+<li>Frances stresses this point.  A Thrommel is not a ruler, but a servant.  <strong>The Thrommel carries the weight of their people</strong>.</li>
+<li>Frances is also pulled, step-by-step, into light of <strong>Beory</strong>, the Heart of Oerth.</li>
+</ul>
+</li>
+<li>The Wardens are unsure how to absorb this change in their situation.  Some wonder if they are supposed to show fealty to this humble farmer who is their friend or take him at his word — that this mystical crowning is no big deal.  Frances just has a mission…or as Jake and Elwood once declared, he’s “…on a mission from Gaahd.”</li>
+<li>Plus, there’s that sword.  It changed him, and in the process, it seems to come alive in his hands.  It fits his Father’s scabbard, including the iconography.  The Thrommel is of old blood and iron of Flannish People.  The Smith family have been in Furyondy for a very long time.  Then to tour the Crypt of 100 Kings and see the images of Thrommels and that greatsword through the ages.  The dots all connected.  Frances was meant to be there, but what does that mean for the Wardens?</li>
+<li>According to <strong>Halden</strong>, the Flannish Warrior Wight in the Crypt, the sword’s name is <strong>Valdrek</strong>.</li>
+</ul>
+<h3><strong>A New Plan at Dawn</strong></h3>
+<ul>
+<li>The Wardens choose to let all of this business with Frances sit and turned their attention to their next steps.
+<ul>
+<li>Based on the notes collected from The Seekers.  The handler for Vrath’s cell is currently hiding out in <strong>Harrowstead</strong> — to the west-south-west of <strong>Morrowick</strong> and due south of <strong>Brackenford</strong>.</li>
+<li>The handler is named <strong>Brother Halveth</strong>, as you gathered from comparing the notes found on the Seekers, the journal of Sister Sila (the cultist among the team), and Sister Isolde’s journal from Brackenford.</li>
+<li>Brother Halveth is not the leader of The Seekers organization but is more of a middle-manager.  He seems to be in charge of <strong>Cult of Iuz</strong> activities in the Vallorca region.  You also gather from Isolde’s journal that she work’s for Halveth, but sees him more as a rival.</li>
+<li>The Party discusses what to do with the unconscious Vrath and choose to take him to Morrowick for the Bailiff to handle.</li>
+<li><strong>Brother Jacques, the dragonborn cleric of Olidammara,</strong> raises the possibility of returning to the corrupted and defiled <strong>Standing Stone</strong> that the Party found between Stoneford and Morrowick.</li>
+<li>The Wardens also return to their original reason for leaving Stoneford.  To travel to the <strong>City of Willip</strong> and discover what has been happening to the agents of secret society known as the <strong>Iron Circle</strong>.  After the circumstances in Morrowick, the Party has uncovered that in the City of Willip there is a conspiracy called the <strong>Drowned Court</strong>, that the Court has spies along the Vallorca Valley called the Salt Whisperers; that the Salt Whisperers in Morrowick answered to someone named <strong>The Still Eye;</strong> and most importantly, that <strong>Baron Kellan Tervish</strong>, the noble who rules this land, is the leader of the Drowned Court.</li>
+</ul>
+</li>
+<li>The Wardens opt to leave Brother Halveth and Harrowstead for another day.  They instead plan to deliver Vrath to the Bailiff, attempt to heal the Standing Stone to the west, and then proceed to the City Willip to investigate this Drowned Court.</li>
+</ul>
+<h3>The Return to Morrowick</h3>
+<ul>
+<li>The Wardens travel for several hours north and arrive back at the Bailiff’s Office and find her on 24-hour watch duty.  <strong>Gisela Bigge’s</strong> entire Town Watch is decimated with the execution of <strong>Courtney Cambray</strong> and the revelation that the <strong>Krieger siblings</strong> (which composed most of her force) were all corrupt.</li>
+<li>She is holding the fort, while the Town Aldermen choose how best to proceed with the Bailiff’s Office.</li>
+<li>The Warden’s offer to help, but Bigge informs them that the Wardens could only muddy the difficult situation.  Plus, Bigge is certain about letting the Aldermen decide and she will follow their wishes.  She insists that the Wardens are welcome in Morrowick, but letting things cool would be better.</li>
+<li>Then the Wardens inform the Bailiff that they found a group of Iuz Army grave robbers south of town.  That the culprits were raiding the Crypt of 100 Kings, but the Wardens stopped them.</li>
+<li>They share that all of the agents of Iuz were killed, except their leader — the unconscious Orc soldier in their custody.  One of the dead was <strong>Sila, the strange woman</strong> who claimed to be studying Flan history and recently visited Morrowick.</li>
+<li>Gisela Bigge was not thrilled with the news.  The security of Morrowick has been undermined and now <strong>agents of Iuz</strong> are active in the area.  That also doesn’t include the infiltration of the town by spies from some organization called the <strong>Drowned Court</strong>.  She is clearly overwhelmed.</li>
+<li>She reluctantly accepts the prisoner with the hope that she can get the attention of the <strong>Knights of the Hart</strong>.  They might be able to come take Vrath into the custody of the Crown and secure him better.  Morrowick would be a sitting duck for a prison break by an Iuz Team.</li>
+<li>Gisela also takes notice of <strong>Frances’ sword</strong> and begins asking questions about the Crypt and started to dig into the narrative of who was really doing the grave robbing.</li>
+<li>After the awkward conversation started to turn into an interrogation, Frances and the rest of the Wardens relented.  They told her the story of the Thrommels, Valdrek, and what happened to Frances.  Bigge tries to be skeptical, especially after learning that the Crypt has disappeared and can’t be found, but <strong>she can’t help herself but to believe</strong> (I forget who, but someone crushed a persuasion roll during this roleplay).</li>
+<li>The Bailiff lets the Wardens leave, including Frances and his sword, and takes custody of Vrath.  She is inexplicably moved by the words of the Wardens and the presence of some kind of Ancient King.  She feels the pull of Frances.  Gisela Bigge is by-the-book and someone with a strong ethical compass, yet she finds herself breaking the rules over and over for the Wardens.</li>
+</ul>
+<h3>Dangers Grow on the Road</h3>
+<ul>
+<li>Before leaving Morrowick, they pay a visit to <strong>Father Dumont</strong> at the <strong>Temple of Beory</strong>.  They relay the details of their adventure to the entralled cleric.  He is overwhelmed by the sense that Beory is waking, that Oerth itself is waking, and that he will be blessed by living during historical times.  He does not doubt that Frances Smith is the new Thrommel.</li>
+<li>Father Dumont chooses to travel with the Warden to find the <strong>vandalized Standing Stone.</strong></li>
+<li>The Wardens leave The Seekers’ horses with the Bailiff in Morrowick and head west in search of the defiled <strong>Menhir</strong> along the Trade Road to Stoneford.</li>
+<li>The Standing Stone is a half-day’s ride from Morrowick, but the Party pushes to reach the Stone before dusk.  But along the way, the Wardens draw some attention.</li>
+<li>Overhead, <strong>Vesper Stormshadow, the Elvish Rogue and longtime resident of Stoneford</strong>, notices some large birds circling over the Warden’s position.</li>
+<li>The Wardens step off the road and hide in a copse of trees.  Meanwhile Brother Jacques turns <em>invisible</em> and flies to the top of the canopy.  High enough to spy on these birds.</li>
+<li>Jacques discovers that these creatures are not birds, but <strong>monstrosities</strong>.  The <strong>perytons</strong> have raptor-like bodies and wings, but their heads are like some kind of carnivorous stag.</li>
+<li>The perytons wheel off, once the Wardens are out of sight.  But as our heroes resume their march down the Trade Road, the perytons return overhead.</li>
+<li>Sensing an attack, the Wardens spread out and use cover from the trees to their advantage.  Then the perytons begin divebombing the Party from the air.</li>
+<li>The fight is short, but violent.  The Wardens are successful in defeating the hungry monsters, but the perytons took their hunks of flesh in the process.</li>
+<li>Tired and injured, the Wardens carried on towards their objective.</li>
+</ul>
+<h3>The Lost Art of Healing</h3>
+<ul>
+<li>Before sunset, the Wardens manage to reach the solitary <strong>Standing Stone</strong>, sitting in an open field about a quarter mile north of the Vallorca River.</li>
+<li>The Party knows from their previous visit that the <strong>Menhir</strong> has be corrupted by magical wards of Iuz, rendering the Standing Stone as broken and unable to connect — to the larger network of Menhir across Eastern Furyondy or to those gifted enough to see the Menhir for what they are.</li>
+<li>During their last visit, they saw <strong>Aether, the Human Wizard from Willip</strong>, get attacked by the Standing Stone every time he attempted to connect.</li>
+<li>Now with the Warden’s return, <strong>Brother Jacques</strong> had an idea.  He approached the Menhir with Father Dumont.  With Dumont’s support, Brother Jacques threw out his arms and began to pray out loud.  Jacques recited the <strong>ancient prayer of healing</strong> that Father Dumont taught him in the Temple of Beory.  The prayer that Father Dumont used to clear the <strong>Chuul’s</strong> corruption from the Vallorca River.</li>
+</ul>
+<blockquote>
+<p><em>Oth Vael, ah kala vethra,</em><br />
+<em>om toral ha, ve dur toval.</em><br />
+<em>Sael es men-hir. Nir es men-hir.</em><br />
+<em>Vesh kala, dren ki om,</em><br />
+<em>brynn-keth na men-hir sorath,</em><br />
+<em>om toval fenn ki sael.</em><br />
+<em>No men-hir ha! No dur men-hir ha!</em><br />
+<em>Lora kala, lora Vael,</em><br />
+<em>ethran! ethran ki sael!</em><br />
+<em><strong>ETHRAN SAEL! FENN SAEL!</strong></em><br />
+<em><strong>ETHRAN SAEL! FENN SAEL!</strong></em><br />
+<em>Drenavar es toval — sael es drek!</em></p>
+<p><strong>Translated:</strong></p>
+<p><em>Oh Vael, hear this prayer,</em><br />
+<em>hear this affliction now, you who freely give water.</em><br />
+<em>Purity is the river. Life is the river.</em><br />
+<em>Hear this plea, return to this water,</em><br />
+<em>by bloodline and the ancient standing stones,</em><br />
+<em>let this earth flow to purity.</em><br />
+<em>Heal this water now! Freely heal this water now!</em><br />
+<em>Hear again, hear, Vael,</em><br />
+<em>rise! rise to purity!</em><br />
+<em><strong>RISE, PURITY! FLOW, PURITY!</strong></em><br />
+<em><strong>RISE, PURITY! FLOW, PURITY!</strong></em><br />
+<em>The Word of Return is in the earth — purity is made whole!</em></p>
+</blockquote>
+<ul>
+<li>After silence falls again on the empty field with the sun disappearing below the horizon, the vandalism of Iuz is burned away from the surface of the Menhir, leaving the stone pure looking.  Then a shroud of light shimmered over the Stone, visible to all.  The shroud resembled a similar vision that Aether witnessed with Stoneford’s Menhir.  Unfamiliar symbols, Flannish symbols become illuminated over the surface of the Menhir.  Then this shining vision covering the Standing Stone disappears, but the Party can hear a persistent hum.  Like the Menhir of Stoneford, this Stone is alive again!</li>
+<li>Once glance at Father Dumont reveals the tears streaming down his face.  The face of a man who has witnessed something holy and sacred.  That is when each of the Warden realize that they have tears streaming down their cheeks too.</li>
+</ul>
+
+</section>
+
+<div class="jump turn"><a href="chronicle-5.html">← Previous part</a><a href="chronicle.html">All parts</a><a href="chronicle-7.html">Next part →</a></div>
+</main>
+<footer><p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p></footer>
+</body>
+</html>

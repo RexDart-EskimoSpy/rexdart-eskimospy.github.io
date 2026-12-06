@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fog over Brackenford - The Wardens of Stoneford</title>
+<style>
+@font-face{font-family:'UnifrakturCook';font-weight:700;src:url(fonts/unifrakturcook-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:600;src:url(fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English SC';font-weight:400;src:url(fonts/im-fell-english-sc-latin-400-normal.woff2) format('woff2')}
+body{margin:0;background:#e9d9ae;color:#2b1d10;font-family:'EB Garamond',Georgia,serif}
+header{background:#2a160c;border-bottom:6px double #b8892b;padding:28px 24px 18px;text-align:center}
+h1,h2{font-family:'UnifrakturCook',Georgia,serif;font-weight:700}
+h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.15;color:#f3d58a}
+header p{margin:6px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#f6ebcd}
+main{max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-direction:column;gap:40px}
+section{background:#f6ebcd;border:1px solid #b8892b;outline:3px double #b8892b;outline-offset:4px;padding:24px 28px}
+h2{margin:0 0 18px;font-size:30px;color:#8e1f14;border-bottom:2px solid #b8892b;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:#fbf3da;border:2px solid #b8892b;display:flex;flex-direction:column}
+.card img{display:block;width:100%;height:auto;border-bottom:4px double #b8892b}
+.body{padding:14px 16px 18px}
+h3{margin:0;font-size:24px;color:#1f3a6e}
+.kind{margin:4px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:17px;color:#8e1f14}
+.meta{margin:2px 0 0;font-size:16px}
+.bio{margin:12px 0 0;padding-top:12px;border-top:1px dotted #b8892b;font-size:18px;line-height:1.5}
+.associate{max-width:520px;flex-direction:row}
+.associate img{width:170px;object-fit:cover;align-self:stretch;border:0;border-right:4px double #b8892b}
+.associate h3{font-size:21px}
+.associate .bio{font-size:17px}
+@media (max-width:520px){section{padding:18px 14px}main{padding:28px 14px}.associate{flex-direction:column}.associate img{width:100%;border-right:0;align-self:auto}}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:12px}nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;font-family:'IM Fell English SC',Georgia,serif;font-size:18px;text-decoration:none;color:#f6ebcd;border-bottom:2px solid #1f3a6e}nav a[aria-current]{border-color:#b8892b}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.jump a{display:flex;align-items:center;min-height:44px;padding:0 14px;background:#f6ebcd;border:1px solid #b8892b;color:#8e1f14;text-decoration:none;font-family:'IM Fell English SC',Georgia,serif;font-size:17px}
+.npc{padding:14px 16px 16px}.last{margin:auto 0 0;padding-top:12px;font-size:16px;color:#1f3a6e}
+.home a{text-decoration:none;text-align:center;color:inherit;min-height:90px;justify-content:center}
+.story{max-width:780px;width:100%;box-sizing:border-box;margin:0 auto;font-size:19px;line-height:1.6;overflow-wrap:break-word}
+.story h2{margin-top:36px}.story h2:first-of-type{margin-top:8px}.story h3{margin:26px 0 6px;font-size:23px}
+.story a{color:#1f3a6e}.story ul{padding-left:22px}.story li{margin-bottom:8px}
+.story blockquote{margin:16px 0;padding:6px 18px;background:#fff;border:1px solid #b8892b}.story hr{border:0;border-top:1px dotted #b8892b}
+.when{text-align:center;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#8e1f14;margin:0}
+.chap{max-width:780px;width:100%;margin:0 auto;box-sizing:border-box}.chap h3{margin-bottom:6px}.chap p{font-size:18px;line-height:1.5;margin:8px 0 0}
+a.chap{display:block;text-decoration:none;color:inherit}.chap .kind{margin:0}
+a.chap{box-sizing:border-box;min-width:0}
+.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:520px){.story{font-size:18px}}
+footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-size:15px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>The Wardens of Stoneford</h1>
+<p>Part III: The Fog over Brackenford</p>
+<nav aria-label="Pages"><a href="index.html">Great Hall</a><a href="chronicle.html" aria-current="page">The Chronicle</a><a href="party.html">The Party</a><a href="npcs.html">Persons of Note</a><a href="locations.html">Locations</a><a href="maps.html">Map Room</a><a href="handouts.html">Handouts</a><a href="lore.html">World Lore</a><a href="gods.html">The Gods</a></nav>
+</header>
+<main>
+<p class="when">Mid-Month of Patchwall</p>
+<div class="jump"><a href="#the-road-to-brackenford">The Road to Brackenford</a><a href="#a-village-gone-quiet">A Village Gone Quiet</a><a href="#the-night-of-black-robes">The Night of Black Robes</a><a href="#beneath-the-mound">Beneath the Mound</a></div>
+<section class="story">
+<h2 id="the-road-to-brackenford">The Road to Brackenford</h2>
+<h3>A Knight on the Road</h3>
+<p>The Wardens move on to Brackenford to catch up with Davin, Torvald, and Brother Clarke.  Along the way, they run into a Knight of the Hart along the road.  The Knight is heading from Chendl to Willip, to check in on disturbing news from that coastal city.  He also shares that the public is getting restless and fearful in Chendl — as public distrubances increase.  People are scared of an invasion from the Iuz Empire.  He also asks about rumors of a group called the Iron Circle.  The Wardens mention nothing about the Black Rider, but the name Iron Circle seemed to coincide with some things the Black Rider said.</p>
+<h3>The Crooked Oar Inn</h3>
+<p>Arriving a Brackenford, the Wardens check in at the Crooked Oar Inn, where they find Torvald and Davin.  Brother Clarke already left Brackenford for points west.  The Party breaks the news to Davin that they couldn’t find the Black Rider and Davin’s last weapons cache was now gone for good.  Heartbroken, Davin is invited by Torvald to join him in future merchant ventures.  They plan to leave town the next morning.</p>
+<h2 id="a-village-gone-quiet">A Village Gone Quiet</h2>
+<h3>Brother Orlan’s Letter and the Shadows in the Fog</h3>
+<p>The Wardens have another reason to be in Brackenford.  Brother Aldred in Stoneford received a cryptic but concerning letter from Brother Orlan of Brackenford.  Both are part of the Order of St. Cuthbert of the Cudgel.  It’s late in the day, so the Party waits to see Orlan the next day.  During the night, the Wardens have terrible dreams.  Vesper wakes up and sees dark figures moving through thick fog through his window.  He ultimately wakes the Party up to investigate.  They attempt to locate and follow the shadowy figures, but run into Ser Dathen Haelwick, the retired knight and watchmen of the village.  He is far from friendly and tells them to go back to the Inn.  They tell him about the shadowy figures, and he says he’ll look into it.</p>
+<h3>Brother Orlan’s Warning</h3>
+<p>The next day, the Wardens visit Brother Orlan.  He shares that he’s been experiencing fuzzy thoughts and that he can no longer trust the villagers.  They are behaving weirdly and are avoiding church services.  This is a stark contrast from the bustling village and the friendliness of the people the Wardens have met.  After further investigation, the Party does find evidence of trouble in the church.  First, the candles keep burning down, despite no church services for more than a month.  Second, the Party found symbols of Iuz carved into the underside of the Altar Table — emanating enchantment magic.</p>
+<h3>The Elder’s Denial</h3>
+<p>Next the Party visits the Elder Mortwyn, the leader of the village.  She shares that everything seems fine in the town and that Brother Orlan is being too sensitive.  She seems to have no good explanation for why the villagers no longer go to church.  She also shares that a visitor arrived in Brackenford over a month ago.  Her name is Isolde, and she has been helping to care of the Widow Gorman, whose home is on the edge of town.</p>
+<h3>The Widow Gorman’s Cottage</h3>
+<p>The Wardens make their way to the Widow Gorman’s home, running into Ser Haelwick along the way.  The old knight seems to have no recollection of seeing them the night before.  At the Widow’s home, the place seems empty.  They find the Widow Gorman in a comatose state in bed.  Isolde is nowhere to be found, except for a crimson robe that matches the description of Isolde.</p>
+<h3>The Cursed Doll</h3>
+<p>After some investigation, including detecting for magic, the Wardens find the root cellar under the floorboards of the Widow’s room.  In the root cellar, the find a cunning work - a doll intended for applying curses to someone.  When the Party removes the doll from the residence, the Widow Gorman wakes up confused.  The Wardens settle her down, but not before Ser Haelwick arrives to learn what the Wardens are up to.</p>
+<h3>Ser Haelwick’s Suspicions</h3>
+<p>Some of the Wardens scatter and hide, while Brother Jacques disguises himself as an itinerant healer here to help the Widow.  Confused by this, Haelwick takes Jacques to see Elder Mortwyn and sort things out.  Haelwick also calls for a guard to be stationed at the Widow’s home.  The rest of the Wardens make their way down the street, following Jacques and Haelwick.  Haelwick tells Jacques to stay still, while he talks to the rest of the Wardens.  At this, Jacques sneaks off to ward Brother Orlan that things are not right in this town.</p>
+<p>After a conversation with Elder Mortwyn, Ser Haelwick, and Brother Orlan, the Wardens are released — but they are told to stay indoors after dark.</p>
+<h2 id="the-night-of-black-robes">The Night of Black Robes</h2>
+<h3>Ambush in the Fog</h3>
+<p>That night, the Wardens stay up and plan to investigate the town at night.  They suspect that people are going into the church at night a doing bad things.  After midnight, the fog returns and so do the shadowy figures.  The figures resemble the black cloaks that the Party has seen hanging in homes of people they’ve visited.  They venture out into the fog and attempt to move stealthily behind building.  Unfortunately, they run into villagers in black robes lying in wait to ambush the Wardens.  A fight breaks out in the yards of several villagers, and then Ser Haelwick shows up.  The Wardens manage to defeat these cultists by killing two and rendering the rest unconscious.  The Party drags everyone into the empty Inn to sleep off their unconscious states.</p>
+<h3>Tracks to the Flannish Mound</h3>
+<p>The Wardens then follow fresh tracks through the fog to the south of town and then through a large copse of trees and into a field to the west.  The Wardens carefully follow these tracks and arrive a Flannish ruin.  Outside are villager cultists standing guard, while a half-dozen of them march back to the village.  The Wardens let that group go and focus on disabling the cultists standing guard to the ruin.  The ruin itself is a large mound with the stone door leading to the inside.  On top of the mound is evidence of damaged rocks that were once decoration.</p>
+<h2 id="beneath-the-mound">Beneath the Mound</h2>
+<h3>Graffiti and a Riddle in Abyssal</h3>
+<p>After defeating the minion cultist guards, the Wardens enter the ruin.  First they find graffiti of Iuz descrating the sacred Flan images on the walls.  Then they have to face a riddle in abyssal to open the door.  After succeeding at opening the door, the Wardens fight and kill two guards inside.  They proceed to investigate the ruin by entering every hallway and room.  In the process they found a robe room, where cult ceremonial objects are found.  Outside of the robe room is a basin filled with water tainted by blood, herbs, and oils.  Touching the tainted water causes a numbness and tingling.  Aether also took a necklace from one of the cultists.  The necklace has a pendent of the spiral symbol of Iuz.  While wearing the necklace, Aether begins hearing whispers in his head — unintelligible abyssal.</p>
+<h3>The Shadow Demon</h3>
+<p>They progress through the ruin and find a partially flooded room and are attacked by a Shadow Demon.  A formidable foe, the Wardens struggle to defeat this guardian demon.  After some retreats and experimentation, the Wardens finally devise the plan of attack.  This works, and the Wardens vanquish the Shadow Demon back to the Abyss.  They proceed to the final room in the ruin, the chamber where the cultists are conducting a ceremony.</p>
+<h3>Isolde’s Ceremony</h3>
+<p>In the room is Isolde, a rising star in the Cult of Iuz.  She is young, beautiful, dark haired, and pale.  With her are four senior cultists from the village, including Elder Mortwyn and Tollan Redcap, the propriator of the Crooked Oar Inn and Tavern.  The Wardens are seriously wounded and low on resources, when the fight breaks out.  During the fight, Isolde moves about the room taunt the Party with words of Iuz.  As the Warden start to get the upper hand in the battle, Isolde pulls back and drops a fireball on the Party and her fellow cultists.  The cultists die, Frances and Jacques are rendered unconscious and on death’s bed.  Aether escapes to leave the ruin and hide in the copse of trees near town.  At this point Isolde wispers something to the unconscious Wardens and leaves the ruin for good, now that her ritual has been disrupted.  Aether watches Isolde calmly return to town.  He then returns to the ruins to help his friends.</p>
+<h3>The Smoke over Brackenford</h3>
+<p>Finding treasure in the ceremony room, Aether also finds 2 healing potions.  He restores the party to consciousness and leads them out of the ruins.  Walking back to the trees near town, they can now see smoke rising into the air from town.  Too injured and weak, the Wardens hide and take a long rest.  When they wake the next day, they find Brackenford no more.</p>
+<h3>The Ashes of St. Cuthbert’s</h3>
+<p>The smoke was from the Church of St Cuthbert, which had been raised to the ground by fire.  Investigating the structure, they find the burned remains of a chained human — Brother Orlan.  Brother Jacques enlists the Wardens to provide a proper burial in consecrated ground.  Afterwards, the Wardens investigate the town and its dwellings.  The unconscious cultists left in the Crooked Oar Inn had been murdered and the rest of the village was empty.  No one.  Isolde left and apparently took a group of cultists with her.  Widow Gorman was also missing.</p>
+<p>Unclear where Isolde went, the Wardens decide to return to Stoneford to make sure the town is safe from the Cult of Iuz.</p>
+
+</section>
+
+<div class="jump turn"><a href="chronicle-2.html">← Previous part</a><a href="chronicle.html">All parts</a><a href="chronicle-4.html">Next part →</a></div>
+</main>
+<footer><p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p></footer>
+</body>
+</html>

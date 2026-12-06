@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Poisoned River - The Wardens of Stoneford</title>
+<style>
+@font-face{font-family:'UnifrakturCook';font-weight:700;src:url(fonts/unifrakturcook-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:600;src:url(fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English SC';font-weight:400;src:url(fonts/im-fell-english-sc-latin-400-normal.woff2) format('woff2')}
+body{margin:0;background:#e9d9ae;color:#2b1d10;font-family:'EB Garamond',Georgia,serif}
+header{background:#2a160c;border-bottom:6px double #b8892b;padding:28px 24px 18px;text-align:center}
+h1,h2{font-family:'UnifrakturCook',Georgia,serif;font-weight:700}
+h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.15;color:#f3d58a}
+header p{margin:6px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#f6ebcd}
+main{max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-direction:column;gap:40px}
+section{background:#f6ebcd;border:1px solid #b8892b;outline:3px double #b8892b;outline-offset:4px;padding:24px 28px}
+h2{margin:0 0 18px;font-size:30px;color:#8e1f14;border-bottom:2px solid #b8892b;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:#fbf3da;border:2px solid #b8892b;display:flex;flex-direction:column}
+.card img{display:block;width:100%;height:auto;border-bottom:4px double #b8892b}
+.body{padding:14px 16px 18px}
+h3{margin:0;font-size:24px;color:#1f3a6e}
+.kind{margin:4px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:17px;color:#8e1f14}
+.meta{margin:2px 0 0;font-size:16px}
+.bio{margin:12px 0 0;padding-top:12px;border-top:1px dotted #b8892b;font-size:18px;line-height:1.5}
+.associate{max-width:520px;flex-direction:row}
+.associate img{width:170px;object-fit:cover;align-self:stretch;border:0;border-right:4px double #b8892b}
+.associate h3{font-size:21px}
+.associate .bio{font-size:17px}
+@media (max-width:520px){section{padding:18px 14px}main{padding:28px 14px}.associate{flex-direction:column}.associate img{width:100%;border-right:0;align-self:auto}}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:12px}nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;font-family:'IM Fell English SC',Georgia,serif;font-size:18px;text-decoration:none;color:#f6ebcd;border-bottom:2px solid #1f3a6e}nav a[aria-current]{border-color:#b8892b}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.jump a{display:flex;align-items:center;min-height:44px;padding:0 14px;background:#f6ebcd;border:1px solid #b8892b;color:#8e1f14;text-decoration:none;font-family:'IM Fell English SC',Georgia,serif;font-size:17px}
+.npc{padding:14px 16px 16px}.last{margin:auto 0 0;padding-top:12px;font-size:16px;color:#1f3a6e}
+.home a{text-decoration:none;text-align:center;color:inherit;min-height:90px;justify-content:center}
+.story{max-width:780px;width:100%;box-sizing:border-box;margin:0 auto;font-size:19px;line-height:1.6;overflow-wrap:break-word}
+.story h2{margin-top:36px}.story h2:first-of-type{margin-top:8px}.story h3{margin:26px 0 6px;font-size:23px}
+.story a{color:#1f3a6e}.story ul{padding-left:22px}.story li{margin-bottom:8px}
+.story blockquote{margin:16px 0;padding:6px 18px;background:#fff;border:1px solid #b8892b}.story hr{border:0;border-top:1px dotted #b8892b}
+.when{text-align:center;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#8e1f14;margin:0}
+.chap{max-width:780px;width:100%;margin:0 auto;box-sizing:border-box}.chap h3{margin-bottom:6px}.chap p{font-size:18px;line-height:1.5;margin:8px 0 0}
+a.chap{display:block;text-decoration:none;color:inherit}.chap .kind{margin:0}
+a.chap{box-sizing:border-box;min-width:0}
+.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:520px){.story{font-size:18px}}
+footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-size:15px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>The Wardens of Stoneford</h1>
+<p>Part V: The Poisoned River</p>
+<nav aria-label="Pages"><a href="index.html">Great Hall</a><a href="chronicle.html" aria-current="page">The Chronicle</a><a href="party.html">The Party</a><a href="npcs.html">Persons of Note</a><a href="locations.html">Locations</a><a href="maps.html">Map Room</a><a href="handouts.html">Handouts</a><a href="lore.html">World Lore</a><a href="gods.html">The Gods</a></nav>
+</header>
+<main>
+<p class="when">Late in the Month of Ready’reat</p>
+<div class="jump"><a href="#the-road-to-morrowick">The Road to Morrowick</a><a href="#day-one-in-morrowick">Day One in Morrowick</a><a href="#the-drowned-court-s-servants">The Drowned Court’s Servants</a></div>
+<section class="story">
+<h2 id="the-road-to-morrowick">The Road to Morrowick</h2>
+<h3>First Day’s Travel</h3>
+<ul>
+<li>The Wardens spent the morning in Stoneford, preparing for their trip to Willip.  The immediate goal was to reach <strong>Morrowick</strong>.</li>
+<li>In addition, the Warden’s found a rumor in Isolde’s journal about a ruin south of Morrowick called the <strong>Crypt of 100 Kings</strong>.</li>
+<li>From <strong>Isolde’s Journal:</strong></li>
+</ul>
+<blockquote>
+<p>Brother Halveth believes a ruin called the Crypt of 100 Kings contains something useful. The peasants refuse to approach it after dark. They speak of lights beneath the hill and voices in the standing stones.”</p>
+</blockquote>
+<ul>
+<li>The Wardens set off on the trade road to the east along the Vallorca. The trip starts out easy, as the party has great travel weather.</li>
+<li>Along the road, the Wardens meet the <strong>Frankl family</strong>, stranded on the side of the road.  Migrating east from <strong>Dunnmere</strong>.  They had to ditch their cart near Brackenford, when the wheel broke off.</li>
+<li>Herbert Frankl explains that he, his wife, and two small children are looking for a new life by moving closer to Willip.  As a laborer, work had dried up in Dunnmere, and they were struggling to make ends meet.</li>
+<li>The Frankls:  Herbert (Father), Irena (Mother), Cassie (Daughter), and Johnny (Son).</li>
+<li>Aether befriends Herbert and learns that the Frankl know who the Wardens are.  The story of removing <strong>Syfka’s Curse</strong> from Stoneford is now spreading to other villages along the Vallorca.</li>
+<li>The Wardens invite the family to ride their wagon as far as Morrowick.  Aether also provides water…and shares his familar Spider (name?) to the children to play with.</li>
+<li>Resuming their travel, the Wardens have a smooth march until the sun starts to set.</li>
+<li>Along the way, the party continues to see a higher-than-normal amount of traffic on the road.  In addition to traders and religious pilgrims, there are people and families migrating - desperate for opportunities.</li>
+</ul>
+<h3>The Pillager Ambush</h3>
+<ul>
+<li>As evening sets in, the Wardens are ambushed by a riot of <strong>pillaging human men</strong>.  Looking like former soldiers, these thugs attack with wild abandon, wanting the Wardens’ supplies.  The men do not respond to the warnings of our heroes, and attack with wild, bloodshot eyes.</li>
+<li>The fight is intense as the pillagers try to force their way against the Warden’s significant magical abilities.  In the midst of the fray, Topher wildshaped into a bear, but was furiously attacked.  For a brief moment Topher was knocked unconscious.  Fortunately, he was revived before his wounds nearly killed him.</li>
+<li>The Wardens ultimately defeat the pillager and take their valuables.
+<ul>
+<li>50 GP in total</li>
+<li>4 gemstones (coral colored) - 10 GP each</li>
+</ul>
+</li>
+<li>After a nighttime rest, the Wardens resume their travel to Morrowick before dawn.</li>
+</ul>
+<h3>The Standing Stone</h3>
+<ul>
+<li>Later in the day, Aether feels a pull to the north, off the road.  After pushing through a copse of trees, the Wardens find an open field and a <strong>Standing Stone</strong>, similar to the one in Stoneford.</li>
+<li>Aether approaches and hears the familiar hum, but it sounds a little different.  The hum briefly cuts in and out and has a slight static sound.  No one else in the party can hear this.</li>
+<li>He drops to his knees and opens himself up to communicating with the mysterious higher power, but the volume of the hum immediately blasts in his head.  Aether seizes up up pain and falls over on the ground before breaking contact.  In the process he suffers psychic damage.</li>
+<li>He will try to connect with the entity of the Standing Stones two more times, suffering the same result, before giving up.</li>
+<li>In the process, Jasper notices markings at the base of the Standing Stone.  Someone had scratched the <strong>spiral symbols of Iuz</strong> into the stone.</li>
+<li>Attempts were made by various members of the party to scrape the symbols or magically remove the symbols, but nothing worked.  The symbols seem to be magically bound to the Standing Stone and are protected.</li>
+<li>In fact, Dell tries to scrape the stone surface with a spear and can’t even scratch the surface.  The stone’s integrity is too hard for common tools.</li>
+<li>In the end, the Wardens determine that agents of Iuz have performed some ritual on the Standing Stone to corrupt it.  The Stone must be reconsecrated, but the Wardens don’t have enough information on how.</li>
+<li>Aether puts on the <strong>Necklace of Iuz</strong> and listens.  He hears the familiar whispers in abyssal, and then the sinister voice comes through.  In abyssal, the voice says, “Don’t worry about this.  Keep going.  Your prize awaits you.”  The voice leaves with a chuckle.</li>
+<li>Dell takes an etching of the spiral symbols for future research.  He does confirm that while these are the same Iuz spirals they have seen elsewhere, they do not look to be created by the same hands.</li>
+</ul>
+<h3>Arrival in Morrowick</h3>
+<ul>
+<li>The Wardens arrive at Morrowick in the evening.</li>
+<li>Upon entering town, the party notices two things.</li>
+<li>One, the gate to riverbank is half-closed and there is a <strong>hand painted wooden sign</strong> that says, <em>&quot;No fishing. By order of the Bailiff.&quot;</em></li>
+<li>Two, the guards at the town entrance stare at the Wardens, but do not stop them or ask questions.  The guards seem to particularly eye the Warden’s wagon.</li>
+<li>The Wardens proceed immediately to the <strong>Temple of Beory</strong> (nature, hearth, home) in town.  They are hoping to find help for the Frankl Family before getting rooms.</li>
+<li>At the Temple, they loudly knock on the door.  Eventually, they hear someone removing chains and unlocking several locks before opening the door.</li>
+<li><strong>Father Gray Dumont</strong> pokes his head out and seems frustrated by this intrusion.  He also looks exhausted.  Father Dumont tells the party that he can’t help tonight.  There’s an inn next door that can serve them and the Frankls.  He refuses to answer questions but concedes that he will be either at the church or the riverbank tomorrow.</li>
+<li>Bothered by this uncharitable exchange, the Wardens take the Frankls to the <strong>Minotaur and the Labyrinth</strong>, an inn and tavern known to welcome travelers.</li>
+</ul>
+<h3>The Minotaur and the Labyrinth Inn &amp; Tavern</h3>
+<ul>
+<li>At the Labyrinth, they order drinks and speak with <strong>Brook Custer</strong>, the innkeep.  They learn that the <strong>Bailiff (Gisela Bigge)</strong> closed the river to fishing three days ago.  The river appears to be corrupted by something — the water smells and has a cloudy appearance.  Fish are also dying with corpses washing ashore.  Many of them appear to be fed on.  Then yesterday, a local fishman named <strong>Birch De Challon</strong> disappeared — believed to be fishing despite the Bailiff’s orders.</li>
+<li>The Wardens speak with <strong>Friderich Zimmermann</strong>, a laborer at the <strong>Godart Shoemaker</strong>.  He shares that Father Dumont has been down at the river for days, praying and looking for a cure for the river.</li>
+<li>People to speak with who might have more information include Father Dumont and Bailiff Bigge.</li>
+<li>The Wardens ask about the <strong>Crypt of 100 Kings</strong> and are basically told that it’s a local legend.  No one know where it is or if it really exists.</li>
+<li>For further research, the learn that the <strong>Bailiff’s Office</strong> and <strong>Konig’s School</strong> have records and books that might hold information.  Not mentioned, but the Temple of Beory would also have books and records.</li>
+<li>Jacques looks through the inn’s register, sitting on the bar.  He looks for <strong>Isolde’s</strong> name but doesn’t find it.</li>
+<li>Vesper learns about the following markets, stores, and artisans — <strong>The Opulent Poultry Market</strong>, the <strong>Honored Seed Market,</strong> the <strong>Illuminated Bread Market</strong>, <strong>Siedel’s General Store</strong>, and <strong>Weapons-Tools Store</strong>.</li>
+<li>The Wardens bid good evening and settle into their room, while the Frankls take the other available room.  It’s tight and cozy, but Wardens get a good night’s rest.</li>
+</ul>
+<h2 id="day-one-in-morrowick">Day One in Morrowick</h2>
+<h3>Morning at the Labyrinth</h3>
+<ul>
+<li>The Wardens wake up in the morning after full night’s sleep in <strong>The Minotaur and the Labyrinth Inn</strong>.  But not everyone had a restful sleep.</li>
+<li>Dell shared a dream that he had, which he believed to be a premonition from his “Queen.”  In the dream, he was back in Stoneford with the Raven Queen at his side.  She shows him the scene of two of the Crown’s grain wagons were ablaze and people were rushing to form a fire brigade to put it out.</li>
+<li>Next the dream flashes to a later point in time.  The village is gathered outside the Goat and Gallows, as Captain Eric Vale addresses the crowd.  Vale announces the guilt of the young couple at the gallows, Garrick and Elswyth Harl.  The Harls were the couple from Brackenford, who have relocated to Stoneford, and Aether suspected that the couple were part of the Cult of Iuz.  Dell understands that after the fire, Vale began an investigation.  The villagers, through Ser Harwin, rounded up the troublemakers from Brackenford and handed them over to Captain Vale.</li>
+<li>The Harls are promptly executed by hanging, and all the villagers quietly disperse.  If true, this would be the first execution in Stoneford in memory.  At this point, Dell’s Queen shares the Harls’ deaths came too soon.  They were not ready for judgement.  Dell suspects that the Harls were wrongly accused.</li>
+<li>Frances then shares his troubling dream.  He is standing on the aftermath of a great battlefield with corpses of men and horses dotting the land.  All the color is drained from the scene, except for the dried blood slaked across Frances’ armor and weapon.  He is wearing armor of a soldier, but he does not recognize the regalia or the banner under which he rode.  The banner has a storm-grey field with the black symbol of a circle bisected by a lightning bolt.  In his hands is an unfamiliar greatsword.  Above him a storm swirls and rages, spreading out across the dark sky.  The only other living creature on battlefield is a crow, perched about 50 feet away.  The crow stares at Frances.</li>
+<li>With these omens, the Wardens set out into Morrowick for the day.</li>
+<li>In the common room of the Labyrinth, the Wardens find the <strong>Frankl</strong> Family eating breakfast.  Herbert Frankl is in tears thanking Brother Jacques for the charity of the Warden and informs the Wardens that they are going to remain here in Morrowick.  Before saying goodbye, Dell sketches a picture of the Frankl children and Aether’s spider for the kids to have.</li>
+<li>After making quick conversation with the innkeep, <strong>Brook Custer</strong>, the party heads to one of Morrowick’s open air markets.</li>
+</ul>
+<h3>The Honored Seed Market</h3>
+<ul>
+<li>The town is awake and bustling by the time the Wardens are crossing town.  They reach the Honored Seed Market and do some shopping, along with gathering rumors.</li>
+<li>While gearing up on tools, supplies, herbs, and a few potions of healing, the Wardens learn that:
+<ul>
+<li>The apparent corruption of river has been building for weeks until the Bailiff was forced to take action a few days ago.</li>
+<li>There was an <strong>earthquake</strong> a couple of months ago, that damage some local buildings.</li>
+<li>Morrowick has a thriving ore trading business, which benefits from mining concerns to the northeast and to the south of town.</li>
+<li>The local merchants remark about how full the town is with visitors, but they seem unaware of talk of impending war, cults, or possible grain levies by <strong>King Belvoir IV.</strong></li>
+</ul>
+</li>
+</ul>
+<h3>Konig’s School</h3>
+<ul>
+<li>The Wardens head on to the Konig’s School.  The school sits on the eastern part of town on a comfortable piece of land.  While the school is not gated, it’s also not really part of the larger community.  The school serves as a preparatory school for the children of the wealthy and petty nobles from around the Vallorca River Valley.</li>
+<li>The party walks in the front door, and after a few minutes, are greeted by a teacher.  Apparently, class was in session.  The teacher, <strong>Hermann Ponty</strong>, chats with the Wardens and ultimately agrees to show them the school’s library.</li>
+<li>The library was not large but packed with shelves of books and documents — mostly historical.  The Wardens scour the entire library looking for any pieces of information to help their cause.</li>
+<li>They find four documents of interest (<a href="handouts.html#flan">read them in the Handouts</a>):
+<ul>
+<li><em>The Flan Before Contact: A History of Pre-Oeridian Settlement in the Central Flanaesse</em></li>
+<li><em>Notes Toward a Unified Theory of Standing Stone Function in the Vallorca Watershed</em></li>
+<li><em>On the Enemies of the Flan: Iuz and the Corruption of Sacred Sites</em></li>
+<li><em>Untitled Fragment — On the Charge of the Sleepers</em></li>
+</ul>
+</li>
+<li>After a couple of hours in the library, the Wardens bid goodbye to Hermann Ponty, who shares that he needs to return to the classroom now.</li>
+</ul>
+<h3>Visit with Father Dumont</h3>
+<ul>
+<li>Midday, the Wardens walk down to the riverbank to speak with <strong>Father Gray Dumont</strong>.  Topher sent his owl to the river to check on the priest, and the owl returned word that Dumont was down at the river praying.  Along the way, Brother Jacques purchases a liverwurst sandwich to bring nourishment to the exhausted priest.</li>
+<li>The party finds Dumont on his hands and knees in the river, pushing his hands down into the mud.  He is strenuously uttering prayers to the sky and to the earth.  The Wardens convince him to pause and have something to eat.  Dumont agrees.</li>
+<li>After apologizing for his behavior the previous night, the racked priest shared that he’s been down here for days — seeking a connection to the divine to heal the river.  Nothing seems to work.  At first, he prayed to Beory, and when nothing happened, he started reaching for older prayers of the peoples who lived in these lands.  Nothing seems to be working.</li>
+<li>The river itself smells of a deep rot.  Greater than the stench of the rotting corpses of fish lining the shore.  The corruption smells unnatural — especially to the sensitive nose of Topher’s wolf form.  The smell and the clouded river get worse as your travel upstream to the west.</li>
+<li>Father Dumont informs the Wardens, that he suspects that the source could be an <strong>old ruined Flannish bridge</strong> west of town.  He shared this with Bailiff Bigge, who committed to send one of her guards to investigate.  He didn’t have an update from the Bailiff.</li>
+<li>Dell studies Father Dumont’s mood, tone, words, and body language and determines that the old priest is earnest and probably trustworthy.  Despite the incident at the church the previous night, Father Dumont seems to be trying his best to help his community.</li>
+<li>The Wardens ask about the Standing Stones.  Father Dumont calls them the “<strong>menhir</strong>” and says that there are records with information back at the Temple of Beory.  That evening, he would be willing to show the party.</li>
+<li>Our heroes tell Father Dumont that they will visit the Bailiff and get an update.  The Wardens also share that they fix these kinds of situations.  It’s what they’re about.  They would help Morrowick resolve this problem!</li>
+<li>The Wardens leave Father Dumont at the river and head up to the Bailiff’s Office.  Along the way they pass two guards posted at the entrance to town.  They look bored and watch the Wardens pass by without saying a word.</li>
+</ul>
+<h3>Bailiff Bigge</h3>
+<ul>
+<li>The party finds <strong>Bailiff Gisela Bigge</strong> behind a desk in the main office.  The building itself is small. Just a couple of rooms and a holding cell.  She warmly greets the Wardens.  Another guard named <strong>Courtney</strong> is present but heads out when the Wardens arrive.</li>
+<li>The Wardens share that they were talking with Father Dumont and ask about whether the Bailiff sent a guard to investigate the old Flan bridge west of town.  She confirms, but the search didn’t yield much information.</li>
+<li>She mentions that <strong>Cambray</strong> (the guard) returned saying that she did locate <strong>Birch de Challon’s</strong> fishing boat.  There were no personal items in the beached boat, but the hull had gashes in the wood from large claws.</li>
+<li>As for the bridge, Cambray mentioned that the stench upriver didn’t seem to smell as bad as right here in Morrowick.  She found no other evidence of Birch the fisherman around the bridge.</li>
+<li>The Wardens update Bailiff Bigge on the situation in Stoneford and the <strong>King’s Grain Convoy</strong>.  She hadn’t heard news about the Crown levying grain but finds the news concerning for Morrowick.  She doesn’t think the town is in a position to supply the Crown’s forces at the moment.</li>
+<li>The party asks Bigge about people passing through town.  The Bailiff takes a moment to share a familiar story.  The town is now often full of strangers from all over.  She tries to keep track of most visitors in Morrowick, but she simply can’t keep up.  They ask her if anyone unusual has come through, and Bigge pauses.</li>
+<li>The Bailiff pulls out a logbook and opens it for the Wardens to examine (<a href="handouts.html#register">see the visitor register</a>).  She asks if there’s anyone who looks familiar.  In examining the log, Dell and Jacques identify <strong>Torvald Brim</strong>, the merchant they met on the road to Brackenford.  There is also reference to a group of 30 travelers from Brackenford - passing through weeks ago.  Before the incident.  She shares that most of the group camped outside of town, while about 10 gathered supplies.  Then they moved on.</li>
+<li>The Wardens and Bigge center their conversation on one more name in the register.  A traveling scholar named <strong>Sila</strong>, who asked a lot of questions about Flan ruins in the region.  When pressed for credentials or a letter of introduction, Sila carried neither.  Bigge didn’t press further, but harbored suspicions about the young women.  The Wardens asked for a description, thinking this might be <strong>Isolde</strong>, but the description didn’t match.  Sila was in town only briefly and then continued on her journey alone.</li>
+<li>Before the Wardens leave, the Bailiff asked if the Wardens encountered the town guards last night, when entering town.  The Wardens confirmed that they saw the guards.  Bigge then asked if the guards investigated their wagon and personal items, and the Wardens confirmed no.  She seems relieved by that answer.</li>
+</ul>
+<h3>Investigating the Old Bridge</h3>
+<ul>
+<li>By late afternoon, the Wardens decide the investigate the ruins of the old Flan bridge and march west out of town,</li>
+<li>After about a half mile, the party reaches what remains of the bridge.  On each side of the river, the remnants of a stone stanchion remain.  The arch that once spanned from one stanchion to the other collapsed long ago into the river.  Now a large pile of rubble emerges from the river’s surface in the middle of a river, forming a small island.</li>
+<li>First the Wardens find Birch de Challon’s fishing boat.  As reported, the boat is empty except for the river weeds collecting inside the hull.  The boat had been flipped.  The party also sees the massive claw marks gashing the side of the hull.  Violence happened here.</li>
+<li>The Wardens climb the crumbling stairs to the top of the northside stanchion.  This is what the heroes discover:
+<ul>
+<li>The corrupt stench of the poisoned river is unbearable around the bridge.  Far worse than back in Morrowick.</li>
+<li>On the algae slick surface of the stanchion, the party finds deep claw marks in the stone and the remnants of fish bones and a skeleton of a river bird.</li>
+<li>More unnerving is that someone took reeds and plants from the river and formed shapes on the surface of the stanchion.  Concentric circles building outward from the center.</li>
+<li>Lastly, they find an empty boot, jammed into a stone crack.  The boot still has evidence of wax that was rubbed into the leather, sealing it from water.  A fisherman’s trick.  Despite the wax, the boot was partially waterlogged.  It was brought here from the river.</li>
+</ul>
+</li>
+<li>Looking down at the river from the top of the stanchion, the river was pooling on the west side of the bridge as the flow of the river was partially obstructed by the rubble in the river.  The water was also ink black.  This appeared to be the source.</li>
+<li>The Wardens carry de Challon’s boat upriver to then float down river towards the rubble island in the center of the river.  Before they push off into the river, they take notice that the stench of the river is not nearly as bad west of the bridge.</li>
+<li>The whole team climbs on the boat and slowly drifts downriver toward the bridge and the rubble island.  About 50 feet away from the bridge, the Wardens feel a large knock on the bottom of the boat.  Then a second knock.  Before the team can react, the whole boat lifts out of the water, and everyone tries to grab hold.</li>
+<li>Into the black river fall Dell, Jacques, Jasper, and Topher.  Frances manages to hold on to the boat and prevent it from capsizing.  At first, the Wardens can’t see their attacker.  The prepare for battle in waist-deep water that causes the Wardens to wretch a bit.  Not wanting to miss the fun, Frances hops in the water to fight, while Jacques climbs back the boat.</li>
+<li>Jasper uses this opportunity to examine the rubble island from a distance.  All over the broken piles of stone are the remains of fish bones and other carcasses.  They cover the surface of this artificial island.  Jasper also notices a 5 ft cavity in the northern stanchion, right at the waterline, which looks like it leads inside the stanchion.</li>
+<li>Emerging from the black water is a large, crustacean creature that does not look of this world.  It begins attacking with its giant pincer claws, which grapples its prey.  Once grappled, the creature extends the wriggling tentacles from its mouth to poison its victim.  While poisoned, they prey is paralyzed and ready to be devoured.</li>
+</ul>
+<h2 id="the-drowned-court-s-servants">The Drowned Court’s Servants</h2>
+<h3>The Fight Under the Bridge</h3>
+<ul>
+<li>The story picks back up with the Wardens are up to their waists in a shallow, narrow stretch of the Vallorca River.  They are west of <strong>Morrowick</strong>, near the ruin of an ancient Flan stone bridge.</li>
+<li>The river itself is corrupted by a black cloud of unknown substance that is killing river life downstream in Morrowick.  The river also has an unbearable stench that cannot be fully explained by the recent fishkill.</li>
+<li>The Wardens find themselves in a pitched battle with a ten-foot-tall crustacean with tentacles spilling out of its mouth.  As Topher learned the hard way, the creature uses its tentacles to slather a mucus of paralyzing venom on its prey.</li>
+<li>Topher is grappled in one of the creature’s massive pincers and finds himself being swung around in the air.  But the halfling druid unfazed as he uses the spell <em>moonbeam</em> to move the monster around the river.</li>
+<li>Meanwhile, Frances continues to maneuver with the giant crawfish.  As he makes strike after strike with his longsword, Frances keeps knocking the monster off balance and making it hard of the enemy to make clean attacks against the warrior and his compatriots.</li>
+<li>Jacques remains in the boat, but cleverly deploys his illusory double into the river, helping the dragonborn trickster cleric deliver spells to help his allies.</li>
+<li>Vesper soon finds the creature approaching him quickly in the river.  After defending himself, Vesper retreats to the south bank an exits the water.  The monster does not continue the chase.</li>
+<li>Dell strategically retreats to the grotto-like ruin of stone rubble that is clogging up the free flow of the Vallorca.  He confirms what Jasper previously observed.  The grotto is littered with the bones and half-eaten carcasses of fish, amphibians, and birds from the river.  Dell uses magic to boost the capabilities of his teammates and to attack this aberrant foe.</li>
+<li>From the boat, Jacques sees <strong>Father Dumont</strong> on the northern riverbank near the bridge stanchion.  Dumont looks shocked and fearful as he stares at the monster in the river.  He does not appear to be casting any magic.</li>
+<li>Despite the momentary scare of Topher being poisoned and paralyzed, the Wardens quickly gain the upperhand on the monster.  Then…Jasper drops a sonic bomb!</li>
+<li>Standing back from the creature, the bard begins playing a tune and casts the spell <em>shatter</em>.  The spell emanates from the edge of the norther bank and blasts a thunderous sound in a 10-foot radius hitting the creature.  It’s back carapace cracks in a web pattern across the shell, revealing gaps in the creature’s armor.  Jasper closes in on the monster.</li>
+<li>After the sonic attack, the creature attempts to escape towards its lair.  As the creature moves away from Jasper, the bard sees his opening and plunges a dagger into one of the gaps in the armor.  He rips up through the crack, splitting the monster’s backside with a vertical motion.</li>
+<li>The creature falls dead in the river.</li>
+</ul>
+<h3>Investigating the Bridge and Sanctifying the Vallorca</h3>
+<ul>
+<li>Once the Wardens gather themselves, some of the heroes work together to drag the corpse out of the river onto the southern bank.</li>
+<li>Father Dumont wades into the water to join the Wardens.  A practical man, Dumont refuses Brother Jacques offer to join him in the boat.  Dumont instead approaches the creature and tries to identify it.</li>
+<li>Dumont explains that he does not know what this creature is, but he understands in this bones that this monster is unnatural and alien.  He uses the word, “aberrant.”  He thinks it was drawn here.  Moving from west to east, but what attracted it?</li>
+<li>The Wardens begin examining the grotto and the northern stanchion.  The grotto is covered in bones, carcasses, and filth.  No valuables.  Then Topher takes his lamp and climbs through a hole into a chamber inside the northern stanchion.</li>
+<li>In the chamber, Topher finds the corpse of the missing fisherman, <strong>Birch de Challon</strong>.  He also finds 15 gp worth of coins, a tarnished sword, and a blotted-out and waterlogged journal.</li>
+<li>The only readable passage in the journal states:</li>
+</ul>
+<blockquote>
+<p><em>&quot;...passed through Morrowick three days behind schedule. The barge captain warns that the deep channel near the old bridge foundations runs strange at night — currents that move against the weather, he says. I paid it no mind. Paid it no mind at all...&quot;</em>  (dated approximately 12 years ago)</p>
+</blockquote>
+<ul>
+<li>The druid also finds a small, white, <strong>polished river stone</strong> about the size of a coin.  On one side is a carved symbol of a closed eye.  The symbol is completely unfamiliar to Dumont and the Wardens.</li>
+<li>Dell leads Dumont and the other Wardens to the top of northern stanchion to examine the concentric circles made from river weeds.  Who did this?  Have we seen this symbol before?  Did someone make this to draw the creature here?  Was this creature intelligent enough to create something like this?  In the end, the only clear answer is that no one in the group have ever seen this before.</li>
+<li>Dell takes his trident and treats it like a pitchfork, scuttling the pattern and tossing much of the weeds into the river.</li>
+<li>Meanwhile, no one notices that Topher went back to the southern bank to see about collecting some venom from the dead monster.  Unfortunately, he mishandles a tentacle and becomes poisoned again.  As the group turns with Father Dumont to face the river, they notice Topher lying limp on the ground.</li>
+<li>Frances rushes over to Topher and picks him up, shaking the halfling to rid him of the paralysis, but this doesn’t work.  Then, Frances get an idea.  He flicks his finger against the open eyeball of the paralyzed Topher.  At first, this seems to do nothing.  Then after about 20 seconds, Topher returns and starts shouting about his eye!</li>
+<li>At that moment, Frances has to come to grip with something he never knew about himself.  Frances Smith is a healer!</li>
+<li>As Frances remains with the recovering Topher, Father Dumont takes Brother Jacques with him to edge of the northern stanchion, looking down on water.  Dumont begins to chant a prayer in an archaic form of Flan.</li>
+</ul>
+<blockquote>
+<p><em>Oth Vael, ah kala vethra,</em><br />
+<em>om toral ha, ve dur mir.</em><br />
+<em>Sael es mir. Nir es mir.</em><br />
+<em>Vesh kala, dren ki om,</em><br />
+<em>brynn-keth na men-hir sorath,</em><br />
+<em>om toval fenn ki sael.</em><br />
+<em>No mir ha! No dur mir ha!</em><br />
+<em>Lora kala, lora Vael,</em><br />
+<em>ethran! ethran ki sael!</em><br />
+<em><strong>ETHRAN SAEL! FENN SAEL!</strong></em><br />
+<em><strong>ETHRAN SAEL! FENN SAEL!</strong></em><br />
+<em>Drenavar es toval — sael es drek!</em></p>
+</blockquote>
+<ul>
+<li>The winds pick up and clouds begin to form, blocking the late afternoon sun.  The surface of the water begins to ripple, and then the inky black corruption of the river starts to dissipate, shrink, and then disappear altogether.  The smell also subsides, as the river returns to its natural state.</li>
+<li>Thanking the Wardens, Father Dumont suggests that they return Birch’s body to Morrowick and his family.  As a form a gratitude, Dumont offers to put the party up for the night and open the <strong>Temple of Beory’s</strong> extensive records.  Before they leave, the Wardens burn the carcass of the creature on the riverbank (but not before Vesper draws a vial of venom for Topher.</li>
+</ul>
+<h3>Back to Morrowick - What’s up with the Guards?</h3>
+<ul>
+<li>The Wardens and Dumont bring the boat and the body of Birch de Challon back to Morrowick around dusk.</li>
+<li>On the way into town, the party passes a couple of town guards on duty.  The guards say nothing, but only stare at the Wardens.  The Wardens ask Dumont about the guards, and Dumont shares (under his breath) that the Bailiff sometimes has trouble with her guards.  They will sometimes carry out their own agendas.</li>
+<li>The group reaches the <strong>Bailiff’s Office</strong> and enters.  Present are the <strong>Bailiff, Gisela Bigge</strong>, and one of her guards, a female human in her mid-twenties.  She is the same guard who was present earlier today, when the Wardens first visited Bigge.  And like the last time, the guard exits the building after the Wardens arrive.</li>
+<li>The Wardens describe the scene at the bridge and the fight with the mysterious creature.  Bigge finds the story difficult to believe, but Father Dumont confirms the details of the story.  Through the course of sharing this information, Bigge becomes candid and discusses the discrepancies between their report and the report of the guard she sent to investigate the bridge yesterday.</li>
+<li><strong>Courtney Cambray</strong>, the guard, reported that she traveled to the ancient bridge, found Birch’s boat, but nothing else at the bridge.  Cambray also reported that the smell and pollution were far less severe near the bridge and that the worst of it was here in Morrowick.   All in contrast of what the Wardens and Father Dumont witnessed.</li>
+<li>Bigge shares the Cambray is the guard who just walked out the door.  Vesper immediately leaves, finds Cambray walking away on foot, and follows her.</li>
+<li>He tracks her to the <strong>Bailiff’s Barracks</strong> on the far eastern side of town.  Cambray enters and then soon leaves in regular commoner clothes.  She’s off duty.  Then she marches back towards the Bailiff’s Office but takes a turn towards the river and approaches a residence.  She knocks, the door cracks open, and she slips in.</li>
+<li>Vesper stealthily approaches the house and listens at the window.  He can make out the voices of two females, talking in hushed voices.  One is calm and trying to give direction to the other.  The other women is panicked, and her voice keeps rising loud enough for Vesper to pick up some words.</li>
+<li>Vesper hears words like, “….discovered…exposed…depart…”</li>
+<li>Vesper leaves to let the rest of the Wardens know that Courtney Cambray is fixing to run.</li>
+<li>Back at the Bailiff’s Office, the Wardens learn that Cambray came to Morrowick over a year ago, looking for work.  The Bailiff’s had bad turnover with her guards and had to hire less experienced guards over time.</li>
+<li>She also shares the situation with the <strong>Krieger Family</strong>.  The Kriegers are an old family in Morrowick, and somewhere along the way, were given a franchise on the security of the village.  In the generations since, the wealth of the Kriegers dwindled and so has their influence.  The responsibility for public safety shifted to the Bailiff, but the Kriegers were guaranteed employment as guards in perpetuity.</li>
+<li>The current crop of Kriegers has used their position to engage in petty crime.  It recently came to Bigge’s attention that the Kriegers were shaking down desperate migrants staying in Morrowick.  She put an end to it, but Bigge has little trust in the Kriegers.</li>
+<li>She also shares that <strong>Lucie Krieger,</strong> the chambermaid who cleans the office and the barracks, is social with Courtney Cambray.</li>
+<li>After getting permission from the Bailiff to begin investigating her own guards, the Wardens leave with Dumont to clean up and meet at the church.  The Wardens are interested in a nighttime search through the Temple of Beory’s records.</li>
+</ul>
+<h3>Courtney Cambray, Quarry</h3>
+<ul>
+<li>In the street, they bump into Vesper waiting for them.  He lets the group know that Cambray is about to bounce.  The Wardens postpone a bath, a change of clothes, and some records research to go intercept Courtney Cambray.</li>
+<li>Arriving back at the residence, a team led by Jasper approaches the front door and knocks.  A team also gathers at the backdoor, in case Cambray tries to run.  Vesper resumes listening at a window to a bedroom.  He can hear someone moving around inside, hastily grabbing things.  When Jasper knocks, the sounds in the room stop, and Vesper hears nothing.</li>
+<li>Answering the door is a young, blond, human woman fitting the description of Lucie Krieger.  She attempts to say anything to make Jasper and the large dragonborn priest leave.  She says that Courtney does not live here, and the woman doesn’t know where she is.  She says that Jasper should check the Barracks or with the Bailiff, and she shuts and locks the door.</li>
+<li>The lamp goes out and the whole inside of the residence is dark.  Then Vesper hears someone open the door and walk into room.  Whispering starts between two voices.  Vesper takes a peek, and with his darkvision sees Courtney Cambray and a young, blond woman sitting on the bed.  Two stuffed knapsacks also sit on the bed, and the two women are furiously whispering.  The blond tries to take charge and calm Courtney down.  Courtney is clearly freaking out.</li>
+<li>The women leave the room and walk out the back door.  They are unaware of the <em>minor illusion</em> hiding Dell or the fact that Topher and Frances are watching nearby.  Courtney and the woman presumed to be Lucie march quickly down to the riverbank and steal a fishing boat from the bank.</li>
+<li>They begin traveling downstream to the east, towards <strong>Gristmere</strong>.  They are unaware of Vesper trailing close behind from the riverbank.  The other Wardens focus on getting down river to cut the boat off.</li>
+<li>Once Courtney and Lucie leave Morrowick proper and reach open farmland, the Wardens spring their trap.</li>
+<li>With his magical gloves called <strong>River’s Grasp</strong>, Frances swims across the river with one end of some rope.  Dell holds onto the other end, and they stretch the rope across the waterline to catch the boat.  Corvus, Dell’s imp familiar, sits invisible on the rope — waiting for the boat.</li>
+<li>As the boat gets caught in the rope, the women panic and one of them attacks Frances on the riverbank.  She sends a psychic blast at Frances, which muddles his mind.  His head is consumed with whispers in an unfamiliar and foreboding language.  Not abyssal.  Something different.  Frances becomes crippled with fright.</li>
+<li>Topher unsuccessfully attempts to put the women to <em>sleep</em>, but fails.</li>
+<li>As Frances lets go of the rope, the boat starts to move again with the river current and the women begin rowing again.  But Corvus successfully grabs the rope and ties the end to the boat.  Dell continues to pull his end taught, so the boat stops moving downstream.  Instead, the boat pivots so the front is pointing up stream, and it starts to drift towards the northern bank.</li>
+<li>Vesper is <em>invisible</em> in the water next to the boat.  He’s managed to grab onto Courtney’s oar, preventing her from rowing.  In response, Courtney blindly stabs her dagger in the air to try and catch Vesper.  No luck for the former town guard.</li>
+<li>Then, Topher casts <em>sleep</em> again and this time is works!  Lucie and Courtney slump into the boat.  Vesper immediately hops into the boat and with lightning quick hands, manages to restrain both women.</li>
+<li>On the northern riverbank, the Wardens separate the two conspirators for questioning.  Jasper focuses on Lucie, while Dell focuses on Courtney.  Brother Jacques takes the knapsacks away and investigates their contents.</li>
+<li>Aside from the knapsacks, the two women carry no personal items.  But they are both armed with decorative <strong>ritual daggers</strong>.  The daggers are identical and decorated in a sea motif.  On the handle, guard, and blade are shapes and images that show the tentacles of cephalopods, as well as coral and barnacles.  The daggers are not magical.</li>
+<li>Jasper tries to persuade Lucie Krieger that they are all on the same side and that he and his friends were trying to warn her.  Lucie has no reason to believe Jasper, since he hasn’t been truthful up to the point.  She basically says that she’ll say nothing, and she’s shouts at Courtney to do the same.</li>
+<li>Dell interrogates Courtney Cambray is asks for her account of investigating the ancient Flan bridge.  She tries to give the same report she did to Bailiff Bigge, but she’s scared and doesn’t seem very convinced by her own story.</li>
+<li>At this point, Lucie shouts for Courtney to, “Do it now!”  Courtney chokes and her eyes roll back in her head so that they appear white.  Then river water begins gushing out of her mouth and nostrils.  The water doesn’t stop, filling her lungs, and asphyxiating her.  Topher quickly casts <em>spare the dying</em> to stabilize the unconscious Cambray, but the water continues to gush.</li>
+<li>Then Jasper witnesses Lucie do the same thing.  The eyes roll back and water gushes from her mouth and nostrils.  No one intervenes in time, and Lucie Krieger dies on the riverbank.  Jasper notes something different about Lucie.  After her death, the top layer of her skin transforms into a translucent, gelatinous membrane.  Soft and slimy to touch.  This did not happen to Courtney.</li>
+<li>Brother Jacques tosses the knapsacks and rifles through their contents.</li>
+<li>He finds changes of cloths, rations, and about 10 gp in various coinage between both bags.  He also finds two encrypted letters, and <strong>one polished river stone</strong> with a symbol on one side.  It’s identical to the stone that Topher found at the ancient Flan bridge.</li>
+<li>The Wardens deduce that Jacques’ stone belonged to Lucie, while Courtney left her stone in the northern stanchion during her “investigation.”</li>
+<li>Jacques is an expert at decoding messages, but he struggles to decrypt the two letters.  He needs some rest, more time, and some quiet to translate, but the cleric believes that he cracked one phrase — “<strong>Drowned Court</strong>”</li>
+<li>Later, when Jacques can find some peace, he easily decrypts both letters — especially after cracking the words Drowned Court.  This revealed a simple substitution code that unraveled as the dragonborn pulled the thread.</li>
+</ul>
+<h3>Letter #1</h3>
+<blockquote>
+<p><em>To our Saltwhisper in Morrowick —</em></p>
+<p><em>Word first, before anything else: in three days' time, do not go near the western span after dark. The Court has called a chuul forward to ward what is being prepared beneath the old bridge — not one of ours, but obedient enough to the deep's purpose for a season. You will know it has arrived by the smell that does not wash off the bank and by water that pools darker than it should. Say nothing of it. Let the fisherfolk grow afraid on their own. Fear keeps a secret better than any of us can.</em></p>
+<p><em>Your report on your brothers reached me as well. Stolen ore from the De La Pole works, sold quietly to Iron Circle buyers — clever boys, and reckless ones. I have not decided what use this knowledge has yet, only that it has some. You did well to bring it to me rather than let me learn it elsewhere. The Drowned Court rewards a Saltwhisper who tells it the truth, even an uncomfortable one. See that this remains the only place that truth lives. Your brothers sleep easier not knowing what you carry for us, and easier still not knowing what we now carry on them.</em></p>
+<p><em>Burn this.</em></p>
+<p><em>— The Still Eye</em></p>
+</blockquote>
+<h3>Letter #2</h3>
+<blockquote>
+<p><em>Still Eye —</em></p>
+<p><em>Courtney went to the bridge this morning, sent by the Bailiff's own order — exactly as we hoped, exactly as we planned for. She has just come back to me and I am writing while the conversation is still raw, before I've had time to decide if I'm angrier or more afraid.</em></p>
+<p><em>She did not hold her tongue the way I drilled her to. She told Bigge of claw marks in the stone and an empty boat dragged from the water, when she should have come back with nothing worth writing down. I rehearsed her answers with her twice before she left this morning. She still came back with too much truth in her mouth. Now the Bailiff knows there is something at that bridge worth finding, and a Bailiff who knows that will eventually tell someone who goes looking.</em></p>
+<p><em>That someone may already be here. The Stoneford company has come into town — the ones who ended the river witch and are, I'm told, well-regarded enough that Bigge let them sit and read her duty log like trusted men. Courtney tells me they were in the Bailiff's office not an hour after she gave her report. I do not yet know what they intend to do with what she handed Bigge, only that I do not like how easily it was handed, and I do not like how little time has passed between her mouth and their ears.</em></p>
+<p><em>I do not know yet whether this is carelessness or nerves on Courtney's part, but I fear she may have already undone what took months of quiet work to hide. I am not writing to ask what to do about her — not yet. I am writing because I need you to know, before I know myself, that the Court's work beneath that bridge may no longer be as buried as we believed.</em></p>
+<p><em>They have not yet gone to the bridge themselves, so far as I know. If they do, I do not know what waits for them there, or for us after.</em></p>
+<p><em>— L.</em></p>
+</blockquote>
+
+</section>
+
+<div class="jump turn"><a href="chronicle-4.html">← Previous part</a><a href="chronicle.html">All parts</a><a href="chronicle-6.html">Next part →</a></div>
+</main>
+<footer><p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p></footer>
+</body>
+</html>

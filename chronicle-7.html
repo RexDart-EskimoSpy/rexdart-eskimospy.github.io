@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Gnolls of Gristmere - The Wardens of Stoneford</title>
+<style>
+@font-face{font-family:'UnifrakturCook';font-weight:700;src:url(fonts/unifrakturcook-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-weight:600;src:url(fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English SC';font-weight:400;src:url(fonts/im-fell-english-sc-latin-400-normal.woff2) format('woff2')}
+body{margin:0;background:#e9d9ae;color:#2b1d10;font-family:'EB Garamond',Georgia,serif}
+header{background:#2a160c;border-bottom:6px double #b8892b;padding:28px 24px 18px;text-align:center}
+h1,h2{font-family:'UnifrakturCook',Georgia,serif;font-weight:700}
+h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.15;color:#f3d58a}
+header p{margin:6px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#f6ebcd}
+main{max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-direction:column;gap:40px}
+section{background:#f6ebcd;border:1px solid #b8892b;outline:3px double #b8892b;outline-offset:4px;padding:24px 28px}
+h2{margin:0 0 18px;font-size:30px;color:#8e1f14;border-bottom:2px solid #b8892b;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:#fbf3da;border:2px solid #b8892b;display:flex;flex-direction:column}
+.card img{display:block;width:100%;height:auto;border-bottom:4px double #b8892b}
+.body{padding:14px 16px 18px}
+h3{margin:0;font-size:24px;color:#1f3a6e}
+.kind{margin:4px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:17px;color:#8e1f14}
+.meta{margin:2px 0 0;font-size:16px}
+.bio{margin:12px 0 0;padding-top:12px;border-top:1px dotted #b8892b;font-size:18px;line-height:1.5}
+.associate{max-width:520px;flex-direction:row}
+.associate img{width:170px;object-fit:cover;align-self:stretch;border:0;border-right:4px double #b8892b}
+.associate h3{font-size:21px}
+.associate .bio{font-size:17px}
+@media (max-width:520px){section{padding:18px 14px}main{padding:28px 14px}.associate{flex-direction:column}.associate img{width:100%;border-right:0;align-self:auto}}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:12px}nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;font-family:'IM Fell English SC',Georgia,serif;font-size:18px;text-decoration:none;color:#f6ebcd;border-bottom:2px solid #1f3a6e}nav a[aria-current]{border-color:#b8892b}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.jump a{display:flex;align-items:center;min-height:44px;padding:0 14px;background:#f6ebcd;border:1px solid #b8892b;color:#8e1f14;text-decoration:none;font-family:'IM Fell English SC',Georgia,serif;font-size:17px}
+.npc{padding:14px 16px 16px}.last{margin:auto 0 0;padding-top:12px;font-size:16px;color:#1f3a6e}
+.home a{text-decoration:none;text-align:center;color:inherit;min-height:90px;justify-content:center}
+.story{max-width:780px;width:100%;box-sizing:border-box;margin:0 auto;font-size:19px;line-height:1.6;overflow-wrap:break-word}
+.story h2{margin-top:36px}.story h2:first-of-type{margin-top:8px}.story h3{margin:26px 0 6px;font-size:23px}
+.story a{color:#1f3a6e}.story ul{padding-left:22px}.story li{margin-bottom:8px}
+.story blockquote{margin:16px 0;padding:6px 18px;background:#fff;border:1px solid #b8892b}.story hr{border:0;border-top:1px dotted #b8892b}
+.when{text-align:center;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#8e1f14;margin:0}
+.chap{max-width:780px;width:100%;margin:0 auto;box-sizing:border-box}.chap h3{margin-bottom:6px}.chap p{font-size:18px;line-height:1.5;margin:8px 0 0}
+a.chap{display:block;text-decoration:none;color:inherit}.chap .kind{margin:0}
+a.chap{box-sizing:border-box;min-width:0}
+.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:520px){.story{font-size:18px}}
+footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-size:15px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>The Wardens of Stoneford</h1>
+<p>Part VII: The Gnolls of Gristmere</p>
+<nav aria-label="Pages"><a href="index.html">Great Hall</a><a href="chronicle.html" aria-current="page">The Chronicle</a><a href="party.html">The Party</a><a href="npcs.html">Persons of Note</a><a href="locations.html">Locations</a><a href="maps.html">Map Room</a><a href="handouts.html">Handouts</a><a href="lore.html">World Lore</a><a href="gods.html">The Gods</a></nav>
+</header>
+<main>
+<p class="when">Early in the Month of Sunsebb</p>
+<div class="jump"><a href="#the-road-to-gristmere">The Road to Gristmere</a><a href="#the-walled-city">The Walled City</a><a href="#the-wild-hunt-at-currin-farm">The Wild Hunt at Currin Farm</a><a href="#the-hunt-for-huntmaster-vrak">The Hunt for Huntmaster Vrak</a></div>
+<section class="story">
+<h2 id="the-road-to-gristmere">The Road to Gristmere</h2>
+<h3>Traveling to Gristmere and a friend’s departure</h3>
+<ul>
+<li>After healing the Standing Stone between <strong>Stoneford</strong> and <strong>Morrowick</strong>, the Wardens of Stoneford return <strong>Father Dumont</strong> back to Morrowick.</li>
+<li>Back in Morrowick, the Wardens choose to quietly escort Father Dumont to the Temple of Beory.  It’s after dark and the streets are quiet, making it easy to slip in and slip out of town.  As the <strong>Bailiff Gisela Bigge</strong> mentioned at your last meeting, the “Wardens of Stoneford are always welcomed in Morrowick, but maybe stay away for a bit while I sort things out.”</li>
+<li>Before the Party could resume their journey to the coastal city of Willip, <strong>Jasper Tygurai</strong> shares with the group that he saw something in the <strong>Vault of Kings</strong>.  At the point in time that Frances was shocked into unconsciousness by the sword <strong>Valdrek,</strong> Jasper had a brief vision.  The Bard refrained from sharing the nature of this vision, but he said he was needed elsewhere and immediately.  As surprising as this was coming from Jasper, the Wardens could only think of the strangeness happening to their lives right now.  They supported Jasper and sent him on his was back toward Stoneford.</li>
+<li>The remaining Wardens, Owlbert, Betsy, and the Smith’s wagon filled with household goods for sale, travel east toward <strong>Willip</strong>.</li>
+<li>Along the two days march from Morrowick to <strong>Gristmere</strong> (along the <strong>Vallorca River</strong>), the Party stops to rest during the night.  As the Wardens are having breakfast and breaking camp at dawn, they are approached by a figure from the forest.</li>
+</ul>
+<h3>A meeting with the Iron Circle</h3>
+<ul>
+<li>After announcing the challenge of the <strong>Iron Circle,</strong> the cloaked man from the woods shares that his name is <strong>Denholm Ashe</strong>.  The Iron Circle agent is plain looking with dark but greying hair and a scruffy dark beard.  Despite his average appearance, Denholm seems to move with surprising grace.  He might be dangerous.</li>
+<li>Denholm scolds the Wardens for running behind schedule.  The Party responds that they weren’t aware that there was a schedule and shares with Denholm some details since their previous report to <strong>Osric Dane</strong>, the Iron Circle spy in the <strong>Crown Grain Caravan</strong> in Stoneford.</li>
+<li>The Wardens also share that a secret society in Willip, called the <strong>Drowned Court</strong>, is creating a stir in the region and may be the source of the Iron Circle’s concerns.  The Wardens also shared that they killed a river monster and caught a Drowned Court spy in Morrowick.</li>
+<li>The Wardens opted not to share all of their news.  They shared nothing about the <strong>Crypt of 100 Kings</strong> or the new <strong>Thrommel</strong>, the exposure of the Iron Circle’s ore smuggling source in Morrowick, the <strong>Seekers of Iuz</strong> in the region, or that <strong>Baron Kellan Tervish</strong> is the head of the Drowned Court.</li>
+<li>Denholm shares that the Iron Circle is deeply concerned with the disappearance of their agents in Willip and tells the Wardens to make haste.  He gives them a contact to find in Willip.  They should find someone who goes by the name <strong>“The Factor”</strong> and that they can find him at <strong>Mell &amp; Weft Textiles</strong>.  Denholm could not provide a description.</li>
+<li>Denholm disappears back into the forest after the meeting.  The Wardens carry on toward Gristmere.</li>
+</ul>
+<h3>The remaining journey to Gristmere</h3>
+<ul>
+<li>Along the way, the Party picks up the following rumors from a resting trade merchant named <strong>Aldofo</strong>.
+<ul>
+<li>People are upset in Gristmere and the town is tense.</li>
+<li>Gristmere’s economy is heavily supported by mining ore in the <strong>Briarhollow Knolls</strong> to the north.</li>
+<li>Three ore wagons returned to the town full of ore and pulled by horses, but the drivers were gone.  They just vanished.</li>
+<li>The town halted all ore shipments, while folks are terrified.</li>
+<li>There is also a significant amount of grumbling around town about the <strong>Crown’s Tax Collector,</strong> whose taken up residence in Gristmere.</li>
+<li>He also shares some shopping advice.  He points Dell to the shop called <strong>Arrow Herbs</strong>.  For a saddle, Aldofo tells Jacques to try the <strong>Hungry Stag Leather Shop</strong> or the <strong>Cracked Leather Works</strong>.</li>
+</ul>
+</li>
+</ul>
+<h2 id="the-walled-city">The Walled City</h2>
+<h3>The Town of Gristmere</h3>
+<ul>
+<li>Arriving at Gristmere’s Southwest Gate, the Wardens speak briefly with the town guards.  A guard asks the Party questions, including who they are, where they’re from, what is their business in Gristmere, etc.  The Wardens freely offer information about themselves, while another guard writes down notes.</li>
+<li>The Wardens ask about the <strong>ore wagons arriving in Gristmere without drivers</strong>, and the guard directs the Party to the town’s Bailiff for answers on that topic.  The guard does share that Gristmere has recently received many more travelers than in previous year.  The travelers are mostly migrants looking for work and opportunities to start over in a new community.</li>
+<li>The Party is given directions to the Bailiff and permitted to enter Gristmere.  Walking in through the gates, Jacques notices a poster on the stone wall of the gate.  The poster says:</li>
+</ul>
+<blockquote>
+<p><strong>BY ORDER OF THE CROWN</strong></p>
+<p><em>Office of the Collector of Revenues, Barony of Willip</em></p>
+<p><em>In the name of His Majesty King Belvoir IV of Furyondy</em></p>
+<hr />
+<p><strong>PUBLIC NOTICE OF ASSESSMENT AND PENALTIES</strong></p>
+<p><strong>Town of Gristmere</strong></p>
+<p>Be it known to all merchants, carters, millers, weighers, and traders of this town that the Crown’s assessment of the ore trade is under way. By authority of the Collector, the following penalties are in force <strong>until further notice</strong>:</p>
+<p><strong>Penalties</strong></p>
+<ul>
+<li>Ore sold, weighed, or carted without a Crown-stamped tally: <strong>25 gp</strong> and forfeit of the load</li>
+<li>Failure to render ledgers on demand of the Collector: <strong>40 gp</strong> per day</li>
+<li>Undeclared stock, or stock declared short of the weigh-house count: <strong>15 gp</strong> per cart</li>
+<li>Unlicensed carting on the north road: <strong>10 gp</strong> and seizure of the cart</li>
+<li>Obstruction of the Collector or his clerks, by word or deed: <strong>arrest and a fine at the Collector’s discretion</strong></li>
+</ul>
+<p><strong>Orders</strong></p>
+<ul>
+<li>All ore firms shall surrender their ledgers of the past two years to the Collector at the Bailiff’s Office.</li>
+<li>Fines are payable to the Collector’s own hand.</li>
+<li>Goods seized for non-payment will be held until the Crown is satisfied.</li>
+<li>Appeals shall be heard by the Collector.</li>
+</ul>
+<p><em>By the Crown’s authority, and so posted this day.</em></p>
+<p><strong>Prentis Vole</strong></p>
+<p><em>Collector of Revenues, Barony of Willip</em></p>
+<p><em>Witnessed: [illegible scrawl]</em></p>
+</blockquote>
+<ul>
+<li>It’s late in the afternoon and the air is crisp, announcing the arrival of winter.  The streets are busy with people wrapping up their daily business before sunset.  As the Wardens pass down streets, people stare and move out of the way.  Heavily armed, seasoned by battle and the road, a Goliath, an Elf, a Dragonborn, and an Owlbear all turn heads.</li>
+</ul>
+<h3>The Town Bailiff, Luella De Bethencourt</h3>
+<ul>
+<li>
+<p>The Wardens head immediately to the Bailiff’s Office.  There they meet <strong>Luella De Bethencourt</strong>, the Bailiff of Gristmere.  Luella is a human woman in her late 30’s, blonde, and looks like she could handle herself in a fight.</p>
+</li>
+<li>
+<p>With her is a uniformed man who remains mostly silent during the conversation.  While Luella wears a similar Town Guard uniform as her people, the silent man wears a uniform that has the same colors and town symbols, but somehow the uniform looks of a different, less formal design.  During the conversation between Luella and the Wardens, he remains silent and only occasionally exchanges glances with Luella - but they appear to be communicating.</p>
+</li>
+<li>
+<p>From Luella, the Party learns details about the disappearing drivers from the ore wagons traveling south from the the town’s mining claims in the Briarhollow Knolls</p>
+<ul>
+<li>The three wagons returned without their drivers over the past month or so — one about 4 weeks ago, one about 2 weeks ago, and the last one arrived 4 days ago.</li>
+<li>After the second wagon, the Town Council, with the help of the Bailiff, formed a <strong>mercenary posse</strong> (all people from Gristmere) to travel north, set up a camp in the <strong>Thistlemoor Forest</strong>, and investigate the disappearances.  So far, no solid reports.</li>
+<li>After the third wagon returned, all mining operations have been halted.</li>
+<li>Meanwhile, large shadowy beasts attacked the <strong>De Bauvais Farm</strong>, and <strong>Idina De Bauvais</strong> was mangled, but survived.  The farm is to the northeast of town.</li>
+<li>Four days ago, a town guard named <strong>Ferrin Cambray</strong> was sent north along with <strong>Persol Schmitz</strong>.  They were ordered to connect with the posse camp in the Thistlemoor; take some able men; and hunt down the creatures responsible.</li>
+<li>2 days ago, Cambray was brought back to town at death’s door.  Schmitz was dead along with the Thistlemoor men that aided the town guards.  Cambray was the only survivor, after being found by a search party from the Thistlemoor Camp.</li>
+</ul>
+</li>
+<li>
+<p>Frances offers to the Bailiff that the Wardens will help the town with the ore wagon problem for room and board.  Dell tries to jump in and turns the conversation to the silent man with Luella.</p>
+</li>
+<li>
+<p>Dell asks the man for a cut of the Crown’s taxes on ore, and the man calmly informs Dell that the Wardens would need to speak with <strong>Prentis Vole</strong> about the Crown’s taxes.  Luella shares that Vole keeps an office in the Bailiff’s Office, but he’s never there.  He can usually be found at the <strong>Weighing House</strong>.</p>
+</li>
+<li>
+<p>Dell then asks for the man’s name, and the man responds with <strong>Awarnach De Bethencourt</strong>.</p>
+</li>
+<li>
+<p>The Bailiff accepts their initial offer and sends them to the <strong>Plowing Rooster Inn</strong>.  The innkeeper, <strong>Maud Finch</strong>, will take care of them and the town will foot the bill.</p>
+</li>
+<li>
+<p>Idina and Ferrin are both recovering at the Plowing Rooster, which will make interviewing them easier.  Before leaving, the Bailiff hands the Party a writ authorizing their investigation:</p>
+</li>
+</ul>
+<blockquote>
+<p><strong>By the hand of the Bailiff of Gristmere</strong></p>
+<p>To all residents, traders and travelers within the bounds of Gristmere:</p>
+<p>The bearers of this writ, the company known as the <strong>Wardens of Stoneford</strong>, are engaged by this office to investigate the disappearance of the drovers of the ore wagons lately come into town without them.</p>
+<p>They are deputized for this purpose alone. You are asked to answer their questions honestly and to give them such aid as they require. The town guard will assist on request. This writ does not extend to officers of the Crown or other matters of the town.</p>
+<p>Given under my hand and seal at Gristmere, 6 Sunsebb, 587 CY.</p>
+<p><em>Luella De Bethencourt, Bailiff</em></p>
+</blockquote>
+<h3>Where is Prentis Vole, the Crown’s Tax Collector?</h3>
+<ul>
+<li>The Wardens head deeper into the dense, almost city-like center of Gristmere.  The streets seem filled with activity, but as the Wardens approach, the street seem to clear of people.  The sight of very dangerous looking people and <strong>Owlbert</strong> is enough for the townsfolk to find business anywhere else.</li>
+<li>Heading to the Weighing House looking for Prentis Vole, the Party finds that Vole is not there.  He’s apparently out touring the farms around Gristmere.  This all according to the lead clerk for the Weighing House, a middle-aged halfling named <strong>Osmund Pike</strong>.  Pike shares little useful information and has a nervous disposition.</li>
+</ul>
+<h3>The Wardens interview the survivors</h3>
+<ul>
+<li>After purchasing a saddle for Owlbert, Jacques and the Wardens make their way to the Plowing Rooster.  There they meet the innkeeper, Maud Finch, who is expecting them.  Their rooms are ready, and Maud has one of the barmaids take the Party to <strong>Ferrin Cambray’s</strong> room.</li>
+<li>Cambray is lying in bed recovering.  He’s covered in bandages, but where his face and skin are exposed, you can see stitched wounds.  He was mangled.</li>
+<li>Stirring the young town guard, Jacques uses his medicine knowledge to try and identify the wounds but is unsuccessful.  The Wardens proceed to question the young man.</li>
+<li>Ferrin’s speech is garbled from his facial wounds and he’s wracked with pain, but he shares the following:
+<ul>
+<li>He and his superior, Persol Schmitz, were sent north to the forest camp in the Thistlemoors.  There they gathered some of the more dangerous folk that were tasked with guarding the road from the forest.</li>
+<li>They traveled a little further north, maybe a couple of hours, and discussed whether to stop to camp or do some nighttime reconnoitering.  While the conversation was happening on the wagon trail, the sun set and suddenly the group was ambushed.</li>
+<li>Creatures attacked from all around.  Ferrin could barely see in the dark, but all he could remember were large shadows, dark fur, large sharp teeth, and claws.  They were not men, but beasts.</li>
+<li>That’s all he remembered, accept the screams of his team.  Ferrin Cambray’s next memory was waking up in Gristmere.</li>
+</ul>
+</li>
+<li>Ferrin was attacked two-days ago.  He was the only survivor.  He was found by a search party from the forest camp and rushed back to Gristmere.</li>
+<li>The Wardens bid Cambray good day and move to the room of <strong>Idina De Bauvais</strong>, the woman from a local farm who was attacked.  She meets them at her door, and welcomes them in.</li>
+<li>Her appearance is much like Cambray’s, but she’s been healing for over a week.  She is managing the pain and is up and walking about — with the help of a cane.  After welcoming the Wardens into her room, she sits back down at a small desk where she’s been writing letters.</li>
+<li>Idina shares her story, or what she remembers from it.
+<ul>
+<li>She and her husband have a farm to the northeast of town.  About 10 days ago, she heard the chickens and sheep getting excited in the middle of the night.</li>
+<li>Idina went out to check on the animals and make sure no predators were about.</li>
+<li>Once she reached the sheep corrals, she was attacked by a creature from the shadows.  As if it appeared from nowhere, and yet she couldn’t make it out in the dark.</li>
+<li>It was all dark fur, large sharp yellow teeth, and claws.  In hear mind, she thought that it was too large to be a wolf, so maybe it was a black bear.  But she didn’t see for long.  It left when she heard the shouts of her husband and a couple of the farmhands.</li>
+<li>That was the last thing she remembered before waking up here at the Plowing Rooster.</li>
+</ul>
+</li>
+<li>Jacques also attempted to examine Idina’s wounds, and this time, he noticed a pattern.  While the teeth marks were extremely large, they definitely were canine in appearance.</li>
+<li>Then Jacques tapped into his divine connection and healed Idina De Bauvais.  With the wounds and pain suddenly gone, she was overcome with joy!  She grabbed the dragonborn cleric and led him in a circle around the center of center of the room.  Before Jacques knew what was happening, he found himself dancing a waltz.</li>
+<li>The Wardens share a goodnight, as the dusk turned into night.  Dell mentions that he can speak with animals.  He suggests that the Party go speak with the horses that returned with the driverless wagons.</li>
+</ul>
+<h3>Dell interviews another survivor, a horse</h3>
+<ul>
+<li>The Party makes their way through the quieter nighttime streets of Gristmere to the <strong>town stables</strong> where the ore wagon drivers keep their horses.  Dell quickly locates one of the horses.  With oats in hand, Dell has the attention of all horses in the stables.</li>
+<li>Dell question’s the horse, who shares the following details.
+<ul>
+<li>His “two-legs” were close to reaching the outer farmland of Gristmere as the sun set.  The two-legs chose to keep doing in the dark.</li>
+<li>After nightfall, the wagon was attacked on the road.  His two-legs were dragged off into the night screaming.  Then there was silence.</li>
+<li>The horse described the attackers and very large two-legs.  Larger than his hairless two-legs.  These attackers looked like beasts, similar to wolves or dogs.  They were large, shadowy in the dark, covered in fur, and attacked with teeth and claws.</li>
+<li>The attackers left the horses and the ore alone.  They were focused on his two-legs only.</li>
+</ul>
+</li>
+<li>After sharing some oats with the horses, Dell and the Wardens make their way back towards the Plowing Rooster, but the quiet of the night is disrupted.  The Party hears shouts and the ringing of bells.</li>
+</ul>
+<h2 id="the-wild-hunt-at-currin-farm">The Wild Hunt at Currin Farm</h2>
+<h3>Crisis on the farm</h3>
+<ul>
+<li>As the Wardens reach the noise, they see a group of townsfolk running through town and heading north.  Along the way they are shouting for people to follow and help.  It’s almost midnight.</li>
+<li>As the crowds passes through the <strong>North Gate</strong> and run by the outer residences, the Wardens can see a large fire to the northwest.  The Party overtakes the group and reaches the fire first.</li>
+<li>From a distance, the Wardens see a farmstead that is ablaze.  The barn is the center of the fire, as it’s engulfed in flames and the flames are spreading from the barn.  In the light of the fire, the Party can see the silhouettes of panic-stricken people running for their lives and the shapes of large bipedal beasts chasing them and revelling in the chaos.</li>
+<li>Jacques casts <em>disguise self</em> to make himself appear as a bipedal wolf with the goal of blending in.  While not quite as tall as the creatures in the fire, he is still taller than a person.  He approaches the chaos and the rest of the Wardens rush towards the rampaging beasts.</li>
+<li>Once the Wardens are close enough, they attack.  It’s just then, that Jacques notices that there is another human warrior in the firelight.</li>
+</ul>
+<h3>The Currin Farm fire</h3>
+<ul>
+<li>The Wardens find themselves on the <strong>Currin Farm</strong>, on the outskirts of the extended <strong>Gristmere</strong> settlement and slightly northwest of the town’s North Gate.</li>
+<li>The site of the farm is the stuff of nightmares.  The big barn at the center of the farmstead is engulfed in flames and spreading across the ground towards the Currins’ house and other neighboring structures.  The curtains of smoke cloud the crisp winter air and nearly obscure the full moon.</li>
+<li>The roaring fire lights up the whole area, casting bright light in the vicinity and dim light as far as 100-yards away.</li>
+<li>In front of the fires, the Wardens can see the <strong>silhouettes of figures</strong> running about near the barn and the house.  Some look like people running for their lives, while others are tall and broad, carrying polearms, and looking like <strong>hairy humanoid dogs</strong>.  The stories of <strong>Idina,</strong> <strong>Ferrin</strong>, and the Horse click into place as these large dog-like creatures fit the descriptions of the beasts in their stories.  These beasts tore apart the farmstead on a Wild Hunt.</li>
+</ul>
+<h3>The Beasts show themselves</h3>
+<ul>
+<li>
+<p>Brother Jacques takes in what is happening and turns to his trickster god, <strong>Olidammara</strong>, and casts <em>disguise self.</em>  The dragonborn cleric appears to transform into his vision of a <strong>werewolf.</strong></p>
+</li>
+<li>
+<p>Jacques approaches the first figure that he sees — a filthy <strong>human bandit</strong> standing lookout for the pack of beasts.  Jacques succeeds in not drawing the suspicion of the bandit.  The cleric’s disguise appears to be enough in this chaos.</p>
+</li>
+<li>
+<p>The remaining Wardens launch into an attack against these monstrous invaders of the Currin Farm.  Frances Smith rushes to the raging fire of the barn and finds himself quickly surrounded by multiple human bandits.  Vesper Stormshadow and Aether hang back and use their range to attack the tall rampaging beasts with crossbow bolts and evocation magic.</p>
+</li>
+<li>
+<p>Dell Avi’Oso reaches to into the mystery of his “Lady” and draws a cloud of <em>darkness</em> around him.  No one within sight of the goliath can see him, but with his devilsight, the giantkin is able to see through the magical dark.</p>
+</li>
+<li>
+<p>As the murderous vandals recognize that the Wardens have arrived, they turn their attention from the Currins and their farmhands and launch themselves at our heroes.  Now in the bright light of the flames, the Wardens can see their enemy.  <strong>Gnolls!</strong></p>
+</li>
+<li>
+<p>These anthropomorphic dog-men stand at around 7-8 feet tall and are covered in fur of various colors.  The gnolls carry spears and wear a mix of hide and leather armor.  But these creatures shouldn’t be confused for domesticated family dogs.  Instead, they resemble feral, wild dogs of the open plains.  They even make a laughing sound that sends chills down the spines of the Wardens, like hyenas.</p>
+</li>
+<li>
+<p>As the fighting begins, Brother Jacques has moved close to the burning barn.  Near where the clearing ends and the Currin’s grain fields begin, Jacques sees an unfamiliar person observing the fire and the fight.</p>
+</li>
+</ul>
+<h3>The Stranger with the golden eyes</h3>
+<ul>
+<li>Standing tall, this figure has the look of a <strong>seasoned soldier,</strong> but with the markings of the goddess Lydia on his tabard.  He has light features, dark, almost black hair, and golden eyes.  He is standing in a relaxed position, holding a halberd in his hands.</li>
+<li>When a gnoll opts to attack this stranger, Jacques see’s the newcomer more than hold his own.  As the gnoll and the soldier fight, the soldier gets the upper hand.  As the gnoll falters, Brother Jacques puts a dagger in the gnoll’s back, killing him.</li>
+<li>Leery of the “werewolf”, the stranger is reticent to approach, but Brother Jacques convinces him otherwise, and the two take up arms against the other gathering gnolls.</li>
+<li>Frances is quickly surrounded by the human bandits and rampaging gnolls.  As the Thrommel started to slice through enemy after enemy, the vandals’ leader emerges from one of the sheds.</li>
+</ul>
+<h3>Skarn the Red Jawed shows himself</h3>
+<ul>
+<li><strong>Skarn the Red Jawed</strong> announces himself to the combatants.  Standing almost 9-feet tall, Skarn towers over Frances and proceeds to tear through fighter with a glaive.  A powerfully built gnoll, Skarn is covered in ornamental jewelry of carved bone.  He is also adorned with tattoos on his torso.</li>
+<li>Knocking Frances to the ground, Skarn moves towards Vesper and Aether seeing them as soft targets.  The stranger has now moved across the battlefield to magically heal Frances and return the Thrommel to battle.</li>
+<li>Dell continues to support the rest of the party from his cloud of darkness, but as the stranger comes into view and passes across the Currin’s yard, something sparks in the goliath’s memory.  Then he hears the soldier sing verse and then <em>smite</em> the gnolls.  This is followed by another angelic song as the stranger heals and restores Frances to the battle.  As the pieces fall into place, Dell has a clear memory.</li>
+</ul>
+<h3>Dell’s memory of the Battle of Critwall Bridge</h3>
+<ul>
+<li>During the <strong>Greyhawk Wars</strong>, Dell and his family were forced to flee south from their home in the <strong>Shield Lands</strong> and find sanctuary in the <strong>Kingdom of Furyondy</strong>.  As Dell and his mother crossed the <strong>Critwall Bridge</strong> into Furyondy, they were among the thousands of refugees crossing into the <strong>City of Critwall</strong> before the border fell.  With the <strong>Army of Iuz</strong> on their tail, hope was the only thing the Avi’Oso family had left.</li>
+<li>While crossing the Critwall Bridge, Dell could see the armies of Furyondy and their allies gather on the southern side of the Bridge.  As the last of the refugees ran across as a giant mob, the allied forces of Furyondy clashed directly with the evil forces of the Old One.  Outnumbered, the Furyondian soldiers began to buckle — trying to hold on long enough for the remaining refugees to make it across.</li>
+<li>The defensive line was about to break, and with it the <strong>Battle of Critwall Bridge</strong>, but a young officer began to sing.  The song carried over the din of battle and the terrified screams of the refugees.  The song rose above the carnage and filled the sky with pureness and vitality.  As the song continue, the backs of the Furyondian soldiers stiffened, their movements quick and true, and the defensive line held.  At least held long enough for the last of the refugees to cross and for the <strong>King Belvoir’s</strong> men to destroy the Critwall Bridge and halting the invasion.</li>
+<li>Dell clearly saw that young man with golden eyes and an achingly sweet voice stop evil in its tracks.  In that moment in Gristmere and all those years later, Dell recognizes the man who saved his life and his mother’s.  Once again, the cosmic plans of the gods and their agents seem to be at play around the Wardens.</li>
+</ul>
+<h3>Aether faces a mystery</h3>
+<ul>
+<li>Aether hangs back from the crux of the fighting but finds himself the target of the fierce and deadly Skarn the Red Jawed.  Before the young mage is torn apart, Frances arrives to draw Skarn’s attention.  Despite the nearly coming face-to-face with the leader of these vandals, Aether is mesmerized by the fire raging in and around the barn.</li>
+<li>Aether watches the flames dance and jump about.  He peers into the elemental center of the flames, feeling like something <strong>essential</strong> calls to him.  There is something more in the flames.  He starts pulling wisps of flame and hot air all the way from the barn and into his hands.  He plays with the fire between his fingers, and recalling firm arcane verse, he sends the flames like rockets at the gnolls.  They catch on fire from the magical <em>firebolts</em>, including Skarn himself.</li>
+<li>Before long, the Wardens gain the upper hand and defeat the pack of gnolls and their human allies.  The fight is over, but the fire rages on.  By this time, the town’s people have arrived with buckets.  They form a <strong>fire brigade</strong> from the farm’s well and begin extinguishing the various fires around the farmstead.  Although the barn collapse and is a total loss, the rest of the farm, including the Currin’s house, was spared.</li>
+</ul>
+<h3>Vanquishing the enemy and helping the victims</h3>
+<ul>
+<li>Brother Jacques worked with the Currin family to administer proper rites to the two farmhands that were murdered by Skarn and his gang.  He also spent time consoling <strong>Sally Currin</strong>, wife and mother of the family.  <strong>Robert Currin</strong>, husband and father, joined the fire brigade and afforded Frances and the new stranger to join the rest of the Wardens.</li>
+<li>Dell used this time to examine the corpse of Skarn.  In addition to the ornamental bone jewelry, the goliath examined the gnoll’s tattoos.  Of all the tattoos, two stood out immediately for Dell.  The first tattoo was a large dark spiral on Skarn’s chest — the familiar <strong>symbol of Iuz</strong>.  The other tattoo is a name, <strong>Vrak</strong>.  Dell recognized this tattoo from the lands of <strong>the Horned Society</strong>.  It indicates whose property the bearer of the tattoo belongs too.  Skarn’s life is bonded to this Vrak as a slave.</li>
+<li>Dell infers from this information that these are not the only gnolls terrorizing the region.  Skarn has a boss, and the Wardens business with these Gristmere ore wagons is not finished.</li>
+<li>Once the fires are extinguished and townsfolk are determining how to best help the Currin family, the Wardens gather to discuss next steps.  They also get a chance to meet the stranger who fought with them.</li>
+</ul>
+<h3>Theron shares his background with the Wardens</h3>
+<ul>
+<li>
+<p>He announces himself as <strong>Theron Lydane</strong>, a paladin in service to protecting the vulnerable.  He explains that he is from the City of Greyhawk and is a veteran of the Greyhawk Wars, fighting with the Kingdom of Furyondy.  Since the end of the war, he has been traveling the Kingdom looking to protect the weak and help people find justice.  Theron continues to explain that recently he was drawn to Gristmere after having <em>vivid dreams about Standing Stones shrouded in gleaming transparent veils of light.</em></p>
+</li>
+<li>
+<p>While in Gristmere, he has been concerned with the missing wagon drivers, but he’s also taken a particular interest in <strong>Prentis Vole</strong>, the Crown’s Tax Collector.  While only a hunch, the paladin expresses that he feels like there is something more to Vole.</p>
+</li>
+<li>
+<p>Dell takes an opportunity to share his memory.  The goliath explains how he was there at the Battle of Critwall Bridge.  Dell witnessed the miracle caused by Theron and his song.  Once the defensive line held, Dell and his mother survived.  That this happened just as it seemed all hope was lost.  Theron humbly acknowledged that Dell spoke the truth.</p>
+</li>
+<li>
+<p>The last thing that Theron shared is that his life’s project is collecting the pieces of an <strong>ancient sacred song</strong>, the song he channeled at the Battle of Critwall Bridge.  While the paladin does not know all of the verses of the song, the verses that he did know helped him touch a old and forgotten magic.  While in the vicinity of Gristmere, earthquake tremors hit the region.  Some say they came from the direction of lands to the south of <strong>Morrowick</strong>.  The tremors reached Theron, he lost a key piece of the song.  A <strong>lynchpin note structure</strong> that supports the song.  The paladin is blocked from this knowledge, and so his incomplete song does not work at all.  He is searching to repair this memory, access his knowledge of the sacred song, and find the remaining lost verses.</p>
+</li>
+<li>
+<p>The Wardens choose to welcome this hedge knight, a wayward paladin, into their fold.  Theron was now a Warden of Stoneford.</p>
+</li>
+<li>
+<p>Regrouping, the Party discusses next steps.  Some mention returning to town and picking back up tomorrow.  Others share that tomorrow may be too late.  If the gnolls were willing such a risky action as attacking the Currin Farm, then something might be happening.  Better to push north and put an end to this Vrak right now.</p>
+</li>
+<li>
+<p>Using some trickery from Olidammara, Brother Jacques imbues a brief rest with more vitality than should be possible.  The Wardens feel rejuvenated and choose to leave immediately north for the camp in the <strong>Thistlemoor Forest</strong>.</p>
+</li>
+</ul>
+<h2 id="the-hunt-for-huntmaster-vrak">The Hunt for Huntmaster Vrak</h2>
+<h3>The Wardens search for Vrak and the remaining Gnolls</h3>
+<ul>
+<li>With the situation at the Currin’s farm under control, Frances manages to locate and track the gnolls’ footprints.  The Wardens gather their gear and head north, following the tracks.</li>
+<li>Overhead the clouds start to blot the night sky and shroud the full moon.  Soon, the Party feels the frost on their cheeks from snow flurries.  The snow doesn’t stick but still makes it clear that <strong>Winter</strong> has arrived.</li>
+<li>The Wardens push through the rest of the night and into the next morning.  The tracks keep pointing north and run parallel along the wagon trail.  This was no small feat as heavy rains mixed with sleet now fell from the charcoal gray sky.</li>
+<li>Soaked, cold, muddy, and tired, the Wardens see their objective.  The Thistlemoor Forest stands to the east and across the wagon trail from the Party.  By late-morning, the Wardens reach the northwest corner of the forest, where the <strong>posse</strong> from Gristmere have their <strong>camp</strong>.</li>
+<li>The approach to camp is eerily quiet, which might be expected given the hard-driving frozen rain.  That being said, no guard watch was present.  No one was posted to issue a challenge to any visitors.</li>
+</ul>
+<h3>The remains of the Thistlemoor Posse Camp</h3>
+<ul>
+<li>Slowly and carefully, the Wardens creep their way into the Thistlemoor and find the half-constructed palisades of the camp.  The men and women of the camp were still establishing a more permanent defense, but the posse members were nowhere to be found.  Worse still, the camp looked trashed with collapse and torn tents, broken supply crates, and broken makeshift furniture.</li>
+<li>Then Dell notices <strong>the bodies</strong> — more than a dozen — hanging from the trees.  Every corpse is unrecognizable as they have been flayed and mutilated.  Horrified, the Wardens work to cut down the bodies and prepare them for release.</li>
+<li>In the camp area, Dell builds a small pyre for the dead townsfolk and uses his flask of oil for fuel.  He shares with Jacques that in the Shield Lands, the dead are often released of their mortal coils by fire.  As the bodies burn, the Party considers what decimation and defilement of the camp means.</li>
+</ul>
+<h3>The forest fire</h3>
+<ul>
+<li>It’s at this point Corvus tips Dell off that the funeral pyre has reached the forest canopy and is starting to spread.  The Wardens leap into action.  Taking their weapons, the heroes reach up, climb, and fly into the trees to start chopping off branches and boughs catching fire.  With time, the Wardens manage to get control of the situation.</li>
+<li>Dell and Frances, still determined to properly handle the dead, take the charred and greasy bodies from the pyre and carry them towards the road.  Along the way, both adventures needed to pause and wretch their meager breakfasts.  Ultimately, they are able to rebuild the pyre and properly send the dead on their way.</li>
+</ul>
+<h3>Frances presents a plan</h3>
+<ul>
+<li>Back at camp, Frances examines the patterns of tracks at the northwest corner of the Thistlemoor.  The tracks form one <strong>big group of gnolls and humans</strong> came from the north and gathered outside the forest.  First the group of tracks appear to enter the forest, then the tracks appear to emerge back out of the forest and split.  One group peels off and travels to the <strong>west and south</strong>.  The second group marches back <strong>north</strong>.</li>
+<li>After some consulting, the Wardens posit that the group that traveled south is Skarn’s team of vandals.  Maybe the second group that returned north is Vrak’s remaining forces.  Anyhow, this force arrived at the Thistlemoor and slaughtered the camp.  Then Skarn led his team south to attack the Currin Farm.  This is no doubt an escalation by this bandit tribe of Iuz.</li>
+<li>After some thought, the Thrommel forms a plan.  Vrak and his thugs may still be near the Thistlemoor.  Frances suggests that instead of chasing Vrak north, that the Wardens might be able to lure Vrak back to the camp.</li>
+<li>The funeral pyre and the campfire in the forest were now sending smoke high up into the clouds.  The heavy rains had let up and visibility to the horizon improved.  Maybe Vrak’s team will see fresh activity at the camp and return.</li>
+<li>Frances redesigns the layout of the camp to be confined in a manner that could create a tactical advantage.  He directs Theron and Dell to help move sections of the palisades around.  Securing the sections into walls, Frances creates <strong>a funnel</strong> — with a wider opening to the north for Vrak’s men to enter, a wide space for the camp, and a narrowing to the south where the Wardens would be waiting.</li>
+<li>Meanwhile, Jacques and <strong>Owlbert</strong> dug a perimeter trench to the west of the camp.  The trench should channel the enemy to the northern entrance of the funnel.  The trench also included a <strong>pit-trap</strong> near the palisades wall.</li>
+<li>At this point, the sun set hours ago.  The Wardens seek warmth around the campfire and planned to rest for the night.  Watches were set and the party settled into their bedrolls.  As the night continues, the clouds blow out and the rain stopped.  Soon the full moon and starts are visible through the charred tree canopy.</li>
+</ul>
+<h3>No rest with the arrival of Huntmaster Vrak</h3>
+<ul>
+<li>During Frances’ watch, he hears a yelp outside of the palisades.  From the direction and distance, it seems that someone fell into Jacques’ pit-trap.  Going to investigate, the farmer-turned-fighter quickly finds himself surrounded by <strong>gnoll warriors</strong> — some larger and more dangerous than Skarn’s crew.</li>
+<li>The Wardens are called to alarm, grab their weapons, and put the funnel plan in action.</li>
+<li>The Wardens each attempt to lure the gnolls inside the palisades and into the camp area.  Frances and the rest of the Wardens start to fall back into the narrow part of the funnel, and the gnolls follow.  This proves to be a close call for Frances.  As he tries to fall back, the gnolls get the jump on him and try to pin him down.  Fortunately for Frances, he succeeds in avoiding most of their attacks and escapes to the funnel.</li>
+<li>Once Frances is out of the way, Jacques mounts Owlbert using the brand-new saddle and reins.  Once mounted, the green dragonborn surveys a large pack of gnoll combatants and breathes a <em>thick cone of poison vapor</em>.  While none die from the breath weapon, the gnolls as a group are severely injured.  Jacques then falls back to the narrow end of the funnel</li>
+<li>Dell and Theron form a defensive front at the narrow section, while Frances and Jacques with Owlbert stand behind and look for opportunities to attack.  At the same time, <strong>Corvus</strong> attempts to surprise various enemies by attacking while <em>invisible</em>.</li>
+<li>The clashes happen quickly through the camp, but it's the arrival of <strong>Huntmaster Vrak</strong> that draws attention.  The gnolls started maintaining some distance from the Wardens, as the gnolls learned the dangers of these new foes.  For example, Dell’s activation of his <em>Armor of Agathys</em> created a deadly choice for getting close to the goliath.  So, the gnolls looked for cover where they could and launched spears.</li>
+</ul>
+<h3>To funnel, or to not funnel…</h3>
+<ul>
+<li>Impatient, the Wardens <em>abandon the funnel plan</em> and fan back out in the camp area.  While the Wardens appeared to have the upper hand, the tide of the battle flipped in the center of the camp.</li>
+<li>Huntmaster Vrak, a nearly 9-foot tall gnoll warrior, nimbly shifted around the battlefield and quickly battered Theron and Frances.  With a bite into Theron’s shoulder, Vrak brought the paladin to the ground unconscious.  Then after multiple cracks of his glaive on Frances, Vrak sent the Thrommel into a bloody unconscious state.</li>
+<li>Jacques is able to heal the fighter and return Frances to consciousness.  Frances then pushed himself to Theron and administered a healing potion.  With both Frances and Theron back in the fight, the tide of battle shifted again.</li>
+<li>The gnoll thugs are dwindling, but Vrak still looks hungry for death — whether that’s the Wardens or himself.  The fight is not over.</li>
+</ul>
+
+</section>
+<p class="when">To be continued…</p>
+<div class="jump turn"><a href="chronicle-6.html">← Previous part</a><a href="chronicle.html">All parts</a></div>
+</main>
+<footer><p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p></footer>
+</body>
+</html>
