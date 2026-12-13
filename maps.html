@@ -5,40 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Map Room - The Wardens of Stoneford</title>
-<style>
-@font-face{font-family:'UnifrakturCook';font-weight:700;src:url(fonts/unifrakturcook-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'EB Garamond';font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'EB Garamond';font-weight:600;src:url(fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'IM Fell English SC';font-weight:400;src:url(fonts/im-fell-english-sc-latin-400-normal.woff2) format('woff2')}
-body{margin:0;background:#e9d9ae;color:#2b1d10;font-family:'EB Garamond',Georgia,serif}
-header{background:#2a160c;border-bottom:6px double #b8892b;padding:28px 24px 18px;text-align:center}
-h1,h2{font-family:'UnifrakturCook',Georgia,serif;font-weight:700}
-h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.15;color:#f3d58a}
-header p{margin:6px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:19px;color:#f6ebcd}
-main{max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-direction:column;gap:40px}
-section{background:#f6ebcd;border:1px solid #b8892b;outline:3px double #b8892b;outline-offset:4px;padding:24px 28px}
-h2{margin:0 0 18px;font-size:30px;color:#8e1f14;border-bottom:2px solid #b8892b;padding-bottom:4px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
-.card{background:#fbf3da;border:2px solid #b8892b;display:flex;flex-direction:column}
-.card img{display:block;width:100%;height:auto;border-bottom:4px double #b8892b}
-.body{padding:14px 16px 18px}
-h3{margin:0;font-size:24px;color:#1f3a6e}
-.kind{margin:4px 0 0;font-family:'IM Fell English SC',Georgia,serif;font-size:17px;color:#8e1f14}
-.meta{margin:2px 0 0;font-size:16px}
-.bio{margin:12px 0 0;padding-top:12px;border-top:1px dotted #b8892b;font-size:18px;line-height:1.5}
-.associate{max-width:520px;flex-direction:row}
-.associate img{width:170px;object-fit:cover;align-self:stretch;border:0;border-right:4px double #b8892b}
-.associate h3{font-size:21px}
-.associate .bio{font-size:17px}
-@media (max-width:520px){section{padding:18px 14px}main{padding:28px 14px}.associate{flex-direction:column}.associate img{width:100%;border-right:0;align-self:auto}}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:12px}nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;font-family:'IM Fell English SC',Georgia,serif;font-size:18px;text-decoration:none;color:#f6ebcd;border-bottom:2px solid #1f3a6e}nav a[aria-current]{border-color:#b8892b}
-.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.jump a{display:flex;align-items:center;min-height:44px;padding:0 14px;background:#f6ebcd;border:1px solid #b8892b;color:#8e1f14;text-decoration:none;font-family:'IM Fell English SC',Georgia,serif;font-size:17px}
-.npc{padding:14px 16px 16px}.last{margin:auto 0 0;padding-top:12px;font-size:16px;color:#1f3a6e}
-.home a{text-decoration:none;text-align:center;color:inherit;min-height:90px;justify-content:center}
-.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.map{display:block;max-width:1100px;margin:0 auto}.map img{display:block;width:100%;height:auto;max-height:90vh;object-fit:contain}.note{text-align:center}
-footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-size:15px;line-height:1.5}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
@@ -48,7 +15,7 @@ footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-
 </header>
 <main>
 <p class="note">Select a map to open it full size. Use your browser's Back button to return.</p>
-<div class="jump"><a href="#progress">The Road of the Wardens</a><a href="#eastern-furyondy">Eastern Furyondy</a><a href="#northern-marches">The Northern Marches</a><a href="#brackenveil">Stoneford, Brackenford and the Brackenveil</a><a href="#stoneford">Stoneford</a><a href="#brackenford">Brackenford</a><a href="#gristmere">Gristmere</a><a href="#willip">Willip</a></div>
+<div class="jump"><a href="#progress">The Road of the Wardens</a><a href="#eastern-furyondy">Eastern Furyondy</a><a href="#northern-marches">The Northern Marches</a><a href="#brackenveil">Stoneford, Brackenford and the Brackenveil</a><a href="#stoneford">Stoneford</a><a href="#brackenford">Brackenford</a><a href="#crypt-map">The Seekers' Map</a><a href="#gristmere">Gristmere</a><a href="#northern-reaches">Gristmere, Northern Reaches</a><a href="#willip">Willip</a></div>
 <section id="progress">
 <h2>The Road of the Wardens</h2>
 <p class="note">Where the Wardens have traveled. A schematic, not to scale.</p>
@@ -75,9 +42,19 @@ footer{max-width:820px;margin:0 auto;padding:0 24px 32px;text-align:center;font-
 <h2>Brackenford</h2>
 <a class="map" href="maps/brackenford.jpg"><img src="maps/brackenford.jpg" alt="Map: Brackenford" width="1254" height="1254" loading="lazy"></a>
 </section>
+<section id="crypt-map">
+<h2>The Seekers' Map to the Crypt of 100 Kings</h2>
+<p class="note">Taken from the Seekers at the Crypt of 100 Kings.</p>
+<a class="map" href="maps/crypt-map.jpg"><img src="maps/crypt-map.jpg" alt="Map: The Seekers' Map to the Crypt of 100 Kings" width="1448" height="1086" loading="lazy"></a>
+</section>
 <section id="gristmere">
 <h2>Gristmere</h2>
 <a class="map" href="maps/gristmere.jpg"><img src="maps/gristmere.jpg" alt="Map: Gristmere" width="1111" height="1415" loading="lazy"></a>
+</section>
+<section id="northern-reaches">
+<h2>Gristmere, Northern Reaches</h2>
+<p class="note">Incidents and places north of Gristmere during the ore wagon crisis.</p>
+<a class="map" href="maps/gristmere-north.jpg"><img src="maps/gristmere-north.jpg" alt="Map: Gristmere, Northern Reaches" width="1672" height="940" loading="lazy"></a>
 </section>
 <section id="willip">
 <h2>Willip</h2>
