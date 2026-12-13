@@ -213,3 +213,7 @@ nav a[href="gods.html"]::before,.home a[href="gods.html"]::before{background-ima
 /* Deity symbols on the Gods page */
 .card.god img.symbol{display:block;width:120px;height:120px;margin:0 auto 10px;border:0}
 .card.god h3,.card.god .kind{text-align:center}
+
+/* Ledger tables inside Chronicle quotes */
+.story table{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}
+.story th,.story td{border:1px solid var(--gold);padding:4px 8px;text-align:left}
