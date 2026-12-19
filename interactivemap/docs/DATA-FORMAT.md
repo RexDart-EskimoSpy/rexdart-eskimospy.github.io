@@ -814,7 +814,7 @@ the map, letting players navigate to adjacent maps or open off-map locations.
 | `locationId` | number | if `action` | The `id` of the location entry to open (must exist in this map's `locations` array). |
 | `edge` | string | | `"corner"` — place tab in the diagonal corner cell (default for diagonal dirs). `"h"` — force into cardinal band same side as N or S. `"v"` — force into sideband same side as E or W. |
 | `labelDir` | string | | `"h"` (horizontal, default) or `"v"` (stack label above/below arrow). |
-| `labelSide` | string | | `"after"` (label right of arrow) or `"before"` (label left of arrow). Defaults are set per direction: N/S/E → `"after"`, W → `"before"`, NE/SE → `"after"`, NW/SW → `"before"`. |
+| `labelSide` | string | | `"after"` (label after arrow in DOM order) or `"before"` (label before arrow in DOM order). Visual meaning depends on `labelDir`: for `"h"` (horizontal) `"after"` = right of arrow; for `"v"` (vertical) `"after"` = below arrow. Defaults are set per direction: N → `"before"`, S/E → `"after"`, W → `"before"`, NE/SE → `"after"`, NW/SW → `"before"`. |
 | `type` | string | | Type icon to show alongside the label. Any value from the [type vocabulary](#type-vocabulary). Common: `"map"` for interactive maps, `"town"` for settlements. |
 | `icon` | string | | Overrides `type` for the icon only (useful when you want a different icon than the type would imply). Same vocabulary as `type`. |
 
@@ -822,8 +822,8 @@ the map, letting players navigate to adjacent maps or open off-map locations.
 
 | `dir` | Default band | Default `labelSide` |
 |-------|-------------|---------------------|
-| `n`   | N band      | `after` (label right of arrow) |
-| `s`   | S band      | `after` |
+| `n`   | N band      | `before` (label above arrow — N uses vertical layout) |
+| `s`   | S band      | `after` (label below arrow — S uses vertical layout) |
 | `e`   | E band      | `after` |
 | `w`   | W band      | `before` (label left of arrow) |
 | `ne`  | NE corner (or N band if `edge:"h"`) | `after` |
