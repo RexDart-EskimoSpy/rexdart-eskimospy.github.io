@@ -2272,7 +2272,7 @@
           btn.innerHTML = `${dot}${typeIcon(loc.type)}${esc(loc.name)}`;
           btn.addEventListener('click', () => {
             closeLoclist();
-            if (loc.coords) scrollToHotspot(loc);
+            if (loc.coords && !noAutoFocus) scrollToHotspot(loc);
             setTimeout(() => openDrawer(loc, rect), 150);
           });
           loclistBody.appendChild(btn);
@@ -2284,7 +2284,7 @@
           btn.innerHTML = `<span class="loclist-dot unknown" aria-hidden="true"></span>${typeIcon(loc.type)}${esc(loc.name)}`;
           btn.addEventListener('click', () => {
             closeLoclist();
-            scrollToHotspot(loc);
+            if (!noAutoFocus) scrollToHotspot(loc);
             setTimeout(() => {
               const vp = document.querySelector('.map-viewport');
               const r  = vp.getBoundingClientRect();
