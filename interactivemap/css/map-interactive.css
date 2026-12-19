@@ -1,0 +1,1420 @@
+/* ==========================================================================
+   map-interactive.css
+   Shared styles for all interactive map pages (map-*.html).
+   Requires the site's style.css to be loaded first (uses its CSS variables).
+   ========================================================================== */
+
+/* ---- Page overrides: full-bleed map, no max-width on main ---- */
+main.map-page { max-width: none; padding: 0; gap: 0; }
+
+/* Disable double-tap zoom on iOS Safari.
+   user-scalable=no in the viewport meta is ignored by iOS 10+ for accessibility reasons.
+   touch-action:manipulation is the only reliable way to suppress double-tap zoom while
+   still allowing single-finger pan and programmatic pinch-zoom on the map viewport. */
+html { touch-action: manipulation; }
+
+/* ---- Toolbar ---- */
+.map-toolbar {
+  max-width: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: var(--cream);
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  /* No z-index — sticky works without it. Omitting z-index means no stacking
+     context is created; #map-picker-panel (fixed, z-index:9400) paints above
+     the toolbar as a result. See z-index inventory in PLAN.md. */
+}
+@media (min-width: 900px) {
+  .map-toolbar { padding-left: 80px; padding-right: 80px; }
+}
+.map-zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+#btn-locations { margin-left: auto; } /* push Locations to right end of toolbar */
+/* Zoom −/+ icon buttons: fixed 32×32 square */
+#btn-zoom-out,
+#btn-zoom-in {
+  width: 32px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+  justify-content: center;
+}
+/* Zoom % label: fixed width, text-only */
+.map-zoom-label {
+  width: 52px;
+  min-height: 32px;
+  padding: 0;
+  text-align: center;
+  font-size: 14px !important;
+  font-family: 'EB Garamond', Georgia, serif !important;
+  letter-spacing: 0.02em;
+  justify-content: center;
+}
+.map-toolbar-btn, .map-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 14px;
+  background: var(--cream);
+  border: 1px solid var(--gold);
+  color: var(--crimson);
+  text-decoration: none;
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.map-toolbar-btn:hover, .map-back:hover {
+  background: #fff8e4;
+  border-color: var(--crimson);
+}
+.map-toolbar-btn img, .map-back img { width: 18px; height: 18px; }
+/* ---- Map viewport: scrollable/pannable ---- */
+/* Flex row: gutter | viewport | gutter — gutters are outside the viewport so
+   touches on them reach the page scroll instead of the JS pan handler. */
+.map-viewport-row {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+.map-gutter {
+  flex: 0 0 12px;
+  background: var(--parchment);
+}
+.map-gutter:first-child {
+  border-right: 1px solid #b8892b;
+}
+.map-gutter:last-child {
+  border-left: 1px solid #b8892b;
+}
+
+.map-viewport {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--parchment);
+  /* Height: fill remaining viewport below toolbar + site header.
+     padding-bottom reserves space for mobile browser chrome + home indicator. */
+  height: calc(100vh - 180px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  cursor: grab;
+  box-sizing: border-box;
+}
+.map-viewport:active { cursor: grabbing; }
+/* On mobile, add extra bottom breathing room for browser controls */
+@media (max-width: 899px) {
+  .map-viewport {
+    height: calc(100vh - 140px);
+    padding-bottom: max(env(safe-area-inset-bottom, 0px), 60px);
+  }
+}
+
+/* ---- Map wrap: image + SVG overlay ---- */
+/* Width/height on both the image and the wrap are set directly by JS (syncWrapSize).
+   No CSS transform is used — this keeps the SVG coordinate space aligned with the image. */
+.map-wrap { position: relative; display: inline-block; }
+.map-wrap img {
+  display: block;
+  /* JS sets width/height inline; defeat any CSS constraints that could override them */
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: unset !important;
+  /* Prevent browser native image-drag from intercepting pointer events */
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.map-svg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none; /* individual rects set their own pointer-events */
+}
+
+/* ---- Hotspots ---- */
+.hotspot-known {
+  fill: rgba(142,31,20,0.20);
+  stroke: var(--crimson);
+  stroke-width: 1.5;
+  pointer-events: all;
+  cursor: pointer;
+}
+.hotspot-known:hover, .hotspot-known:focus {
+  fill: rgba(142,31,20,0.38);
+  stroke: var(--crimson);
+  stroke-width: 2;
+  outline: none;
+}
+.hotspot-selected {
+  fill: rgba(31,58,110,0.45);
+  stroke: var(--blue);
+  stroke-width: 3;
+}
+.hotspot-selected:hover, .hotspot-selected:focus {
+  fill: rgba(31,58,110,0.60);
+  stroke: var(--blue);
+}
+.hotspot-unknown {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+  cursor: default;
+}
+/* DM: uncomment to reveal unknown hotspots */
+/* .hotspot-unknown { fill: rgba(184,137,43,0.07); stroke: var(--gold); stroke-width: 1; cursor: pointer; } */
+.hotspot-legend {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+  cursor: pointer;
+}
+.hotspot-legend:hover,
+.hotspot-legend:focus { outline: none; }
+
+/* Future outline-only mode (overrides hotspot-known fill) */
+/* .hotspot-known { fill: transparent; stroke: var(--gold); stroke-width: 1.5; } */
+
+/* ---- Tooltip ---- */
+#map-tooltip {
+  position: fixed;
+  pointer-events: none;
+  display: none;
+  align-items: center;
+  gap: 5px;
+  background: var(--brown);
+  color: var(--gold-title);
+  border: 1px solid var(--gold);
+  padding: 4px 11px;
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 14px;
+  z-index: 500;
+  white-space: nowrap;
+}
+/* When tooltip is visible (display:block set by JS), use flex for icon alignment */
+#map-tooltip[style*="block"] { display: flex !important; }
+
+/* ---- Shared backdrop ---- */
+#map-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(42,22,12,0.45);
+  z-index: 300;
+}
+#map-backdrop.open { display: block; }
+
+/* ---- Detail drawer (right on desktop, bottom sheet on mobile) ---- */
+#map-drawer {
+  position: fixed;
+  z-index: 400;
+  background: var(--card);
+  border: 2px solid var(--gold);
+  outline: 3px double var(--gold);
+  outline-offset: 3px;
+  overflow: hidden;
+  display: flex;
+  /* Only animate transform (open/close slide). Height/width are set directly
+     during drag — no transition there or the drawer lags behind the finger. */
+  transition: transform .25s ease;
+}
+/* Desktop: right-side panel — flex row: handle on left, scroll content on right */
+@media (min-width: 900px) {
+  #map-drawer {
+    top: auto; right: 0; bottom: 0;
+    height: 100vh;      /* fallback for browsers without dvh */
+    height: 100dvh;     /* shrinks when mobile address bar is visible */
+    width: 360px;
+    flex-direction: row;
+    transform: translateX(100%);
+    border-right: none;
+  }
+  #map-drawer.open { transform: translateX(0); }
+  /* Grip state: collapse height to header strip, anchored at bottom */
+  #map-drawer.grip {
+    transform: translateX(0);
+    width: 360px;
+    height: 64px;
+  }
+  #map-drawer.grip .drawer-scroll { overflow: hidden; }
+}
+/* Mobile: bottom sheet — flex column: handle on top, scroll content below */
+@media (max-width: 899px) {
+  #map-drawer {
+    left: 0; right: 0; bottom: 0;
+    height: 60vh;
+    flex-direction: column;
+    transform: translateY(100%);
+    border-bottom: none;
+    will-change: transform;
+  }
+  #map-drawer.open { transform: translateY(0); }
+  /* Grip state: shrink height to header strip, stay at bottom */
+  #map-drawer.grip {
+    transform: translateY(0);
+    height: 64px;
+  }
+  #map-drawer.grip .drawer-scroll { overflow: hidden; }
+}
+
+/* Resize handle — desktop only (left edge drag to resize the panel) */
+.drawer-resize-handle {
+  display: none; /* hidden on mobile — header bar is the drag target there */
+}
+@media (min-width: 900px) {
+  .drawer-resize-handle {
+    display: block;
+    flex-shrink: 0;
+    width: 10px;
+    height: 100%;
+    cursor: ew-resize;
+    touch-action: none;
+    background: var(--gold);
+    opacity: 0.55;
+    transition: opacity .15s;
+    position: relative;
+  }
+  .drawer-resize-handle::after {
+    content: '';
+    position: absolute;
+    width: 4px; height: 36px;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--brown);
+    border-radius: 2px;
+    opacity: 0.6;
+  }
+  .drawer-resize-handle:hover,
+  .drawer-resize-handle:active { opacity: 1; cursor: grabbing; }
+}
+
+/* Inner scroll container */
+.drawer-scroll {
+  flex: 1 1 0;
+  min-height: 0; /* required for flex overflow to work */
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.drawer-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 12px;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  background: var(--parchment);
+  box-shadow: 0 2px 6px rgba(42,22,12,0.12);
+  z-index: 40; /* above .expand-btn (30) so the header stays on top when scrolling */
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.drawer-header:hover { background: #e2ceA0; }
+.drawer-header:active { cursor: grabbing; background: #d9c090; }
+/* Drag-pill hint above the title on mobile — signals "this is draggable" */
+@media (max-width: 899px) {
+  .drawer-header::before {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 7px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 2px;
+    opacity: 0.7;
+  }
+}
+.drawer-header h3 {
+  margin: 0;
+  font-size: 22px;
+  color: var(--blue);
+  line-height: 1.2;
+  /* Allow h3 to shrink so the action buttons don't get pushed off */
+  min-width: 0;
+  overflow: hidden;
+}
+/* In grip state: single-line with ellipsis — full name visible on hover via title attr */
+#map-drawer.grip .drawer-header h3 {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.drawer-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--crimson);
+  cursor: pointer;
+}
+/* Button group at the right of the drawer header — opts out of the header's
+   drag behaviour so button taps are never swallowed by pointerdown capture */
+.drawer-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  touch-action: auto;
+  cursor: auto;
+}
+.drawer-close:hover,
+.drawer-locs-btn:hover,
+.drawer-focus-btn:hover { background: #fff8e4; }
+.drawer-locs-btn,
+.drawer-focus-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--crimson);
+  cursor: pointer;
+}
+.drawer-close-icon {
+  fill: var(--crimson);
+  display: block;
+  transition: transform .25s ease;
+  transform: rotate(45deg); /* default: × (plus rotated 45°) */
+}
+/* In grip state the drawer is collapsed — icon shows as + (unrotated) */
+#map-drawer.grip .drawer-close-icon {
+  transform: rotate(0deg);
+}
+.drawer-body { padding: 16px 20px 24px; }
+.drawer-image-wrap { margin: -16px -20px 16px; position: relative; }
+.drawer-image { display: block; width: 100%; height: auto; border-bottom: 3px double var(--gold); }
+.drawer-image-caption { margin: 0; padding: 6px 20px 0; font-size: 13px; font-style: italic; color: var(--ink); opacity: .65; }
+
+/* ---- Carousel ---------------------------------------------------------- */
+.drawer-carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  margin: 0 0 16px;
+  border-radius: 4px;
+  touch-action: pan-y; /* allow vertical scroll/drawer-drag; handle horizontal ourselves */
+}
+.drawer-carousel-track {
+  display: flex;
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+.drawer-carousel-slide {
+  flex: 0 0 100%;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+.drawer-carousel-slide img {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border: 3px double var(--gold);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+.drawer-carousel-slide figcaption {
+  margin: 0;
+  padding: 6px 20px 0;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--ink);
+  opacity: .65;
+}
+.carousel-prev,
+.carousel-next {
+  position: absolute;
+  top: calc(50% - 10px); /* centre on image, not on caption */
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  border: none;
+  padding: 6px 8px;
+  cursor: pointer;
+  z-index: 20;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.drawer-carousel:hover .carousel-prev,
+.drawer-carousel:hover .carousel-next { opacity: 1; }
+.carousel-prev { left: 6px; }
+.carousel-next { right: 6px; }
+.carousel-dots {
+  position: absolute;
+  bottom: 32px; /* sits on the image above any caption */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+  z-index: 20;
+}
+.carousel-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  cursor: pointer;
+  box-shadow: 0 0 3px rgba(0,0,0,0.6);
+}
+.carousel-dot.active {
+  background: var(--gold);
+  box-shadow: 0 0 4px rgba(0,0,0,0.8);
+}
+
+/* ---- Expand button (lightbox trigger) ---------------------------------- */
+/* .drawer-carousel-slide already sits inside .drawer-carousel which is relative */
+
+.expand-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 30; /* above carousel chevrons (z-index: 20) */
+  transition: opacity 0.2s ease, background 0.15s ease;
+}
+.expand-btn:hover { background: rgba(0, 0, 0, 0.8); }
+
+/* Mobile: always visible — hover never fires on touch */
+@media (max-width: 899px) {
+  .expand-btn { opacity: 1; }
+}
+/* Desktop: hide until hover; cursor zoom-in is the primary hint */
+@media (min-width: 900px) {
+  .expand-btn { opacity: 0; }
+  .drawer-image-wrap:hover .expand-btn,
+  .drawer-carousel:hover   .expand-btn { opacity: 1; }
+  img[data-lightbox] { cursor: zoom-in; }
+}
+
+/* ---- Lightbox ---------------------------------------------------------- */
+#map-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#map-lightbox[hidden] { display: none; }
+
+.lightbox-figure {
+  position: relative;
+  margin: 0;
+  max-width: 92vw;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lightbox-img {
+  display: block;
+  max-width: 92vw;
+  max-height: 80vh;
+  object-fit: contain;
+  border: 3px double var(--gold);
+  border-radius: 4px;
+}
+
+.lightbox-caption {
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.75);
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid var(--gold);
+  cursor: pointer;
+  z-index: 10;
+}
+.lightbox-close:hover { background: rgba(0, 0, 0, 0.85); }
+.lightbox-close-icon {
+  fill: var(--gold);
+  display: block;
+}
+
+body.lightbox-open { overflow: hidden; }
+
+.drawer-section { margin-top: 14px; }
+.drawer-section:first-child { margin-top: 0; }
+.drawer-label {
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 15px;
+  color: var(--crimson);
+  margin: 0 0 4px;
+}
+[data-collapse] .drawer-label {
+  cursor: pointer;
+  user-select: none;
+}
+.drawer-text {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0;
+}
+.drawer-divider {
+  border: none;
+  border-top: 1px dotted var(--gold);
+  margin: 14px 0 0;
+}
+.drawer-npc {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.drawer-npc-portrait {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--gold-light);
+}
+.drawer-npc-portrait.drawer-npc-portrait--pc {
+  border-radius: 50% 50% 4px 4px;
+}
+.drawer-npc-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 2px;
+}
+.drawer-npc-name { color: var(--blue); font-weight: 600; }
+.drawer-npc-link { color: var(--blue); text-decoration: underline dotted; }
+.drawer-npc-link:hover { text-decoration-style: solid; }
+.drawer-npc-portrait-link { display: block; flex: 0 0 56px; }
+.drawer-npc-portrait-link .drawer-npc-portrait,
+.drawer-npc-portrait-link .drawer-npc-portrait--pc { flex: none; }
+.drawer-npc-role {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--crimson);
+  background: rgba(140,30,30,.08);
+  border: 1px solid rgba(140,30,30,.2);
+  border-radius: 3px;
+  padding: 0 5px;
+  margin-left: 6px;
+  vertical-align: middle;
+  line-height: 18px;
+  font-family: sans-serif;
+}
+.drawer-npc-note { color: var(--ink); opacity: .75; font-size: 14px; }
+
+/* ── NPC mini portrait carousel ─────────────────────────────────────────── */
+/* Fits in the same 56×56 slot as a regular portrait img.                   */
+.npc-mini-carousel {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  overflow: hidden;
+  border-radius: 4px;
+  border: 1px solid var(--gold-light);
+}
+.npc-mini-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+.npc-mini-carousel-img {
+  flex: 0 0 100%;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+/* Prev / next — hairline buttons on left/right edges */
+.npc-mini-prev,
+.npc-mini-next {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.42);
+  color: #fff;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 2;
+}
+.npc-mini-prev { left: 0; border-radius: 4px 0 0 4px; }
+.npc-mini-next { right: 0; border-radius: 0 4px 4px 0; }
+.npc-mini-carousel:hover .npc-mini-prev,
+.npc-mini-carousel:hover .npc-mini-next { opacity: 1; }
+/* Dot pips — centred strip at the bottom */
+.npc-mini-dots {
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  z-index: 3;
+  pointer-events: none;
+}
+.npc-mini-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  pointer-events: auto;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.npc-mini-dot.active { background: #fff; }
+
+/* ── NPC wide carousel (portraitStyle: "wide") ───────────────────────────── */
+/* Full-width carousel above the NPC name/note, same as location carousel    */
+/* but slightly shorter. Opt-in via portraitStyle:"wide" in the JSON.        */
+.drawer-npc--wide-carousel {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.drawer-npc--wide-carousel .npc-carousel--wide {
+  flex: 0 0 100%;
+  margin-bottom: 8px;
+}
+.npc-carousel--wide .drawer-carousel-slide img {
+  height: 160px;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ---- Section format modifiers ---- */
+.drawer-section--muted .drawer-label { opacity: .6; }
+.drawer-section--muted .drawer-text,
+.drawer-section--muted ul,
+.drawer-section--muted li,
+.drawer-section--muted p { opacity: .65; }
+.drawer-section--italic .drawer-text,
+.drawer-section--italic li { font-style: italic; }
+.drawer-section--callout {
+  background: rgba(184,137,43,.08);
+  border-left: 3px solid var(--gold);
+  border-radius: 2px;
+  padding: 8px 10px;
+  margin-top: 4px;
+}
+.drawer-section--callout .drawer-label { margin-bottom: 6px; }
+.drawer-label-subtitle {
+  display: block;
+  font-size: 12px;
+  font-family: sans-serif;
+  font-weight: 400;
+  color: var(--ink);
+  opacity: .6;
+  margin-top: 1px;
+}
+.drawer-section-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--gold);
+  font-size: 10px;
+  padding: 0 0 0 6px;
+  transition: transform .2s;
+  vertical-align: middle;
+}
+.section-icon { margin-right: 4px; vertical-align: middle; }
+
+/* ---- Connections list ---- */
+.drawer-connections { margin: 4px 0 0; padding-left: 16px; }
+.drawer-connections li { font-size: 15px; line-height: 1.5; color: var(--ink); margin-bottom: 4px; }
+.drawer-connections a { color: var(--blue); }
+
+/* ---- Block objects (mono/handout/parchment/paper/verse) ---- */
+.block { margin: 8px 0; }
+.block pre {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+  padding: 8px 10px;
+  background: rgba(0,0,0,.04);
+  border: 1px solid var(--gold-light);
+  border-radius: 3px;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.block-parchment pre,
+.block-handout pre {
+  background: var(--parchment, #fdf6e3) url(../art/parchment.svg);
+  border-color: #c8a84b;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 14px;
+}
+.block-paper pre {
+  background: #f8f8f8;
+  border-color: #ccc;
+  font-family: 'Courier New', Courier, monospace;
+}
+.block-verse pre {
+  background: transparent;
+  border: none;
+  border-left: 2px solid var(--gold);
+  padding-left: 12px;
+  font-style: italic;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 15px;
+}
+
+/* ---- Locations list flyout (right side) ---- */
+#map-loclist {
+  position: fixed;
+  z-index: 400;
+  top: 0;
+  top: env(safe-area-inset-top, 0px); /* clear iOS notch / address-bar safe area */
+  right: 0; bottom: 0;
+  width: min(340px, 90vw);
+  height: 100vh;      /* fallback for browsers without dvh */
+  height: 100dvh;     /* shrinks when mobile address bar is visible */
+  background: var(--card);
+  border-left: 2px solid var(--gold);
+  outline: 3px double var(--gold);
+  outline-offset: 3px;
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform .25s ease;
+}
+#map-loclist.open { transform: translateX(0); }
+
+.loclist-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 16px 10px;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  background: var(--card);
+  z-index: 10;
+}
+.loclist-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--crimson);
+}
+.loclist-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--crimson);
+  cursor: pointer;
+}
+.loclist-close:hover { background: #fff8e4; }
+.loclist-close-icon {
+  fill: var(--crimson);
+  display: block;
+}
+.loclist-body { padding: 8px 0 16px; }
+.loclist-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 16px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid rgba(184,137,43,0.2);
+  text-align: left;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 17px;
+  color: var(--ink);
+  cursor: pointer;
+  line-height: 1.3;
+}
+.loclist-item:hover { background: #fff8e4; }
+.loclist-item:last-child { border-bottom: none; }
+.loclist-dot {
+  flex-shrink: 0;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.loclist-dot.unknown { background: transparent; border: 1px solid var(--gold-light); }
+.loclist-dot-gap { flex-shrink: 0; width: 8px; height: 8px; } /* reserved slot — no dot */
+
+/* ---- Drawer grip ---- */
+/* Visible in "grip" state: drawer hidden, grip tab shows last location name.
+   Mobile: horizontal tab at bottom of viewport.
+   Desktop: vertical tab at right edge. */
+#map-drawer-grip {
+  display: none; /* hidden by default; shown when grip state is active */
+  position: fixed;
+  z-index: 410; /* above backdrop (300), same tier as drawer (400) */
+  background: var(--card);
+  border: 2px solid var(--gold);
+  outline: 2px double var(--gold);
+  outline-offset: 2px;
+  cursor: pointer;
+  user-select: none;
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 14px;
+  color: var(--crimson);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background .15s;
+}
+#map-drawer-grip:hover, #map-drawer-grip:focus {
+  background: #fff8e4;
+  outline-color: var(--crimson);
+  outline-width: 2px;
+}
+#map-drawer-grip[hidden] { display: none !important; }
+
+/* Mobile: tab at bottom, full width, drag handle on top */
+@media (max-width: 899px) {
+  #map-drawer-grip {
+    left: 0; right: 0; bottom: 0;
+    height: 44px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+    /* drag affordance strip at top */
+    border-top-width: 4px;
+    max-width: none;
+  }
+  #map-drawer-grip #drawer-grip-label {
+    max-width: calc(100vw - 40px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+/* Desktop: vertical tab at right edge */
+@media (min-width: 900px) {
+  #map-drawer-grip {
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    width: 32px;
+    padding: 14px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: none;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    /* rotate so text reads bottom-to-top (tab effect) */
+    transform: translateY(-50%) rotate(180deg);
+    max-height: 220px;
+  }
+}
+
+/* ---- Location type icons ---- */
+/* SVGs use width/height="1em" so font-size here drives the rendered size.      */
+/* Default 24px for list + tooltip; drawer title overrides to 28px.             */
+.loc-type-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  font-size: 24px;   /* controls SVG size in list and tooltip */
+  vertical-align: middle;
+  margin-right: 5px;
+  color: var(--gold);
+}
+/* Blank spacer — same slot as a real icon, no visible content.
+   Keeps name text aligned across all list rows regardless of icon presence.
+   (CSS grid on .loclist-item would also solve this but is unnecessary given
+   the spacer span approach.) */
+.loc-type-icon--empty {
+  width: 1em;   /* matches the SVG width="1em" at the current font-size */
+  height: 1em;
+}
+/* Drawer title: 28px, inherits blue from h3 */
+.drawer-header h3 .loc-type-icon { font-size: 28px; color: inherit; }
+/* Loclist icon: no extra margin — existing gap:8px on .loclist-item handles spacing */
+.loclist-item .loc-type-icon { margin-right: 0; }
+/* Neighbor tab: smaller icon, no extra margin (gap on .neighbor-tab handles spacing) */
+.neighbor-tab .loc-type-icon { font-size: 14px; margin-right: 0; color: inherit; }
+
+
+/* ---- PC reference inline links ---- */
+.pc-ref {
+  color: var(--gold);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.pc-ref:hover,
+.pc-ref:focus { color: var(--blue); text-decoration-style: solid; outline: none; }
+
+a.loc-ref { color: var(--blue); text-decoration: underline dotted; }
+a.loc-ref:hover,
+a.loc-ref:focus { text-decoration-style: solid; }
+
+a.npc-ref, span.npc-ref {
+  color: #5a3472;
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  font-weight: 600;
+  cursor: pointer;
+}
+a.npc-ref:hover, a.npc-ref:focus,
+span.npc-ref:hover, span.npc-ref:focus { color: #3d2050; text-decoration-style: solid; outline: none; }
+
+/* ---- PC portrait popover ---- */
+#pc-popover {
+  position: fixed;
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--parchment, #f5eed8);
+  border: 1px solid var(--gold);
+  /* NPC variant — overridden below when .npc-popover modifier is present */
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.28);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .15s, transform .15s;
+  /* hidden by default — .visible makes it appear */
+}
+#pc-popover.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+#pc-popover.npc-popover {
+  background: #f0eaf6;
+  border-color: #5a3472;
+}
+#pc-popover.god-popover {
+  background: var(--blue);
+  border-color: #c8b87a;
+  color: #fff;
+}
+.pc-popover-img {
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 50% 50% 4px 4px;
+  border: 2px solid var(--gold);
+}
+.npc-popover .pc-popover-img {
+  border-radius: 4px;
+  border: 2px solid var(--gold);
+}
+.god-popover .pc-popover-img {
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 2px solid #c8b87a;
+}
+.pc-popover-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pc-popover-label {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--blue);
+  line-height: 1.2;
+}
+.god-popover .pc-popover-label {
+  color: #fff;
+}
+.pc-popover-sub {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--crimson);
+  line-height: 1.2;
+}
+.pc-popover-domain {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+  color: #d4c88a;
+  line-height: 1.2;
+}
+.god-popover .pc-popover-domain {
+  color: var(--gold);
+  font-style: normal;
+  font-weight: 600;
+}
+.pc-popover-link {
+  font-size: 13px;
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.god-popover .pc-popover-link {
+  color: #e8d898;
+}
+.god-popover .pc-popover-link:hover { color: #fff; }
+.pc-popover-link:hover { color: var(--blue); }
+
+/* ---- Anchor debug widget ------------------------------------------------ */
+.anchor-debug {
+  margin: 18px 0 6px;
+  border: 1px dashed rgba(140,30,30,.35);
+  border-radius: 4px;
+  font-family: sans-serif;
+  font-size: 13px;
+}
+.anchor-debug summary {
+  min-height: 0;
+  padding: 5px 10px;
+  cursor: pointer;
+  color: var(--crimson);
+  font-size: 13px;
+  user-select: none;
+  list-style: disclosure-closed;
+}
+.anchor-debug summary:hover { background: transparent; }
+details[open].anchor-debug summary {
+  list-style: disclosure-open;
+  border-bottom: 1px dashed rgba(140,30,30,.2);
+}
+.anchor-debug-body {
+  padding: 6px 10px 8px;
+}
+.anchor-debug-hint {
+  font-size: 12px;
+  color: var(--ink);
+  opacity: .65;
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+.anchor-debug-hint code {
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+}
+.anchor-debug-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.anchor-debug-table td {
+  padding: 3px 4px;
+  vertical-align: middle;
+}
+.anchor-debug-row { cursor: pointer; }
+.anchor-debug-row--active { background: rgba(140,30,30,.07); }
+.anchor-debug-fname {
+  color: var(--ink);
+  opacity: .75;
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+}
+.anchor-debug-sel {
+  font-size: 12px;
+  padding: 2px 4px;
+  border: 1px solid var(--gold-light);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+.anchor-debug-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--crimson);
+  border-radius: 3px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+.anchor-debug-copy:hover { background: rgba(140, 30, 30, 0.1); }
+.anchor-debug-copy-icon { fill: var(--crimson); display: block; }
+.anchor-debug-copy-icon--ok  { fill: #24a148; }
+.anchor-debug-copy-icon--err { fill: var(--crimson); }
+
+/* ==========================================================================
+   Neighbor bands — compass-direction navigation tabs at map edges
+   See NEIGHBOR-BANDS-PLAN.md for the full design specification.
+   ========================================================================== */
+
+/* ---- .map-frame grid -------------------------------------------------------
+   Outer scroll-content container wrapping .map-wrap + neighbor bands.
+   Replaces .map-wrap as the element whose margins are adjusted for centering
+   (see map-interactive.js — the `frame` variable).
+   .map-wrap continues to carry explicit width/height for the image dimensions. */
+.map-frame {
+  display: inline-grid;
+  /* 3-column, 3-row grid: [corner | center | corner] × 3 rows.
+     Center column/row size is driven by .map-wrap's explicit dimensions. */
+  grid-template-columns: auto auto auto;
+  grid-template-rows:    auto auto auto;
+  position: relative;
+  /* Inline-block so the frame shrinks to its content and margins work for centering */
+  vertical-align: top;
+}
+
+/* Grid cell assignments */
+.map-band-nw { grid-column: 1; grid-row: 1; }
+.map-band-n  { grid-column: 2; grid-row: 1; }
+.map-band-ne { grid-column: 3; grid-row: 1; }
+.map-band-w  { grid-column: 1; grid-row: 2; }
+.map-wrap    { grid-column: 2; grid-row: 2; }
+.map-band-e  { grid-column: 3; grid-row: 2; }
+.map-band-sw { grid-column: 1; grid-row: 3; }
+.map-band-s  { grid-column: 2; grid-row: 3; }
+.map-band-se { grid-column: 3; grid-row: 3; }
+
+/* Band flex layout
+   N/S: row, centred horizontally (arrow at center of edge), label flows right/left of arrow.
+   W/E: row, centred vertically,   label to left (W) or right (E) of arrow — rotated 90°.
+   Corners: positioned absolutely at the map-touching corner pixel.              */
+.map-band-n  { display: flex; flex-direction: row; align-items: flex-end;   justify-content: center; padding: 0 4px;  min-height: 44px; }
+.map-band-s  { display: flex; flex-direction: row; align-items: flex-start; justify-content: center; padding: 0 4px;  min-height: 44px; }
+.map-band-w  { display: flex; flex-direction: column; align-items: flex-end;   justify-content: center; padding: 4px 0; min-width: 48px; }
+.map-band-e  { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 4px 0; min-width: 48px; }
+/* Corner cells: flex-aligned so the tab sits at the corner touching the map.
+   The tab is in normal flow — no absolute positioning — so the grid cell grows
+   to fit it and .map-viewport's overflow:hidden never clips the label.
+   Arrow is DOM-closest to the map corner; label flows outward from it. */
+.map-band-nw { display: flex; align-items: flex-end;   justify-content: flex-end;   }
+.map-band-ne { display: flex; align-items: flex-end;   justify-content: flex-start; }
+.map-band-sw { display: flex; align-items: flex-start; justify-content: flex-end;   }
+.map-band-se { display: flex; align-items: flex-start; justify-content: flex-start; }
+
+/* ---- Neighbor tab ---------------------------------------------------------- */
+/* Borderless — arrow icon + label (desktop). Transparent background.
+   Color is muted amber; darkens to deep brown on hover for clear feedback.    */
+.neighbor-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 6px;
+  background: transparent;
+  color: #8a6820;
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.12s;
+}
+/* Reset button UA defaults.
+   Do NOT use font:inherit here — .neighbor-tab already sets font-family/size
+   explicitly, and font:inherit at higher specificity (0,1,1 vs 0,1,0) would
+   override those declarations with the browser's default button font. */
+button.neighbor-tab {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  background: transparent;
+}
+button.neighbor-dropdown-entry {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  background: transparent;
+  /* Do NOT use font:inherit — .neighbor-dropdown-entry already sets font-family/size.
+     font:inherit would skip those declarations and inherit from the page body instead. */
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 15px;
+  text-align: left;
+  width: 100%;
+}
+.neighbor-tab:hover,
+.neighbor-tab:focus-visible {
+  color: #3d2200;
+  outline: none;
+}
+
+/* Arrow icon wrapper — rotation from --arrow-rot custom property set by shell.js.
+   Tab element never gets writing-mode, so the rotation coordinate system is
+   always horizontal-tb and the value is exactly the compass bearing. */
+.neighbor-tab-arrow {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+  transform: rotate(var(--arrow-rot, 0deg));
+}
+
+/* Label text */
+.neighbor-tab-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+
+/* data-label-dir="v": stack label above/below arrow (flex column).
+   The arrow's --arrow-rot is unaffected — tab element has no writing-mode. */
+.neighbor-tab[data-label-dir="v"] {
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---- Mobile: label hidden, tabs arrow-only --------------------------------- */
+@media (max-width: 899px) {
+  .neighbor-tab-label { display: none; }
+  .neighbor-tab { padding: 6px; }
+  /* Restore row layout on mobile since label is hidden */
+  .neighbor-tab[data-label-dir="v"] { flex-direction: row; }
+}
+
+/* ---- Neighbor popover (mobile single-entry first-tap preview) ------------- */
+/* Reuses the same visual language as #pc-popover — see map-interactive.css
+   pc-popover section above.  Lazily created by map-interactive.js. */
+#neighbor-popover {
+  position: fixed;
+  z-index: 600;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 14px 12px;
+  background: var(--brown);
+  border: 1px solid var(--gold-light);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+  min-width: 160px;
+  max-width: 240px;
+  pointer-events: auto;
+}
+#neighbor-popover.visible { display: flex; }
+.neighbor-popover-dir  { font-size: 11px; color: var(--gold-light); letter-spacing: 0.04em; text-transform: uppercase; }
+.neighbor-popover-name { font-family: 'IM Fell English SC', Georgia, serif; font-size: 15px; color: var(--cream); line-height: 1.2; }
+.neighbor-popover-link { margin-top: 4px; font-size: 13px; color: var(--gold-title); text-decoration: none; align-self: flex-end; }
+.neighbor-popover-link:hover { text-decoration: underline; }
+
+/* ---- Neighbor dropdown (mobile multi-entry) ------------------------------- */
+/* Same appearance as #map-picker-panel — fixed, brown bg, gold border. */
+#neighbor-dropdown {
+  display: none;
+  position: fixed;
+  z-index: 9400;
+  background: var(--brown);
+  border: 1px solid var(--gold-light);
+  border-top: 3px double var(--gold-light);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.45);
+  flex-direction: column;
+  padding: 4px 0;
+  min-width: 180px;
+  max-width: 260px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+#neighbor-dropdown.open { display: flex; }
+.neighbor-dropdown-heading {
+  font-size: 11px;
+  color: var(--gold-light);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 6px 16px 2px;
+}
+.neighbor-dropdown-entry {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 15px;
+  color: var(--cream);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+}
+button.neighbor-dropdown-entry {
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  border-top: 0px;
+  border-bottom: 0px;
+  border-right: 0px;
+}
+.neighbor-dropdown-entry:hover,
+.neighbor-dropdown-entry:focus-visible {
+  background: rgba(255,255,255,0.08);
+  border-left-color: var(--gold-light);
+  color: var(--gold-title);
+  outline: none;
+}

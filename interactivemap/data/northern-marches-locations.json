@@ -1,0 +1,375 @@
+{
+  "config": {},
+  "neighbors": [
+    { "dir": "w",  "label": "Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
+    { "dir": "s", "label": "Willip",                 "href": "map-willip.html",            "type": "map" },
+    { "dir": "n",  "label": "The Horned Lands", "action": "open-location", "locationId": "54", "type": "landmark" },
+    { "dir": "ne",  "label": "Occupied Shield Lands", "action": "open-location", "locationId": 5, "type": "landmark" }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "The Northern Marches",
+      "type": "landmark",
+      "no_scroll": true,
+      "desc": "The northern frontier of the Kingdom of Furyondy, stretching from Gorsend east to the Nyr Dyv. Critwall stands as the last great Furyondian stronghold before the occupied Shield Lands. The road north from Willip passes through Gorsend and climbs toward Critwall Bridge, where the River Veng marks a border that shifts with the fortunes of war."
+    },
+    {
+      "id": 2,
+      "name": "Critwall",
+      "type": "castle",
+      "desc": "The great walled city at the Critwall Bridge over the River Veng — the principal crossing between Furyondy and the Shield Lands.",
+      "known": [
+        "Osric, the Crown Agent, told the Wardens he would send word to Critwall that they were coming north from Willip.",
+        "Dell was among the thousands of refugees who crossed Critwall Bridge fleeing south ahead of the armies of Iuz during the Greyhawk Wars.",
+        "As the last refugees ran across, the allied forces of Furyondy held the bridge long enough for King Belvoir's men to destroy it — halting the invasion.",
+        "It was at Critwall Bridge that a young Theron sang, stiffening the Furyondian line. Dell witnessed it.",
+        "The Knights of Holy Shielding under Lady Katarina of Walworth have held or recovered parts of this city."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Critwall Bridge",
+      "type": "landmark",
+      "desc": "The bridge over the River Veng at Critwall — once the principal crossing between Furyondy and the Shield Lands.",
+      "known": [
+        "Dell crossed this bridge as a child, fleeing south with his mother among thousands of refugees with the Army of Iuz on their tail.",
+        "King Belvoir's men destroyed the bridge to halt the invasion after the last refugees had crossed.",
+        "Theron's song at the bridge is a moment Dell has never forgotten."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Gorsend",
+      "type": "castle",
+      "desc": "The principal town and capital of the Viscounty of the March. Viscount Luther Derwent rules it, and the Knights of the Hart keep a presence here. Walls, watchtowers and a large garrison make it a key stronghold against Iuz.",
+      "known": [
+        "Osric described himself as a Crown Agent from the City of Gorsend.",
+        "The grain convoy's ledger books tracked stores from villages westward toward Gorsend.",
+        "Notable places include Castle Gorsend, the Hall of the Vigilant (a temple of Heironeous), the Iron Anvil forge and the Marcher's Rest inn."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Occupied Shield Lands",
+      "type": "landmark",
+      "desc": "The Shield Lands — a confederation of nobles along the Nyr Dyv, long defended by knightly orders — were overrun by Iuz in the Greyhawk Wars. The Knights of Holy Shielding under Lady Katarina of Walworth have won back parts, including Critwall, but much remains in enemy hands. Many of its people live as refugees.",
+      "known": [
+        "Dell is from the Shield Lands. He and his mother fled south across Critwall Bridge as refugees during the Greyhawk Wars, with the Army of Iuz on their tail. His goal is to defeat Iuz and free his ancestral lands.",
+        "Dell shared with Jacques that in the Shield Lands, the dead are often released by fire.",
+        "Theron fought at the Battle of Critwall Bridge with Furyondy. His song held the line long enough for the last refugees to cross.",
+        "Kessel Duchamp the bard told Dell he had traveled and played in the Shield Lands before the war drove him south."
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Admundfort",
+      "type": "castle",
+      "desc": "An island fortress in the Nyr Dyv, held by Iuz."
+    },
+    {
+      "id": 6,
+      "name": "Wellborne Castle",
+      "type": "castle"
+    },
+    {
+      "id": 7,
+      "name": "Westkeep",
+      "type": "castle"
+    },
+    {
+      "id": 8,
+      "name": "Veng Beacon",
+      "type": "landmark"
+    },
+    {
+      "id": 9,
+      "name": "Veng Hythe",
+      "type": "town"
+    },
+    {
+      "id": 10,
+      "name": "Kestrel Tor",
+      "type": "mountain"
+    },
+    {
+      "id": 11,
+      "name": "Herechel",
+      "type": "town"
+    },
+    {
+      "id": 12,
+      "name": "Veng Ferry Station",
+      "type": "harbor"
+    },
+    {
+      "id": 13,
+      "name": "Shieldwatch Hold",
+      "type": "castle"
+    },
+    {
+      "id": 14,
+      "name": "Thornwick Cross",
+      "type": "town"
+    },
+    {
+      "id": 15,
+      "name": "Gullhaven",
+      "type": "town"
+    },
+    {
+      "id": 16,
+      "name": "Hopesend",
+      "type": "town"
+    },
+    {
+      "id": 17,
+      "name": "Gensal",
+      "type": "town"
+    },
+    {
+      "id": 18,
+      "name": "Lardon",
+      "type": "town"
+    },
+    {
+      "id": 19,
+      "name": "Burnt Orchard",
+      "type": "ruin"
+    },
+    {
+      "id": 20,
+      "name": "Southkeep",
+      "type": "castle"
+    },
+    {
+      "id": 21,
+      "name": "Axeport",
+      "type": "ruin",
+      "desc": "A razed port on the eastern Nyr Dyv shore."
+    },
+    {
+      "id": 22,
+      "name": "Scragholme Isle",
+      "type": "landmark"
+    },
+    {
+      "id": 23,
+      "name": "Ravenshire",
+      "type": "town"
+    },
+    {
+      "id": 24,
+      "name": "Saltwick",
+      "type": "town"
+    },
+    {
+      "id": 25,
+      "name": "Stoneleigh",
+      "type": "town"
+    },
+    {
+      "id": 26,
+      "name": "Harlowe",
+      "type": "town"
+    },
+    {
+      "id": 27,
+      "name": "Oakhelm Priory",
+      "type": "temple"
+    },
+    {
+      "id": 28,
+      "name": "Fort Aldric",
+      "type": "castle"
+    },
+    {
+      "id": 29,
+      "name": "Pellmoor",
+      "type": "town"
+    },
+    {
+      "id": 30,
+      "name": "Aldermoot",
+      "type": "town"
+    },
+    {
+      "id": 31,
+      "name": "Millbarrow",
+      "type": "town"
+    },
+    {
+      "id": 32,
+      "name": "Wheatmoor",
+      "type": "town"
+    },
+    {
+      "id": 33,
+      "name": "Cinderford",
+      "type": "town"
+    },
+    {
+      "id": 34,
+      "name": "Hoarstone Ring",
+      "type": "ruin"
+    },
+    {
+      "id": 35,
+      "name": "Weeping Monastery",
+      "type": "temple"
+    },
+    {
+      "id": 36,
+      "name": "Blackbriar Stand",
+      "type": "forest"
+    },
+    {
+      "id": 37,
+      "name": "Wavecut Shrine",
+      "type": "temple"
+    },
+    {
+      "id": 38,
+      "name": "Vinters Rest",
+      "type": "inn"
+    },
+    {
+      "id": 39,
+      "name": "Warlord's Ossuary",
+      "type": "ruin"
+    },
+    {
+      "id": 40,
+      "name": "Oakshadow Vale",
+      "type": "landmark"
+    },
+    {
+      "id": 41,
+      "name": "Fairhallow",
+      "type": "town"
+    },
+    {
+      "id": 42,
+      "name": "Oakenshire",
+      "type": "town"
+    },
+    {
+      "id": 43,
+      "name": "Stoneford",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A small farming village along the Vallorca River — home to the Wardens.",
+      "href": "map-stoneford.html"
+    },
+    {
+      "id": 44,
+      "name": "Morrowick",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A town on the Vallorca with a thriving ore trade.",
+      "href": "map-morrowick.html"
+    },
+    {
+      "id": 45,
+      "name": "Gristmere",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A walled town on the Vallorca whose economy depends on ore from the Briarhollow Knolls.",
+      "href": "map-gristmere.html"
+    },
+    {
+      "id": 46,
+      "name": "Willip",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A city on the Nyr Dyv at the mouth of the Vallorca.",
+      "href": "map-willip.html"
+    },
+    {
+      "id": 47,
+      "name": "Brackenford",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A village west of Stoneford on the Vallorca.",
+      "href": "map-brackenford.html"
+    },
+    {
+      "id": 48,
+      "name": "Nyr Dyv",
+      "type": "water",
+      "desc": "The Lake of Unknown Depths — the great inland sea at the heart of the Flanaess. The Vallorca River empties into it at Willip. Admundfort, held by Iuz, rises from its waters.",
+      "pinned": "bottom"
+    },
+    {
+      "id": 49,
+      "name": "R. Veng",
+      "type": "water",
+      "pinned": "bottom"
+    },
+    {
+      "id": 50,
+      "name": "Stonetread Heights",
+      "type": "mountain",
+      "pinned": "bottom"
+    },
+    {
+      "id": 51,
+      "name": "Dreadwood Thickets",
+      "type": "forest",
+      "pinned": "bottom"
+    },
+    {
+      "id": 52,
+      "name": "Stormcrag Hills",
+      "type": "mountain",
+      "pinned": "bottom"
+    },
+    {
+      "id": 53,
+      "name": "Briarhollow Knolls",
+      "type": "mountain",
+      "desc": "Ore-bearing knolls north of Morrowick and Gristmere.",
+      "known": [
+        "Gristmere's economy depends heavily on ore from the Briarhollow Knolls.",
+        "Vrak and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of Iuz.",
+        "Rowan Roger-Reviers of Briarhollow Ore Traders paid the Wardens 80 gold for reopening the wagon trail."
+      ],
+      "pinned": "bottom"
+    },
+    {
+      "id": 54,
+      "name": "Horned Lands",
+      "type": "landmark",
+      "pinned": "bottom"
+    },
+    {
+      "id": 55,
+      "name": "Thistlemoor",
+      "type": "forest",
+      "known": [
+        "The Wardens tracked the gnoll warband into the Thistlemoor Forest and defeated Huntmaster Vrak here.",
+        "The posse camp from Gristmere was decimated before the Wardens arrived. Dell built a small pyre for the dead."
+      ],
+      "pinned": "bottom"
+    },
+    {
+      "id": 57,
+      "name": "Crypt of 100 Kings",
+      "type": "ruin",
+      "desc": "The resting place of Flan kings, south of Morrowick.",
+      "known": [
+        "After the Wardens left, the crypt sank back into the ground.",
+        "The lower gallery held 16 esteemed warriors — the most trusted men and women of the Flannish kings.",
+        "The Wardens defeated an Iuz grave-robbing party called The Seekers here."
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Brackenveil Wood",
+      "type": "forest",
+      "known": [
+        "The Wardens found a garden of basilisk-petrified statues here, and the Black Rider's empty camp."
+      ]
+    }
+  ]
+}

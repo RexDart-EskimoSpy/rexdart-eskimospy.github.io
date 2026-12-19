@@ -1,0 +1,425 @@
+{
+  "generated": "2026-12-18T19:13:21Z",
+  "gods": {
+    "beory": {
+      "name": "Beory, Heart of Oerth",
+      "domain": "Nature, Earth, Fertility",
+      "symbol": "../gods/beory.svg",
+      "id": "beory",
+      "href": "../gods.html#beory",
+      "aliases": [
+        "Beory",
+        "Beory, Heart of Oerth"
+      ]
+    },
+    "berei": {
+      "name": "Berei of the Hearth",
+      "domain": "Home, Family, Agriculture",
+      "symbol": "../gods/berei.svg",
+      "id": "berei",
+      "href": "../gods.html#berei",
+      "aliases": [
+        "Berei",
+        "Berei of the Hearth"
+      ]
+    },
+    "boccob": {
+      "name": "Boccob the Uncaring, Archmage of the Gods",
+      "domain": "Magic, Knowledge, Foresight",
+      "symbol": "../gods/boccob.svg",
+      "id": "boccob",
+      "href": "../gods.html#boccob",
+      "aliases": [
+        "Boccob the Uncaring",
+        "Boccob the Uncaring, Archmage of the Gods"
+      ]
+    },
+    "celestian": {
+      "name": "Celestian, the Far Wanderer",
+      "domain": "Travel, Astronomy, Destiny",
+      "symbol": "../gods/celestian.svg",
+      "id": "celestian",
+      "href": "../gods.html#celestian",
+      "aliases": [
+        "Celestian",
+        "Celestian, the Far Wanderer"
+      ]
+    },
+    "cuthbert": {
+      "name": "Cuthbert of the Cudgel (St. Cuthbert)",
+      "domain": "Justice, Retribution, Common Sense",
+      "symbol": "../gods/cuthbert.svg",
+      "id": "cuthbert",
+      "href": "../gods.html#cuthbert",
+      "aliases": [
+        "Cuthbert of the Cudgel",
+        "St. Cuthbert",
+        "Cuthbert of the Cudgel (St. Cuthbert)",
+        "Saint Cuthbert"
+      ]
+    },
+    "delleb": {
+      "name": "Delleb, the Scholar",
+      "domain": "Knowledge, Learning",
+      "symbol": "../gods/delleb.svg",
+      "id": "delleb",
+      "href": "../gods.html#delleb",
+      "aliases": [
+        "Delleb",
+        "Delleb, the Scholar"
+      ]
+    },
+    "ehlonna": {
+      "name": "Ehlonna of the Forests",
+      "domain": "Nature, Woodlands, Animals",
+      "symbol": "../gods/ehlonna.svg",
+      "id": "ehlonna",
+      "href": "../gods.html#ehlonna",
+      "aliases": [
+        "Ehlonna",
+        "Ehlonna of the Forests"
+      ]
+    },
+    "erythnul": {
+      "name": "Erythnul, the Many",
+      "domain": "War, Savagery, Bloodshed",
+      "symbol": "../gods/erythnul.svg",
+      "id": "erythnul",
+      "href": "../gods.html#erythnul",
+      "aliases": [
+        "Erythnul",
+        "Erythnul, the Many"
+      ]
+    },
+    "fharlanghn": {
+      "name": "Fharlanghn, the Dweller on the Horizon",
+      "domain": "Travel, Exploration, Journeys",
+      "symbol": "../gods/fharlanghn.svg",
+      "id": "fharlanghn",
+      "href": "../gods.html#fharlanghn",
+      "aliases": [
+        "Fharlanghn",
+        "Fharlanghn, the Dweller on the Horizon"
+      ]
+    },
+    "fortubo": {
+      "name": "Fortubo, the Unbending Stone",
+      "domain": "Forge, Earth, Guardianship",
+      "symbol": "../gods/fortubo.svg",
+      "id": "fortubo",
+      "href": "../gods.html#fortubo",
+      "aliases": [
+        "Fortubo",
+        "Fortubo, the Unbending Stone"
+      ]
+    },
+    "heironeous": {
+      "name": "Heironeous the Invincible",
+      "domain": "Valor, Chivalry, Justice, War",
+      "symbol": "../gods/heironeous.svg",
+      "id": "heironeous",
+      "href": "../gods.html#heironeous",
+      "aliases": [
+        "Heironeous",
+        "Heironeous the Invincible"
+      ]
+    },
+    "hextor": {
+      "name": "Hextor, Scourge of Battle",
+      "domain": "War, Tyranny, Domination",
+      "symbol": "../gods/hextor.svg",
+      "id": "hextor",
+      "href": "../gods.html#hextor",
+      "aliases": [
+        "Hextor",
+        "Hextor, Scourge of Battle"
+      ]
+    },
+    "incabulos": {
+      "name": "Incabulos, the Pestilence",
+      "domain": "Misfortune, Illness, Death",
+      "symbol": "../gods/incabulos.svg",
+      "id": "incabulos",
+      "href": "../gods.html#incabulos",
+      "aliases": [
+        "Incabulos",
+        "Incabulos, the Pestilence"
+      ]
+    },
+    "istus": {
+      "name": "Istus, Weaver of Our Fate",
+      "domain": "Fate, Destiny, Time",
+      "symbol": "../gods/istus.svg",
+      "id": "istus",
+      "href": "../gods.html#istus",
+      "aliases": [
+        "Istus",
+        "Istus, Weaver of Our Fate"
+      ]
+    },
+    "iuz": {
+      "name": "Iuz the Evil",
+      "domain": "Evil, Deception, Tyranny, Pain",
+      "symbol": "../gods/iuz.svg",
+      "id": "iuz",
+      "href": "../gods.html#iuz",
+      "aliases": [
+        "Iuz",
+        "Iuz the Evil"
+      ]
+    },
+    "kord": {
+      "name": "Kord, the Brawler",
+      "domain": "Strength, Battle, Athleticism",
+      "symbol": "../gods/kord.svg",
+      "id": "kord",
+      "href": "../gods.html#kord",
+      "aliases": [
+        "Kord",
+        "Kord, the Brawler"
+      ]
+    },
+    "kurell": {
+      "name": "Kurell, the Vengeful Knave",
+      "domain": "Trickery, Jealousy, Revenge",
+      "symbol": "../gods/kurell.svg",
+      "id": "kurell",
+      "href": "../gods.html#kurell",
+      "aliases": [
+        "Kurell",
+        "Kurell, the Vengeful Knave"
+      ]
+    },
+    "lendor": {
+      "name": "Lendor, Master of Time",
+      "domain": "Time, Patience, Magic",
+      "symbol": "../gods/lendor.svg",
+      "id": "lendor",
+      "href": "../gods.html#lendor",
+      "aliases": [
+        "Lendor",
+        "Lendor, Master of Time"
+      ]
+    },
+    "lydia": {
+      "name": "Lydia, the Song of Light",
+      "domain": "Music, Knowledge, Daylight",
+      "symbol": "../gods/lydia.svg",
+      "id": "lydia",
+      "href": "../gods.html#lydia",
+      "aliases": [
+        "Lydia",
+        "Lydia, the Song of Light"
+      ]
+    },
+    "moradin": {
+      "name": "Moradin, Soul Forger",
+      "domain": "Forge, Creation, Dwarves",
+      "symbol": "../gods/moradin.svg",
+      "id": "moradin",
+      "href": "../gods.html#moradin",
+      "aliases": [
+        "Moradin",
+        "Moradin, Soul Forger"
+      ]
+    },
+    "nerull": {
+      "name": "Nerull, the Reaper",
+      "domain": "Death, the Underworld, Mortality",
+      "symbol": "../gods/nerull.svg",
+      "id": "nerull",
+      "href": "../gods.html#nerull",
+      "aliases": [
+        "Nerull",
+        "Nerull, the Reaper"
+      ]
+    },
+    "obad-hai": {
+      "name": "Obad-Hai, the Shalm",
+      "domain": "Nature, Wilderness, Animals",
+      "symbol": "../gods/obad-hai.svg",
+      "id": "obad-hai",
+      "href": "../gods.html#obad-hai",
+      "aliases": [
+        "Obad-Hai",
+        "Obad-Hai, the Shalm"
+      ]
+    },
+    "olidammara": {
+      "name": "Olidammara, the Laughing Rogue",
+      "domain": "Trickery, Music, Revelry",
+      "symbol": "../gods/olidammara.svg",
+      "id": "olidammara",
+      "href": "../gods.html#olidammara",
+      "aliases": [
+        "Olidammara",
+        "Olidammara, the Laughing Rogue"
+      ]
+    },
+    "pelor": {
+      "name": "Pelor, the Radiant Sun",
+      "domain": "Light, Healing, Agriculture",
+      "symbol": "../gods/pelor.svg",
+      "id": "pelor",
+      "href": "../gods.html#pelor",
+      "aliases": [
+        "Pelor",
+        "Pelor, the Radiant Sun"
+      ]
+    },
+    "pholtus": {
+      "name": "Pholtus of the Blinding Light",
+      "domain": "Law, Order, Righteousness",
+      "symbol": "../gods/pholtus.svg",
+      "id": "pholtus",
+      "href": "../gods.html#pholtus",
+      "aliases": [
+        "Pholtus",
+        "Pholtus of the Blinding Light"
+      ]
+    },
+    "procan": {
+      "name": "Procan, Storm Lord",
+      "domain": "Sea, Storms, Navigation",
+      "symbol": "../gods/procan.svg",
+      "id": "procan",
+      "href": "../gods.html#procan",
+      "aliases": [
+        "Procan",
+        "Procan, Storm Lord"
+      ]
+    },
+    "ralishaz": {
+      "name": "Ralishaz, the Unlooked For",
+      "domain": "Chance, Misfortune, Luck",
+      "symbol": "../gods/ralishaz.svg",
+      "id": "ralishaz",
+      "href": "../gods.html#ralishaz",
+      "aliases": [
+        "Ralishaz",
+        "Ralishaz, the Unlooked For"
+      ]
+    },
+    "rao": {
+      "name": "Rao, the Mediator",
+      "domain": "Peace, Balance, Wisdom",
+      "symbol": "../gods/rao.svg",
+      "id": "rao",
+      "href": "../gods.html#rao",
+      "aliases": [
+        "Rao",
+        "Rao, the Mediator"
+      ]
+    },
+    "sehanine": {
+      "name": "Sehanine Moonbow",
+      "domain": "Twilight, Moon, Dreams, Death (Elves)",
+      "symbol": "../gods/sehanine.svg",
+      "id": "sehanine",
+      "href": "../gods.html#sehanine",
+      "aliases": [
+        "Sehanine Moonbow",
+        "Sehanine"
+      ]
+    },
+    "stratis": {
+      "name": "Stratis (Deceased)",
+      "domain": "War, Strategy, Sea (formerly)",
+      "symbol": "../gods/stratis.svg",
+      "id": "stratis",
+      "href": "../gods.html#stratis",
+      "aliases": [
+        "Stratis",
+        "Stratis (Deceased)"
+      ]
+    },
+    "syrul": {
+      "name": "Syrul Oathbreaker",
+      "domain": "Betrayal, Deception, Treachery",
+      "symbol": "../gods/syrul.svg",
+      "id": "syrul",
+      "href": "../gods.html#syrul",
+      "aliases": [
+        "Syrul Oathbreaker",
+        "Syrul"
+      ]
+    },
+    "tharizdun": {
+      "name": "Tharizdun, the Eater of Worlds",
+      "domain": "Chaos, Destruction, Entropy",
+      "symbol": "../gods/tharizdun.svg",
+      "id": "tharizdun",
+      "href": "../gods.html#tharizdun",
+      "aliases": [
+        "Tharizdun",
+        "Tharizdun, the Eater of Worlds"
+      ]
+    },
+    "trithereon": {
+      "name": "Trithereon, the Summoner",
+      "domain": "Rebellion, Summoning, Freedom",
+      "symbol": "../gods/trithereon.svg",
+      "id": "trithereon",
+      "href": "../gods.html#trithereon",
+      "aliases": [
+        "Trithereon",
+        "Trithereon, the Summoner"
+      ]
+    },
+    "ulaa": {
+      "name": "Ulaa, the Bejeweled",
+      "domain": "Wealth, Mining, Gemcraft",
+      "symbol": "../gods/ulaa.svg",
+      "id": "ulaa",
+      "href": "../gods.html#ulaa",
+      "aliases": [
+        "Ulaa",
+        "Ulaa, the Bejeweled"
+      ]
+    },
+    "vecna": {
+      "name": "Vecna, the Whispered One",
+      "domain": "Secrets, Undeath, Forbidden Knowledge",
+      "symbol": "../gods/vecna.svg",
+      "id": "vecna",
+      "href": "../gods.html#vecna",
+      "aliases": [
+        "Vecna",
+        "Vecna, the Whispered One"
+      ]
+    },
+    "wee-jas": {
+      "name": "Wee Jas, the Witch",
+      "domain": "Magic, Death, Order",
+      "symbol": "../gods/wee-jas.svg",
+      "id": "wee-jas",
+      "href": "../gods.html#wee-jas",
+      "aliases": [
+        "Wee Jas",
+        "Wee Jas, the Witch"
+      ]
+    },
+    "zodal": {
+      "name": "Zodal, the Mercy Bringer",
+      "domain": "Peace, Life, Hope",
+      "symbol": "../gods/zodal.svg",
+      "id": "zodal",
+      "href": "../gods.html#zodal",
+      "aliases": [
+        "Zodal",
+        "Zodal, the Mercy Bringer"
+      ]
+    },
+    "raven-queen": {
+      "name": "The Raven Queen",
+      "domain": "Death, Fate, Memory",
+      "symbol": "../gods/raven-queen.svg",
+      "id": "raven-queen",
+      "href": "../gods.html#raven-queen",
+      "aliases": [
+        "Raven Queen",
+        "The Raven Queen"
+      ]
+    }
+  }
+}

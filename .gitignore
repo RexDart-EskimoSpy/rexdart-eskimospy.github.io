@@ -31,3 +31,9 @@
 
 # "temporary" build files
 /target
+
+#macOS Finder Settings
+.DS_Store
+
+#Windows Thumbs DB
+Thumbs.db

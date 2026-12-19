@@ -1,0 +1,855 @@
+{
+  "config": {
+    "anchor_debug": true
+  },
+  "neighbors": [
+    { "dir": "nw", "label": "Morrowick",          "href": "map-morrowick.html",       "type": "map", "edge": "corner" },
+    { "dir": "n",  "label": "Briarhollow Knolls", "href": "map-gristmere-north.html", "type": "map" },
+    { "dir": "e",  "label": "Willip",             "href": "map-willip.html",          "type": "map" },
+    { "dir": "se",  "label": "Willip",             "href": "map-willip.html",          "type": "map" },
+    { "dir": "w",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "map" }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "Gristmere",
+      "type": "landmark",
+      "hotspot": "legend",
+      "coords": [
+        29,
+        37,
+        466,
+        199
+      ],
+      "pinned": true,
+      "images": [
+        {
+          "src": "../locations/gristmere.jpg",
+          "caption": "Gristmere"
+        }
+      ],
+      "desc": "A walled town on the Vallorca whose economy leans heavily on ore from the Briarhollow Knolls to the north. The town is densely settled, with busy streets and a mix of merchants, laborers, and migrants. A Southwest Gate opens onto the river road toward Morrowick; the North Gate leads toward the ore wagon trail.",
+      "known": [
+        "The Wardens arrived here to investigate missing ore wagon drivers — an entire mercenary posse had been dispatched north with no solid word back.",
+        "The Wardens were deputized by {{npc:Luella De Bethencourt|Bailiff De Bethencourt}} and given room and board at the {{4|Plowing Rooster}}.",
+        "The Wardens cleared the wagon trail north, defeated the gnoll warband in the {{18|Thistlemoor Forest}}, and returned the bones of the dead to Gristmere for burial.",
+        "{{npc:Prentis Vole}}, the Crown's Tax Collector, was exposed as an agent of the Drowned Court and confronted beneath the {{6|Weighing House}}."
+      ],
+      "history": [
+        "Gristmere sits on the Vallorca River and has long served as the market town for the Briarhollow Knolls mining region. Its walls make it one of the more defensible settlements between Morrowick and Willip.",
+        "By 587 CY, the arrival of the Crown's Tax Collector Prentis Vole created serious tension between the town's ore trading firms, the Bailiff's office, and the Town Council."
+      ],
+      "connections": [
+        "{{5|Bailiff's Office}} — where the Wardens were deputized.",
+        "{{6|The Weighing House}} — site of the confrontation with Prentis Vole.",
+        "{{18|Thistlemoor Forest}} — where the gnoll threat was resolved.",
+        "{{23|Briarhollow Knolls}} — the mining region north of town whose ore drives Gristmere's economy.",
+        "[Chronicle VII — The Walled City](../chronicle-7.html#the-walled-city) — the Wardens' arrival and deputizing.",
+        "[Chronicle VII — Beneath the Weighing House](../chronicle-7.html#beneath-the-weighing-house) — confrontation with Prentis Vole."
+      ],
+      "gm": {
+        "notes": [
+          "The Drowned Court's influence in Gristmere was channeled through Prentis Vole. With Vole defeated, the Crown's grip on the town has loosened — but the Town Council and Bailiff still need to sort out the aftermath.",
+          "Mathilde Ferrars was found caged beneath the Weighing House — her fate and the council's composition are unresolved threads."
+        ],
+        "status": "ready"
+      },
+      "slug": "gristmere"
+    },
+    {
+      "id": 2,
+      "name": "North Gate",
+      "type": "gate",
+      "coords": [
+        242,
+        457,
+        360,
+        483
+      ],
+      "desc": "The northern gate in Gristmere's town wall, opening onto the road toward the Briarhollow Knolls ore wagon trail. Guards are posted here at all hours and keep a logbook of travelers entering and leaving.",
+      "known": [
+        "The Wardens passed through here on their way back from the {{18|Thistlemoor Forest}}.",
+        "[[Vesper]] inspected the North Gate logbook and found that {{npc:Prentis Vole}}'s name appeared nowhere in it — but {{npc:Osmund Pike}} had passed through just that morning.",
+        "Guards at the gate questioned the Wardens' writ when they tried to look at the logbook. The authority of the Bailiff's writ over Crown business was disputed."
+      ],
+      "connections": [
+        "{{15|Currin Farm}} — the townspeople ran through here when the fire bell rang.",
+        "{{17|Road to Briarhollow Knolls}} — the wagon trail north begins here.",
+        "{{5|Bailiff's Office}} — the writ that opened the logbook came from here.",
+        "[Chronicle VII — The Crown's Collector](../chronicle-7.html#the-crown-s-collector) — Vesper's inspection of the North Gate logbook."
+      ],
+      "npcs": [],
+      "slug": "north-gate"
+    },
+    {
+      "id": 3,
+      "name": "Southwest Gate",
+      "type": "gate",
+      "coords": [
+        40,
+        892,
+        192,
+        918
+      ],
+      "desc": "The southwestern gate in Gristmere's wall, opening toward the Vallorca river road leading back to Morrowick.",
+      "known": [
+        "The Wardens entered Gristmere through this gate on their arrival. The guards asked standard questions — who they were, where from, and their business — and noted it all down.",
+        "A notice about the Crown's new ore levy was posted on the stone wall just inside the gate."
+      ],
+      "connections": [
+        "{{19|To Morrowick}} — the river road west begins here.",
+        "{{1|Gristmere}} — the main town this gate serves.",
+        "[Chronicle VII — The Walled City](../chronicle-7.html#the-walled-city) — the Wardens' arrival through this gate."
+      ],
+      "npcs": [],
+      "slug": "southwest-gate"
+    },
+    {
+      "id": 4,
+      "name": "The Plowing Rooster",
+      "type": "inn",
+      "coords": [
+        226,
+        724,
+        426,
+        750
+      ],
+      "image": {
+        "src": "../locations/plowing-rooster.jpg",
+        "caption": "The Plowing Rooster"
+      },
+      "images": [
+        {
+          "src": "../locations/plowing-rooster.jpg",
+          "caption": "The Plowing Rooster"
+        },
+        {
+          "src": "../scenes/part-7-7.jpg",
+          "caption": "The Wardens and Topher celebrate at the crowded Plowing Rooster"
+        }
+      ],
+      "desc": "Gristmere's main inn, run by {{npc:Maud Finch}}. The Wardens were billeted here on the town's account for the duration of their investigation.",
+      "known": [
+        "{{npc:Maud Finch}} runs it. She was expecting the Wardens and had their rooms ready.",
+        "[[Theron]] was staying here before the Wardens met him at the {{15|Currin Farm}} fire.",
+        "{{npc:Ferrin Cambray}}, sole survivor of the attack on the ore wagon posse, was recovering here when the Wardens arrived.",
+        "{{npc:Idina De Bauvais}} was brought here to recover. [[Jacques]] healed her wounds.",
+        "{{npc:Kessel Duchamp}}, a travelling minstrel, was staying here and tipped [[Vesper]] toward a man who could move goods quietly.",
+        "The Wardens celebrated here with [[Topher]] after the resolution of the gnoll threat."
+      ],
+      "connections": [
+        "{{5|Bailiff's Office}} — the Bailiff's account was paying for the Wardens' rooms.",
+        "{{16|To De Bauvais Farm}} — Idina De Bauvais was brought here to recover.",
+        "{{22|The Prestigious Friend}} — Kessel Duchamp tipped Vesper here.",
+        "[Chronicle VII — A Snowy Night in Gristmere](../chronicle-7.html#a-snowy-night-in-gristmere) — Topher, the ore traders, the minstrel, and the midnight excursion."
+      ],
+      "npcs": [
+        {
+          "name": "Maud Finch",
+          "role": "Innkeeper",
+          "note": "Innkeeper of the Plowing Rooster. Had the Wardens' rooms ready on the Bailiff's account."
+        },
+        {
+          "name": "Ferrin Cambray",
+          "role": "Town Guard",
+          "note": "A Gristmere town guard and the only survivor of the gnoll attack on the ore wagon posse north of town. Was recovering at the inn when the Wardens arrived."
+        },
+        {
+          "name": "Kessel Duchamp",
+          "role": "Minstrel",
+          "note": "A travelling minstrel from nowhere in particular and everywhere, who has played as far north as the Shield Lands. He pointed [[Vesper]] to a man who can move goods quietly."
+        }
+      ],
+      "slug": "the-plowing-rooster",
+      "slug_aliases": [
+        "plowing-rooster"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bailiff's Office",
+      "type": "castle",
+      "coords": [
+        282,
+        915,
+        420,
+        941
+      ],
+      "image": {
+        "src": "../locations/bailiff-office.jpg",
+        "caption": "The Bailiff's Office"
+      },
+      "images": [
+        {
+          "src": "../locations/bailiff-office.jpg",
+          "caption": "The Bailiff's Office"
+        },
+        {
+          "src": "../scenes/part-7-6.jpg",
+          "caption": "Bailiff Luella compares two ledgers as the Wardens look on"
+        }
+      ],
+      "desc": "The official seat of Gristmere's Bailiff, where the town's law and administration are managed. {{npc:Prentis Vole}} was given an office here but was rarely in it.",
+      "known": [
+        "{{npc:Luella De Bethencourt|Bailiff Luella De Bethencourt}} deputized the Wardens here to investigate the missing ore wagon drivers and issued them a writ.",
+        "{{npc:Prentis Vole}} was supposedly based out of an office here — but according to everyone, he was never actually present.",
+        "The Wardens reported back here after their mission north. The Bailiff resisted their attempts to press the investigation into Vole, insisting the Town Council would handle it.",
+        "[[Dell]] attempted to shake down the Bailiff for 100 gold and implied the gnoll threat could be restored — it did not go well. The Bailiff ordered the Wardens out of town.",
+        "{{npc:Luella De Bethencourt|The Bailiff}} reversed course when the Wardens produced the drover's logbook found at Vrak's Hollow — the weights recorded in Vole's office did not match."
+      ],
+      "history": [
+        "The Bailiff's Office has served as the administrative center of Gristmere's town governance for generations. Its authority sits in uneasy tension with Crown appointments — a tension that came to a head with the arrival of Prentis Vole."
+      ],
+      "connections": [
+        "{{6|The Weighing House}} — Prentis Vole claimed to work here but was always found there.",
+        "{{4|The Plowing Rooster}} — the Bailiff's account covered the Wardens' rooms.",
+        "{{2|North Gate}} — the Bailiff's writ authorized the Wardens to inspect the gate logbook.",
+        "[Chronicle VII — The Walled City](../chronicle-7.html#the-walled-city) — the Wardens were deputized here.",
+        "[Chronicle VII — The Crown's Collector](../chronicle-7.html#the-crown-s-collector) — the drover's logbook confrontation.",
+        "[The Bailiff's Writ](../handouts.html#writ) — the deputizing document issued here.",
+        "[Public Notice of Assessment and Penalties](../handouts.html#assessment) — the Crown levy notice posted at the Southwest Gate."
+      ],
+      "gm": {
+        "notes": [
+          "Awarnach De Bethencourt said little during his appearances, but Dell noticed his composure. Vole had a near-complete copy of Awarnach growing in a sarcophagus below the Weighing House — his replacement may already have been underway.",
+          "The drover's logbook discrepancy gave the Bailiff grounds to bring the Town Council together. The aftermath — Council composition, Mathilde Ferrars' recovery, and the Crown's response — is unresolved."
+        ],
+        "status": "ready"
+      },
+      "sections": [
+        {
+          "label": "The Bailiff's Writ",
+          "format": "handout",
+          "text": [
+            {
+              "block": "parchment",
+              "lines": [
+                "By the hand of the Bailiff of Gristmere",
+                "To all residents, traders and travelers within the bounds of Gristmere:",
+                "The bearers of this writ are authorized investigators acting on behalf of this office in the matter of the missing ore wagon drovers.",
+                "Given under my hand and seal at Gristmere, 6 Sunsebb, 587 CY.",
+                "Luella De Bethencourt, Bailiff"
+              ]
+            }
+          ]
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Luella De Bethencourt",
+          "role": "Bailiff of Gristmere",
+          "note": "Human woman, late 30s, capable and decisive. She deputized the Wardens to look into the missing wagon drivers, but drew a firm line at letting them investigate the Crown's Tax Collector — until the drover's logbook changed her mind."
+        },
+        {
+          "name": "Awarnach De Bethencourt",
+          "role": "Advisor",
+          "note": "A quiet uniformed man who accompanied the Bailiff. Said little, but [[Dell]] noticed his composure. A near-complete copy of Awarnach was growing in a sarcophagus beneath the {{6|Weighing House}}."
+        },
+        {
+          "name": "Prentis Vole",
+          "role": "Crown's Collector",
+          "portrait": "../npc/prentis-vole-human.jpg",
+          "note": "The Crown's Collector of Revenues for the Barony of Willip. He was assigned an office here — and was never once seen using it."
+        }
+      ],
+      "slug": "bailiffs-office"
+    },
+    {
+      "id": 6,
+      "name": "The Weighing House",
+      "type": "guild",
+      "notable": true,
+      "coords": [
+        556,
+        687,
+        716,
+        713
+      ],
+      "image": {
+        "src": "../locations/weighing-house.jpg",
+        "caption": "The Weighing House"
+      },
+      "images": [
+        {
+          "src": "../locations/weighing-house.jpg",
+          "caption": "The Weighing House"
+        },
+        {
+          "src": "../scenes/part-7-9.jpg",
+          "caption": "Prentis Vole stands on a dais in a flooded chamber with cages and glass-lidded caskets"
+        },
+        {
+          "src": "../scenes/part-7-10.jpg",
+          "caption": "The unmasked Prentis Vole raises a wall of water against the Wardens"
+        }
+      ],
+      "desc": "Where Gristmere's ore is officially weighed, graded, and recorded before sale. Located on the eastern side of town beside the ore yard. A flooded chamber beneath the building concealed something far more sinister than ledger fraud.",
+      "known": [
+        "{{npc:Osmund Pike}} is the lead clerk. He was nervous and evasive when the Wardens questioned him, eventually admitting he had posted the levy notice at the {{15|Currin Farm}} on Vole's behalf.",
+        "{{npc:Prentis Vole}} was supposedly based here — but was never found at his desk. {{npc:Osmund Pike|Pike}} was keeping *two sets of books*: the figures on the Weighing House table matched the drovers' logs exactly, while the version in Vole's office showed lower weights.",
+        "[[Topher]] discovered {{npc:Mathilde Ferrars}} caged in a **flooded chamber** beneath the building, along with four glass-lidded sarcophagi holding half-formed bodies.",
+        "The Wardens fought {{npc:Prentis Vole}} in the flooded chamber below, where *his body unraveled into something monstrous*. He is part of the Drowned Court."
+      ],
+      "history": [
+        "The Weighing House has long served as the neutral point between Gristmere's competing ore trading firms. The Crown's decision to post a Collector here shifted the balance of power in the town significantly.",
+        "By 587 CY, the building's lower level had been flooded and converted into a hidden chamber — cages, glass-lidded caskets, and a dais used by Prentis Vole for purposes far darker than tax collection."
+      ],
+      "connections": [
+        "{{5|Bailiff's Office}} — Vole claimed to work there; the Bailiff's investigation followed from here.",
+        "{{8|Briarhollow Ore Traders}} — the firm's ledgers were demanded by Vole.",
+        "{{9|Bull Ores Co.}} — also subject to Vole's ledger demands.",
+        "{{22|The Prestigious Friend}} — Hendrick Thibault confirmed Vole had largely stopped leaving this building.",
+        "[Chronicle VII — Beneath the Weighing House](../chronicle-7.html#beneath-the-weighing-house) — the confrontation with Prentis Vole in the flooded chamber below.",
+        "[Weighing House Cart Tally](../handouts.html#tally) — the official weights record, lower than the drovers' logs.",
+        "[Aldus Vance's Drover's Book](../handouts.html#drover) — the drover's logbook found at Vrak's Hollow that exposed the discrepancy.",
+        "[The Collector's Private Ore Levy Account](../handouts.html#ore-levy) — Vole's private skimming ledger found in the building."
+      ],
+      "gm": {
+        "notes": [
+          "The flooded chamber beneath the Weighing House was the site of Prentis Vole's transformation. The extent of the Drowned Court's corruption of this building is an open question.",
+          "Osmund Pike knows more than he said. He was keeping two sets of books on Vole's orders. The sarcophagi held near-complete bodies resembling Awarnach De Bethencourt and Bailiff Luella De Bethencourt — their replacements may have been days away.",
+          "The culvert at the south end of the flooded chamber leads toward the Vallorca River and may still be an active route."
+        ],
+        "status": "ready"
+      },
+      "npcs": [
+        {
+          "name": "Osmund Pike",
+          "role": "Lead Clerk",
+          "note": "A nervous halfling. His work was commandeered by {{npc:Prentis Vole}}, the Crown Tax Collector. He admitted — under pressure — to posting the levy notice at the Currin Farm on Vole's behalf, and was keeping two sets of books."
+        },
+        {
+          "name": "Mathilde Ferrars",
+          "role": "Town Councillor",
+          "note": "A merchant who holds the Frugal Association guild's seat on the Town Council. [[Topher]] found her caged in a **flooded chamber** beneath the Weighing House."
+        },
+        {
+          "name": "Prentis Vole",
+          "role": "Crown's Collector",
+          "images": [
+            {
+              "src": "../npc/prentis-vole-human.jpg",
+              "caption": "Prentis Vole — Crown's Collector (human form)"
+            },
+            {
+              "src": "../npc/prentis-vole.jpg",
+              "caption": "Prentis Vole — transformed, Deep One form"
+            }
+          ],
+          "portraitIndex": 0,
+          "note": "The Crown's Collector of Revenues for the Barony of Willip, posted to Gristmere. The Wardens found him in a flooded chamber beneath the Weighing House, where *his body unraveled into something monstrous*. He is part of the Drowned Court. Last known: wounded, and fighting the Wardens."
+        }
+      ],
+      "slug": "the-weighing-house",
+      "slug_aliases": [
+        "weighing-house"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Market Square",
+      "type": "market",
+      "coords": [
+        440,
+        779,
+        584,
+        805
+      ],
+      "desc": "The central market square of Gristmere, where the town's main thoroughfares converge. Busy with merchants, laborers, and migrants throughout the day.",
+      "known": [
+        "The Wardens passed through here regularly during their time in Gristmere. The streets tended to clear when they — and Owlbert — came into view."
+      ],
+      "connections": [
+        "{{5|Bailiff's Office}} — a short walk east from the square.",
+        "{{6|The Weighing House}} — on the eastern side of town beyond the square.",
+        "{{4|The Plowing Rooster}} — the main inn, just off the square."
+      ],
+      "npcs": [],
+      "slug": "market-square"
+    },
+    {
+      "id": 8,
+      "name": "Briarhollow Ore Traders",
+      "type": "guild",
+      "coords": [
+        186,
+        532,
+        412,
+        558
+      ],
+      "desc": "One of Gristmere's main ore trading firms, run by the halfling {{npc:Rowan Roger-Reviers}}. The firm buys ore from the Briarhollow Knolls mines and ships it south along the Vallorca.",
+      "known": [
+        "{{npc:Rowan Roger-Reviers}} rewarded the Wardens with 80 gold for reopening the wagon trail north.",
+        "The missing ore wagon drivers were on this firm's wagon trail when they disappeared."
+      ],
+      "history": [
+        "The firm's ledgers — along with those of all other ore firms — were among the records demanded by {{npc:Prentis Vole}} for surrender to the Crown's Collector."
+      ],
+      "connections": [
+        "{{9|Bull Ores Co.}} — the competing firm in Gristmere's ore trade.",
+        "{{6|The Weighing House}} — where the firm's ore was weighed and Vole's skimming was recorded."
+      ],
+      "npcs": [
+        {
+          "name": "Rowan Roger-Reviers",
+          "role": "Proprietor",
+          "note": "Halfling proprietor of the Briarhollow Ore Traders. He rewarded the Wardens with 80 gold for reopening the wagon trail to the {{23|Briarhollow Knolls}}."
+        }
+      ],
+      "slug": "briarhollow-ore-traders"
+    },
+    {
+      "id": 9,
+      "name": "Bull Ores Co.",
+      "type": "guild",
+      "coords": [
+        574,
+        547,
+        706,
+        573
+      ],
+      "desc": "A rival ore trading firm to the Briarhollow Ore Traders, run by {{npc:Edward De Civille}}. Operates from the eastern side of the merchant quarter.",
+      "known": [
+        "{{npc:Edward De Civille}} gave the Wardens 30 gold and invited them to visit his shop after they reopened the wagon trail."
+      ],
+      "connections": [
+        "{{8|Briarhollow Ore Traders}} — the competing firm in Gristmere's ore trade.",
+        "{{6|The Weighing House}} — where the firm's ore was weighed and Vole's levies were applied."
+      ],
+      "npcs": [
+        {
+          "name": "Edward De Civille",
+          "role": "Proprietor",
+          "note": "Of the Bull Ores Company, a rival of {{npc:Rowan Roger-Reviers|Rowan Roger-Reviers'}}. He gave the Wardens 30 gold and invited them to visit his shop after the wagon trail was reopened."
+        }
+      ],
+      "slug": "bull-ores-co"
+    },
+    {
+      "id": 10,
+      "name": "Arrow Herbs",
+      "type": "shop",
+      "coords": [
+        238,
+        612,
+        370,
+        638
+      ],
+      "desc": "An herbalist and apothecary shop in the merchant quarter.",
+      "known": [
+        "[[Dell]] was pointed here by Aldofo, a traveling merchant met on the road to Gristmere, for herbal supplies."
+      ],
+      "connections": [
+        "{{13|Paschal's Remedies}} — another apothecary in the southern quarter."
+      ],
+      "npcs": [],
+      "slug": "arrow-herbs"
+    },
+    {
+      "id": 11,
+      "name": "Hungry Stag Leather Shop",
+      "type": "shop",
+      "coords": [
+        578,
+        637,
+        822,
+        663
+      ],
+      "desc": "A leather goods shop on the eastern side of Gristmere's merchant quarter. One of two leather shops in town — the other being the Cracked Leather Works.",
+      "known": [
+        "[[Jacques]] purchased a saddle for Owlbert here on the Wardens' first day in Gristmere."
+      ],
+      "connections": [
+        "{{12|Cracked Leather Works}} — the other leather shop in town."
+      ],
+      "npcs": [],
+      "slug": "hungry-stag-leather-shop"
+    },
+    {
+      "id": 12,
+      "name": "Cracked Leather Works",
+      "type": "shop",
+      "coords": [
+        246,
+        845,
+        464,
+        871
+      ],
+      "desc": "A leather goods shop in the southwestern quarter of Gristmere.",
+      "known": [],
+      "connections": [
+        "{{11|Hungry Stag Leather Shop}} — the other leather shop in town."
+      ],
+      "npcs": [],
+      "slug": "cracked-leather-works"
+    },
+    {
+      "id": 13,
+      "name": "Paschal's Remedies",
+      "type": "shop",
+      "coords": [
+        430,
+        892,
+        610,
+        918
+      ],
+      "desc": "An apothecary and remedy shop in the southern quarter of Gristmere.",
+      "known": [],
+      "connections": [
+        "{{10|Arrow Herbs}} — another herbalist in the merchant quarter."
+      ],
+      "npcs": [],
+      "slug": "paschals-remedies"
+    },
+    {
+      "id": 14,
+      "name": "Town Stables",
+      "type": "stable",
+      "coords": [
+        86,
+        809,
+        216,
+        835
+      ],
+      "desc": "The town stables on the western side of Gristmere, where the ore wagon drivers keep their horses between runs north.",
+      "known": [
+        "The Wardens visited the stables at night to speak with the horses. [[Dell]] used oats to gain their attention.",
+        "One of the horses described its last journey — the two-legs kept traveling into the dark past the outer farmland, pushing on after sunset. *That was what led them into danger.*"
+      ],
+      "connections": [
+        "{{17|Road to Briarhollow Knolls}} — the route the wagon horses knew well.",
+        "{{8|Briarhollow Ore Traders}} — the firm whose drivers the horses belonged to."
+      ],
+      "npcs": [],
+      "slug": "town-stables"
+    },
+    {
+      "id": 15,
+      "name": "Currin Farm",
+      "type": "farm",
+      "coords": [
+        126,
+        252,
+        252,
+        278
+      ],
+      "image": {
+        "src": "../scenes/part-7-1.jpg",
+        "caption": "The Wardens and Theron fight gnolls as the Currin Farm burns"
+      },
+      "images": [
+        {
+          "src": "../scenes/part-7-1.jpg",
+          "caption": "The Wardens and Theron fight gnolls as the Currin Farm burns"
+        }
+      ],
+      "desc": "A farmstead northwest of the North Gate, slightly outside the extended Gristmere settlement. Home of {{npc:Sally Currin}} and {{npc:Robert Currin|Robert Currin}} and their farmhands.",
+      "known": [
+        "The farm was attacked at night by gnolls led by {{npc:Skarn the Red Jawed}}. The barn was destroyed; the house was saved by the town's fire brigade.",
+        "The Wardens arrived during the raid and fought off the gnolls. [[Theron]] appeared here and fought alongside them for the **first time**.",
+        "[[Jacques]] administered rites for the two farmhands killed by {{npc:Skarn the Red Jawed|Skarn}}, and consoled {{npc:Sally Currin}}.",
+        "A Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property. {{npc:Robert Currin}} asked the Wardens to take it up with Vole.",
+        "Skarn's attack was an *escalation beyond his orders* — the gnolls had been told to disrupt the ore trade, not burn farms. {{npc:Huntmaster Vrak|Vrak}} confirmed this."
+      ],
+      "connections": [
+        "{{18|Thistlemoor Forest}} — Skarn's gnolls came from Vrak's camp to the north.",
+        "{{2|North Gate}} — the townspeople ran through here when the fire bell rang.",
+        "{{4|The Plowing Rooster}} — [[Theron]] was staying here before the raid drew him to the farm.",
+        "[Lydia](../gods.html#lydia) — the goddess on Theron's tabard when he appeared here.",
+        "[Chronicle VII — The Wild Hunt at Currin Farm](../chronicle-7.html#the-wild-hunt-at-currin-farm) — the gnoll raid and Theron's first appearance.",
+        "[Currin Farm Notice of Assessment](../handouts.html#currin) — the Crown levy notice tacked to the farm's gate after the fire."
+      ],
+      "npcs": [
+        {
+          "name": "Sally Currin",
+          "role": "Farmer",
+          "note": "Wife and mother of the Currin family. Was present during the {{npc:Skarn the Red Jawed|gnoll}} attack on the farm."
+        },
+        {
+          "name": "Robert Currin",
+          "role": "Farmer",
+          "note": "Husband and father. Was already framing the replacement barn when the Wardens returned to Gristmere. He accepted the Wardens' offer to take the Crown levy notice to Vole, as he feared he would murder Vole on the spot."
+        },
+        {
+          "name": "Skarn the Red Jawed",
+          "role": "Gnoll Raider",
+          "note": "A towering gnoll who led the raid on the *Currin Farm*. Killed by the Wardens during the attack. Skarn bore a tattoo reading {{npc:Huntmaster Vrak|Vrak}} — marking his bondage — and the **symbol of {{god:Iuz}}** on his chest."
+        }
+      ],
+      "slug": "currin-farm"
+    },
+    {
+      "id": 16,
+      "name": "To De Bauvais Farm",
+      "type": "road",
+      "pinned": "bottom",
+      "coords": [
+        852,
+        425,
+        1040,
+        451
+      ],
+      "desc": "The road east out of Gristmere toward the De Bauvais farmstead.",
+      "known": [
+        "{{npc:Idina De Bauvais}} was attacked by gnolls in the night at her farm east of Gristmere. She was brought to the {{4|Plowing Rooster}} to recover."
+      ],
+      "connections": [
+        "{{4|The Plowing Rooster}} — where Idina De Bauvais was taken to recover.",
+        "{{2|North Gate}} — the road east passes through the town's outer edge."
+      ],
+      "npcs": [
+        {
+          "name": "Idina De Bauvais",
+          "role": "Farmer",
+          "note": "A farmer attacked by gnolls in the night at her farmstead east of Gristmere. She was brought to the Plowing Rooster to recover."
+        }
+      ],
+      "slug": "to-de-bauvais-farm"
+    },
+    {
+      "id": 17,
+      "name": "Road to Briarhollow Knolls",
+      "type": "road",
+      "pinned": "bottom",
+      "coords": [
+        472,
+        65,
+        678,
+        91
+      ],
+      "images": [
+        {
+          "src": "../maps/gristmere-north.jpg",
+          "caption": "The Briarhollow Knolls region north of Gristmere"
+        },
+        {
+          "src": "../scenes/part-7-3.jpg",
+          "caption": "The Wardens fight Vrak's warband in the moonlit posse camp"
+        },
+        {
+          "src": "../scenes/part-7-4.jpg",
+          "caption": "Huntmaster Vrak kneels in surrender before the Wardens"
+        },
+        {
+          "src": "../scenes/part-7-5.jpg",
+          "caption": "Dell and Vrak face each other at the gnoll hollow while Vesper holds a watch badge"
+        }
+      ],
+      "desc": "The road north out of Gristmere toward the Briarhollow Knolls mining region. The ore wagon trail runs this way. The Thistlemoor Forest lies between Gristmere and the Knolls.",
+      "known": [
+        "The Wardens traveled north on this road to investigate the missing ore wagon drivers and find the gnoll threat.",
+        "The wagon trail was blocked by the gnoll warband under {{npc:Huntmaster Vrak}}. The Wardens cleared it and restored the route.",
+        "The mercenary posse from Gristmere had made camp in the {{18|Thistlemoor Forest}} along this road — they were *slaughtered before the Wardens arrived*."
+      ],
+      "connections": [
+        "{{2|North Gate}} — the road begins at the North Gate.",
+        "{{15|Currin Farm}} — the farm lies just northwest of the North Gate, off this road.",
+        "{{18|Thistlemoor Forest}} — the forest camp north of town along this road.",
+        "{{23|Briarhollow Knolls}} — the mining region at the end of the road north.",
+        "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak) — the march north and the battle at the posse camp."
+      ],
+      "npcs": [],
+      "slug": "road-to-briarhollow-knolls"
+    },
+    {
+      "id": 18,
+      "name": "Thistlemoor Forest",
+      "type": "forest",
+      "images": [
+        {
+          "src": "../locations/thistlemoor.jpg",
+          "caption": "The Thistlemoor Forest"
+        },
+        {
+          "src": "../scenes/part-7-3.jpg",
+          "caption": "The Wardens fight Vrak's warband in the moonlit posse camp"
+        },
+        {
+          "src": "../scenes/part-7-4.jpg",
+          "caption": "Huntmaster Vrak kneels in surrender before the Wardens"
+        }
+      ],
+      "desc": "A dense forest north of Gristmere along the ore wagon trail. The town's mercenary posse made camp here to investigate the missing drivers — and were *destroyed by Vrak's gnolls* before the Wardens arrived.",
+      "known": [
+        "The Gristmere posse camp was destroyed by the gnolls — only bones and wreckage remained when the Wardens found it. More than a dozen bodies had been hung from the trees.",
+        "The Wardens confronted {{npc:Huntmaster Vrak}} here. Vrak surrendered — *\"Kill me now or ask…\"* — and explained he had been living peacefully in the {{23|Briarhollow Knolls}} for years before being re-enslaved by {{god:Iuz|agents of Iuz}} named **Venom**.",
+        "Vrak was permitted to leave with the surviving gnoll women and pups from his Hollow. [[Dell]] exacted a promise: *if Vrak ever sees the Wardens on a battlefield, he will join and fight with them.*",
+        "[[Vesper]] found a Gristmere Town Watch badge on the ground near the wagon trail — belonging to the guard named Schmitz who had traveled north with {{npc:Ferrin Cambray}}.",
+        "The bones of the Gristmere dead were gathered from the dens and buried near the road."
+      ],
+      "history": [
+        "The posse camp was established by the Town Council and Bailiff after the second driverless ore wagon returned. By the time Ferrin Cambray was found — the only survivor — the camp had already been overrun by Vrak's warband."
+      ],
+      "connections": [
+        "{{15|Currin Farm}} — Skarn's raiding party came from here.",
+        "{{17|Road to Briarhollow Knolls}} — the road that leads here from Gristmere.",
+        "{{23|Briarhollow Knolls}} — the hollow north of the forest where Vrak's pack lived.",
+        "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak) — the destroyed posse camp and Vrak's surrender.",
+        "[The Message to Huntmaster Vrak](../handouts.html#venom) — the message from Venom ordering Vrak to continue the mission."
+      ],
+      "gm": {
+        "notes": [
+          "Vrak named his handler as 'Venom.' This is an Iron Circle or Iuz alias not yet connected to anyone the Wardens have met. It may become relevant when they reach Willip.",
+          "Vrak and his people departed south, skirting around Gristmere, to find a new home. [[Dell]]'s battlefield oath is a live thread — Vrak will honor it."
+        ],
+        "status": "ready"
+      },
+      "npcs": [
+        {
+          "name": "Huntmaster Vrak",
+          "role": "Gnoll Warmaster",
+          "note": "A huge gnoll warrior who had lived peacefully in the Briarhollow Knolls for years before being re-enslaved by agents of Iuz two months ago. He surrendered to the Wardens and was permitted to leave with his people. He owes [[Dell]] a debt on the battlefield."
+        }
+      ],
+      "slug": "thistlemoor-forest"
+    },
+    {
+      "id": 19,
+      "name": "To Morrowick",
+      "type": "road",
+      "pinned": "bottom",
+      "coords": [
+        70,
+        715,
+        212,
+        741
+      ],
+      "desc": "The road west out of Gristmere following the Vallorca River toward Morrowick. A two-day march between the two towns.",
+      "known": [
+        "The Wardens traveled this road on their way to Gristmere from {{morrowick:22|Morrowick}}.",
+        "{{npc:Denholm Ashe}}, an Iron Circle agent, approached the Wardens on this road and made contact before disappearing back into the forest. He directed them to find **\"The Factor\"** at *Mell & Weft Textiles* in Willip."
+      ],
+      "connections": [
+        "{{3|Southwest Gate}} — the river road begins at this gate.",
+        "{{20|River Vallorca}} — the road follows the river westward.",
+        "[Chronicle VII — The Road to Gristmere](../chronicle-7.html#the-road-to-gristmere) — Denholm Ashe's contact with the Wardens on this road."
+      ],
+      "npcs": [],
+      "slug": "to-morrowick"
+    },
+    {
+      "id": 20,
+      "name": "River Vallorca",
+      "type": "water",
+      "coords": [
+        712,
+        1017,
+        850,
+        1043
+      ],
+      "image": {
+        "src": "../locations/gristmere.jpg",
+        "caption": "Gristmere on the Vallorca"
+      },
+      "desc": "The Vallorca River flows along the southern edge of Gristmere, with a bridge and quay providing crossing and docking for river traffic. The river connects Gristmere to Morrowick to the west and Willip to the east. The town's southern districts run along the riverbank.",
+      "known": [
+        "River traffic brings merchants and travelers through Gristmere year-round — including the migrants who have swelled the town's population in recent seasons.",
+        "A culvert beneath the {{6|Weighing House}} points south toward the river — large enough for a man to pass through."
+      ],
+      "connections": [
+        "{{19|To Morrowick}} — the river road west.",
+        "{{6|The Weighing House}} — a flooded culvert beneath the building may connect to the river."
+      ],
+      "npcs": [],
+      "slug": "river-vallorca"
+    },
+    {
+      "id": 21,
+      "name": "The Queen and Elephant",
+      "type": "inn",
+      "desc": "A second inn in Gristmere, run by {{npc:Caterina Fitzroy}}.",
+      "known": [
+        "{{npc:Caterina Fitzroy}} runs it. She twice invited {{npc:Prentis Vole}} to lodge here and never received a reply — Vole chose to remain at the {{6|Weighing House}}.",
+        "The innkeepers of Gristmere shared word among themselves: Vole was not staying at any inn in town."
+      ],
+      "connections": [
+        "{{4|The Plowing Rooster}} — the other main inn in Gristmere.",
+        "{{6|The Weighing House}} — where Vole was actually living."
+      ],
+      "npcs": [
+        {
+          "name": "Caterina Fitzroy",
+          "role": "Innkeeper",
+          "note": "Innkeeper of the Queen and Elephant. Twice invited the Tax Collector to stay and never received a reply."
+        }
+      ],
+      "slug": "the-queen-and-elephant",
+      "slug_aliases": [
+        "queen-and-elephant"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "The Prestigious Friend",
+      "type": "shop",
+      "image": {
+        "src": "../scenes/part-7-8.jpg",
+        "caption": "Vesper meets a crossbow bolt at the fence's back door"
+      },
+      "images": [
+        {
+          "src": "../scenes/part-7-8.jpg",
+          "caption": "Vesper meets a crossbow bolt at the fence's back door"
+        }
+      ],
+      "desc": "A general store in Gristmere run by {{npc:Hendrick Thibault}} — a fence and rogue who sells information by the question.",
+      "known": [
+        "{{npc:Hendrick Thibault}} runs it. He is a fence who also sells information — one question at a time, at a price.",
+        "[[Vesper]] met a crossbow bolt at the back door and established terms: 10 gold per question. Hendrick confirmed that {{npc:Prentis Vole}} had largely stopped leaving the {{6|Weighing House}} and probably slept there."
+      ],
+      "connections": [
+        "{{2|North Gate}} — the shop is a stone's throw from the North Gate.",
+        "{{4|The Plowing Rooster}} — {{npc:Kessel Duchamp}} tipped [[Vesper]] to this address from the inn.",
+        "{{6|The Weighing House}} — Hendrick's intelligence pointed the Wardens here that same night.",
+        "[Chronicle VII — A Snowy Night in Gristmere](../chronicle-7.html#a-snowy-night-in-gristmere) — Vesper's midnight visit to Hendrick Thibault."
+      ],
+      "npcs": [
+        {
+          "name": "Hendrick Thibault",
+          "role": "Fence & Proprietor",
+          "note": "A fence and rogue who runs The Prestigious Friend. He sells information by the question."
+        }
+      ],
+      "slug": "the-prestigious-friend",
+      "slug_aliases": [
+        "prestigious-friend"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Briarhollow Knolls",
+      "type": "mine",
+      "images": [
+        {
+          "src": "../scenes/part-7-5.jpg",
+          "caption": "Dell and Vrak face each other at the gnoll hollow while Vesper holds a watch badge"
+        }
+      ],
+      "desc": "The hilly mining region north of Gristmere, source of the ore that drives the town's economy. Rocky, hilly outcroppings give way to gnoll dens and mineshafts. {{npc:Huntmaster Vrak|Vrak's}} pack lived peacefully in a hollow here for years before being re-enslaved by agents of {{god:Iuz}}.",
+      "known": [
+        "The Briarhollow Knolls mines supply Gristmere's ore trade via the wagon trail south through the {{18|Thistlemoor Forest}}.",
+        "{{npc:Huntmaster Vrak}} and his pack lived in a hollow in the Knolls for years after the Greyhawk Wars — until agents of {{god:Iuz}} located them two months before the Wardens arrived.",
+        "[[Vesper]] found a Gristmere Town Watch badge on the ground near the wagon trail close to the hollow — belonging to the guard Schmitz.",
+        "The Wardens allowed Vrak and his family to leave, taking them *south around Gristmere* to find a new home."
+      ],
+      "connections": [
+        "{{18|Thistlemoor Forest}} — the forest camp south of here along the wagon trail.",
+        "{{17|Road to Briarhollow Knolls}} — the road from Gristmere.",
+        "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak) — Vrak's surrender and the hollow visit."
+      ],
+      "npcs": [
+        {
+          "name": "Huntmaster Vrak",
+          "role": "Gnoll Warmaster",
+          "note": "A huge gnoll warrior who had lived peacefully in the Briarhollow Knolls for years before being re-enslaved by agents of Iuz two months ago. He surrendered to the Wardens and was permitted to leave with his people. He owes [[Dell]] a debt on the battlefield."
+        },
+        {
+          "name": "Skarn the Red Jawed",
+          "role": "Gnoll Raider",
+          "note": "A towering gnoll who raided from the Briarhollow Knolls. He led the attack on the {{15|Currin Farm}} and was killed by the Wardens during the raid."
+        }
+      ],
+      "slug": "briarhollow-knolls"
+    }
+  ]
+}

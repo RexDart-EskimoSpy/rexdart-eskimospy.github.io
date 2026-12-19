@@ -1,0 +1,807 @@
+{
+  "generated": "2026-12-18T21:44:57Z",
+  "npcs": [
+    {
+      "id": "jasper",
+      "name": "Jasper Tygurai",
+      "section": "stoneford",
+      "href": "../npcs.html#jasper",
+      "portrait": "../npc/jasper-tygurai.jpg",
+      "bio": "A human bard from a faraway land inhabited by fire giants and dragons. He traveled all over the Central Flanaesse, settled in Stoneford and rode with the Wardens until a vision in the Vault of Kings called him elsewhere.",
+      "last": "Sent on his way back toward Stoneford",
+      "aliases": [
+        "Jasper Tygurai"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "brother-aldred",
+      "name": "Brother Aldred",
+      "section": "stoneford",
+      "href": "../npcs.html#brother-aldred",
+      "portrait": "../npc/brother-aldred.jpg",
+      "bio": "Of the Church of St. Cuthbert in Stoneford. He first asked the Wardens to help find a missing fisherman.",
+      "last": "In Stoneford",
+      "aliases": [
+        "Brother Aldred",
+        "Aldred"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ser-harwin",
+      "name": "Ser Harwin",
+      "section": "stoneford",
+      "href": "../npcs.html#ser-harwin",
+      "portrait": "../npc/ser-harwin.jpg",
+      "bio": "Retired officer of the Crown's Army. He is a good but broken man who is often found at the bottom of a bottle. He and his poorly trained men provide the watch for Stoneford.",
+      "last": "In Stoneford",
+      "aliases": [
+        "Ser Harwin",
+        "Harwin"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "joran-the-reeve",
+      "name": "Joran the Reeve",
+      "section": "stoneford",
+      "href": "../npcs.html#joran-the-reeve",
+      "portrait": "../npc/joran-the-reeve.jpg",
+      "bio": "The Baron of Willip's representative in Stoneford. He usually holds counsel in the Goat and Gallows common room. Not a bad man, but he unquestioningly carries out his duties, even when he doesn't always agree. He tries to win the friendship of townsfolk, but rarely proves reliable as a voice on behalf of the commoners. He also has a gambling problem and can be found at Jacques and Vesper's gambling house.",
+      "last": "In Stoneford",
+      "aliases": [
+        "Joran the Reeve",
+        "Joran"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "maam-rowan",
+      "name": "Ma'am Rowan",
+      "section": "stoneford",
+      "href": "../npcs.html#maam-rowan",
+      "portrait": "../npc/maam-rowan.jpg",
+      "bio": "Proprietor of the Goat and Gallows Inn. She's large in size and heart. She knows everything happening in Stoneford. She is a respected and honorary leader in the community.",
+      "last": "In Stoneford",
+      "aliases": [
+        "Ma'am Rowan",
+        "Rowan"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "maud-three-penny-kress",
+      "name": "Maud \"Three-Penny\" Kress",
+      "section": "stoneford",
+      "href": "../npcs.html#maud-three-penny-kress",
+      "portrait": "../npc/maud-three-penny-kress.jpg",
+      "bio": "Operator and face of the Old Lantern House, the gambling house on the edge of Stoneford.",
+      "last": "In Stoneford",
+      "aliases": [
+        "Maud \"Three-Penny\" Kress"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "captain-eric-vale",
+      "name": "Captain Eric Vale",
+      "section": "stoneford",
+      "href": "../npcs.html#captain-eric-vale",
+      "portrait": "../npc/captain-eric-vale.jpg",
+      "bio": "Captain with the King's Grain Convoy. He offered to plead Stoneford's case for relief from the levy. A firm but fair man. On a difficult assignment for the Crown, but he tries to operate with some moral judgement in the field.",
+      "last": "Last seen with the King's Grain Convoy in Stoneford",
+      "aliases": [
+        "Captain Eric Vale",
+        "Eric Vale"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "father-brennan",
+      "name": "Father Brennan",
+      "section": "stoneford",
+      "href": "../npcs.html#father-brennan",
+      "portrait": "../npc/father-brennan.jpg",
+      "bio": "A priest of Pholtus who represents the Crown's spiritual authority with the Grain Convoy. He has clashed publicly with Brother Jacques. Brennan is a zealot and may be more interested in the political power that the church can hold over a people.",
+      "last": "Last seen with the King's Grain Convoy in Stoneford",
+      "aliases": [
+        "Father Brennan",
+        "Brennan"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "osric-dane",
+      "name": "Osric Dane",
+      "section": "stoneford",
+      "href": "../npcs.html#osric-dane",
+      "portrait": "../npc/osric-dane.jpg",
+      "bio": "Introduced himself as a Crown agent from Gorsend traveling with the Grain Convoy. He revealed himself as an associate of the Black Rider and is an agent of the Iron Circle.",
+      "last": "Last seen with the King's Grain Convoy in Stoneford",
+      "aliases": [
+        "Osric Dane"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "garrick-harl",
+      "name": "Garrick Harl",
+      "section": "stoneford",
+      "href": "../npcs.html#garrick-harl",
+      "portrait": null,
+      "bio": "A frightened newcomer from Brackenford whom Aether suspected of ties to Isolde's cult. After the Wardens left Stoneford, Dell had a dream he believes is a true vision from the Raven Queen: Garrick and his wife were executed. The Wardens have not been back to confirm it, and Dell suspects they were wrongly accused.",
+      "last": "Believed to be dead",
+      "aliases": [
+        "Garrick Harl"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "syfka-the-witch",
+      "name": "Syfka the Witch",
+      "section": "stoneford",
+      "href": "../npcs.html#syfka-the-witch",
+      "portrait": null,
+      "bio": "A witch drowned in the river by Flan villagers, whose dying curse haunted the Vallorca. The Wardens defeated her spirit in the Weeping Stones ruin and laid her bones to rest at the foot of Stoneford's Standing Stone. The ground was consecrated and the Curse of Syfka was lifted.",
+      "last": "At peace",
+      "aliases": [
+        "Syfka the Witch",
+        "Syfka"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "davin-aldric",
+      "name": "Davin Aldric",
+      "section": "on-the-road",
+      "href": "../npcs.html#davin-aldric",
+      "portrait": "../npc/davin-aldric.jpg",
+      "bio": "A merchant's son from Willip, stranded in Stoneford after the Black Rider attacked his caravan. He traveled with the Wardens to win back his deceased father's goods from the Black Rider, which ultimately failed. Davin was last seen traveling out of Brackenford with the merchant Torvald Brim.",
+      "last": "With Torvald Brim",
+      "aliases": [
+        "Davin Aldric"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "torvald-brim",
+      "name": "Torvald Brim",
+      "section": "on-the-road",
+      "href": "../npcs.html#torvald-brim",
+      "portrait": "../npc/torvald-brim.jpg",
+      "bio": "A merchant the Wardens met on the road west after his hired guards abandoned him. Brim and the Wardens parted in Brackenford.",
+      "last": "Appears in Morrowick's visitor log",
+      "aliases": [
+        "Torvald Brim"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "brother-clarke",
+      "name": "Brother Clarke",
+      "section": "on-the-road",
+      "href": "../npcs.html#brother-clarke",
+      "portrait": "../npc/brother-clarke.jpg",
+      "bio": "A priest of Rao who was traveling with Torvald Brim.",
+      "last": "Left Brackenford, saying he was traveling west. The Wardens have heard a rumor that he traveled back east toward Willip",
+      "aliases": [
+        "Brother Clarke",
+        "Clarke"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ser-caldus",
+      "name": "Ser Caldus, the Black Rider",
+      "section": "on-the-road",
+      "href": "../npcs.html#ser-caldus",
+      "portrait": "../npc/ser-caldus.jpg",
+      "bio": "A famed Furyondian knight and hero of the Greyhawk Wars, where he led forces known as the Shattered Banner. He died on the battlefield and returned as a revenant, and he believes King Belvoir's leadership failed the Furyondian Army. He leads bandits, opposes the King's rule, and is a representative and agent of the Iron Circle. He recruited the Wardens as assets of the Iron Circle.",
+      "last": "At large",
+      "aliases": [
+        "Ser Caldus, the Black Rider",
+        "Caldus",
+        "Ser Caldus"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "denholm-ashe",
+      "name": "Denholm Ashe",
+      "section": "on-the-road",
+      "href": "../npcs.html#denholm-ashe",
+      "portrait": "../npc/denholm-ashe.jpg",
+      "bio": "An Iron Circle agent who approached the Wardens on the road to Gristmere.",
+      "last": "Returned to the forest",
+      "aliases": [
+        "Denholm Ashe"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "aldofo",
+      "name": "Aldofo",
+      "section": "on-the-road",
+      "href": "../npcs.html#aldofo",
+      "portrait": null,
+      "bio": "A trade merchant who shared news and shopping advice on the road to Gristmere.",
+      "last": "Resting on the road, but heading east",
+      "aliases": [
+        "Aldofo"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "the-frankl-family",
+      "name": "The Frankl Family",
+      "section": "on-the-road",
+      "href": "../npcs.html#the-frankl-family",
+      "portrait": null,
+      "bio": "Herbert, Irena, Cassie and Johnny, migrants from Dunnmere whom the Wardens carried to Morrowick.",
+      "last": "Staying in Morrowick",
+      "aliases": [
+        "The Frankl Family",
+        "Frankl Family"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ser-dathen-haelwick",
+      "name": "Ser Dathen Haelwick",
+      "section": "brackenford",
+      "href": "../npcs.html#ser-dathen-haelwick",
+      "portrait": "../npc/ser-dathen-haelwick.jpg",
+      "bio": "A retired knight and watchman of Brackenford. Revealed as a possessed creature of Iuz. The Wardens fought and killed him.",
+      "last": "Dead",
+      "aliases": [
+        "Ser Dathen Haelwick",
+        "Dathen Haelwick"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "brother-orlan",
+      "name": "Brother Orlan",
+      "section": "brackenford",
+      "href": "../npcs.html#brother-orlan",
+      "portrait": "../npc/brother-orlan.jpg",
+      "bio": "A priest of St. Cuthbert in Brackenford whose letter drew the Wardens there.",
+      "last": "Dead",
+      "aliases": [
+        "Brother Orlan",
+        "Orlan"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "elder-mortwyn",
+      "name": "Elder Mortwyn",
+      "section": "brackenford",
+      "href": "../npcs.html#elder-mortwyn",
+      "portrait": "../npc/elder-mortwyn.jpg",
+      "bio": "Leader of Brackenford, later found among the cultists of Iuz.",
+      "last": "Dead",
+      "aliases": [
+        "Elder Mortwyn",
+        "Mortwyn"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "tollan-redcap",
+      "name": "Tollan Redcap",
+      "section": "brackenford",
+      "href": "../npcs.html#tollan-redcap",
+      "portrait": "../npc/tollan-redcap.jpg",
+      "bio": "Proprietor of the Crooked Oar Inn, later found among the cultists of Iuz.",
+      "last": "Dead",
+      "aliases": [
+        "Tollan Redcap"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "widow-gorman",
+      "name": "Widow Gorman",
+      "section": "brackenford",
+      "href": "../npcs.html#widow-gorman",
+      "portrait": "../npc/widow-gorman.jpg",
+      "bio": "A Brackenford widow whom the Wardens woke from a curse.",
+      "last": "Missing",
+      "aliases": [
+        "Widow Gorman",
+        "Gorman"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "isolde",
+      "name": "Isolde",
+      "section": "brackenford",
+      "href": "../npcs.html#isolde",
+      "portrait": "../npc/isolde.jpg",
+      "bio": "A rising star in the Cult of Iuz who posed as the Widow Gorman's caretaker.",
+      "last": "At large. May have traveled south to Harrowstead",
+      "aliases": [
+        "Isolde"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "father-gray-dumont",
+      "name": "Father Gray Dumont",
+      "section": "morrowick",
+      "href": "../npcs.html#father-gray-dumont",
+      "portrait": "../npc/father-gray-dumont.jpg",
+      "bio": "Priest of Beory in Morrowick. He fought to save the poisoned river and saw the Standing Stone healed.",
+      "last": "At the Temple of Beory",
+      "aliases": [
+        "Father Gray Dumont",
+        "Gray Dumont"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "bailiff-gisela-bigge",
+      "name": "Bailiff Gisela Bigge",
+      "section": "morrowick",
+      "href": "../npcs.html#bailiff-gisela-bigge",
+      "portrait": "../npc/gisela-bigge.jpg",
+      "bio": "Bailiff of Morrowick, by-the-book and strongly principled.",
+      "last": "In Morrowick",
+      "aliases": [
+        "Bailiff Gisela Bigge",
+        "Gisela Bigge"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "brook-custer",
+      "name": "Brook Custer",
+      "section": "morrowick",
+      "href": "../npcs.html#brook-custer",
+      "portrait": "../npc/brook-custer.jpg",
+      "bio": "Innkeeper of the Minotaur and the Labyrinth.",
+      "last": "In Morrowick",
+      "aliases": [
+        "Brook Custer"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "friderich-zimmermann",
+      "name": "Friderich Zimmermann",
+      "section": "morrowick",
+      "href": "../npcs.html#friderich-zimmermann",
+      "portrait": null,
+      "bio": "A laborer at the Godart Shoemaker.",
+      "last": "In Morrowick",
+      "aliases": [
+        "Friderich Zimmermann"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "hermann-ponty",
+      "name": "Hermann Ponty",
+      "section": "morrowick",
+      "href": "../npcs.html#hermann-ponty",
+      "portrait": "../npc/hermann-ponty.jpg",
+      "bio": "A teacher at Konig's School who opened its library to the Wardens.",
+      "last": "In Morrowick",
+      "aliases": [
+        "Hermann Ponty"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "birch-de-challon",
+      "name": "Birch De Challon",
+      "section": "morrowick",
+      "href": "../npcs.html#birch-de-challon",
+      "portrait": null,
+      "bio": "A Morrowick fisherman who disappeared on the poisoned river.",
+      "last": "Dead",
+      "aliases": [
+        "Birch De Challon"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "courtney-cambray",
+      "name": "Courtney Cambray",
+      "section": "morrowick",
+      "href": "../npcs.html#courtney-cambray",
+      "portrait": "../npc/courtney-cambray.jpg",
+      "bio": "A Morrowick town guard found to be a spy of the Drowned Court. She was executed by the Town Aldermen after she was arrested.",
+      "last": "Dead",
+      "aliases": [
+        "Courtney Cambray"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "lucie-krieger",
+      "name": "Lucie Krieger",
+      "section": "morrowick",
+      "href": "../npcs.html#lucie-krieger",
+      "portrait": "../npc/lucie-krieger.jpg",
+      "bio": "Chambermaid at the Bailiff's office, tied to the Drowned Court.",
+      "last": "Dead",
+      "aliases": [
+        "Lucie Krieger"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "sila",
+      "name": "Sila",
+      "section": "crypt-of-100-kings",
+      "href": "../npcs.html#sila",
+      "portrait": "../npc/sila.jpg",
+      "bio": "Presented herself in Morrowick as a traveling scholar. She was one of the Seekers of Iuz at the Crypt of 100 Kings.",
+      "last": "Dead",
+      "aliases": [
+        "Sila"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "vrath",
+      "name": "Vrath",
+      "section": "crypt-of-100-kings",
+      "href": "../npcs.html#vrath",
+      "portrait": "../npc/vrath.jpg",
+      "bio": "An orc captain in the Army of Iuz who led the Seekers at the Crypt.",
+      "last": "In the Bailiff of Morrowick's custody",
+      "aliases": [
+        "Vrath"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "halden",
+      "name": "Halden",
+      "section": "crypt-of-100-kings",
+      "href": "../npcs.html#halden",
+      "portrait": "../npc/halden.jpg",
+      "bio": "A Flan wight, lieutenant of the last Thrommel, who kept vigil until the next one came.",
+      "last": "Keeping vigil; the Crypt is hidden again",
+      "aliases": [
+        "Halden"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "luella-de-bethencourt",
+      "name": "Bailiff Luella De Bethencourt",
+      "section": "gristmere",
+      "href": "../npcs.html#luella-de-bethencourt",
+      "portrait": "../npc/luella-de-bethencourt.jpg",
+      "bio": "Bailiff of Gristmere, who deputized the Wardens to look into the missing wagon drivers.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Bailiff Luella De Bethencourt",
+        "Luella De Bethencourt"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "awarnach-de-bethencourt",
+      "name": "Awarnach De Bethencourt",
+      "section": "gristmere",
+      "href": "../npcs.html#awarnach-de-bethencourt",
+      "portrait": "../npc/awarnach-de-bethencourt.jpg",
+      "bio": "A quiet uniformed man who was with the Bailiff of Gristmere.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Awarnach De Bethencourt"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "maud-finch",
+      "name": "Maud Finch",
+      "section": "gristmere",
+      "href": "../npcs.html#maud-finch",
+      "portrait": "../npc/maud-finch.jpg",
+      "bio": "Innkeeper of the Plowing Rooster.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Maud Finch"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ferrin-cambray",
+      "name": "Ferrin Cambray",
+      "section": "gristmere",
+      "href": "../npcs.html#ferrin-cambray",
+      "portrait": "../npc/ferrin-cambray.jpg",
+      "bio": "A Gristmere town guard and the only survivor of an attack north of town.",
+      "last": "Recovering at the Plowing Rooster",
+      "aliases": [
+        "Ferrin Cambray"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "idina-de-bauvais",
+      "name": "Idina De Bauvais",
+      "section": "gristmere",
+      "href": "../npcs.html#idina-de-bauvais",
+      "portrait": "../npc/idina-de-bauvais.jpg",
+      "bio": "A farmer attacked by beasts in the night, since healed by Brother Jacques.",
+      "last": "Healed",
+      "aliases": [
+        "Idina De Bauvais"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "osmund-pike",
+      "name": "Osmund Pike",
+      "section": "gristmere",
+      "href": "../npcs.html#osmund-pike",
+      "portrait": "../npc/osmund-pike.jpg",
+      "bio": "A nervous halfling, lead clerk of the Weighing House. His work has been commandeered by Prentis Vole, the Crown Tax Collector. He behaves like a man who's trying to hide what he's afraid of. He admitted posting the levy notice at the Currin Farm on Vole's behalf.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Osmund Pike"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "sally-and-robert-currin",
+      "name": "Sally and Robert Currin",
+      "section": "gristmere",
+      "href": "../npcs.html#sally-and-robert-currin",
+      "portrait": "../npc/sally-currin.jpg",
+      "portraits": [
+        {
+          "src": "../npc/sally-currin.jpg",
+          "caption": "Portrait of Sally Currin"
+        },
+        {
+          "src": "../npc/robert-currin.jpg",
+          "caption": "Portrait of Robert Currin"
+        }
+      ],
+      "bio": "The family whose farm outside Gristmere was attacked by gnolls.",
+      "last": "At their farm",
+      "aliases": [
+        "Sally and Robert Currin",
+        "Sally Currin",
+        "Robert Currin"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "skarn-the-red-jawed",
+      "name": "Skarn the Red Jawed",
+      "section": "gristmere",
+      "href": "../npcs.html#skarn-the-red-jawed",
+      "portrait": "../npc/skarn-the-red-jawed.jpg",
+      "bio": "A towering gnoll who led the raid on the Currin Farm.",
+      "last": "Dead",
+      "aliases": [
+        "Skarn the Red Jawed",
+        "Skarn"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "huntmaster-vrak",
+      "name": "Huntmaster Vrak",
+      "section": "gristmere",
+      "href": "../npcs.html#huntmaster-vrak",
+      "portrait": "../npc/huntmaster-vrak.jpg",
+      "bio": "A huge gnoll warrior whom the Wardens confronted in the Thistlemoor Forest. Vrak surrendered to the Wardens and told them how he had escaped his bondage to Iuz, only to be found again and pressed into service. He was permitted to leave with the surviving gnoll women and pups from his Hollow.",
+      "last": "At large",
+      "aliases": [
+        "Huntmaster Vrak",
+        "Vrak"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "prentis-vole",
+      "name": "Prentis Vole",
+      "section": "gristmere",
+      "href": "../npcs.html#prentis-vole",
+      "portrait": "../npc/prentis-vole-human.jpg",
+      "portraits": [
+        {
+          "src": "../npc/prentis-vole-human.jpg",
+          "caption": "Portrait of Prentis Vole as a man"
+        },
+        {
+          "src": "../npc/prentis-vole.jpg",
+          "caption": "Portrait of Prentis Vole in his true form"
+        }
+      ],
+      "bio": "The Crown's Collector of Revenues for the Barony of Willip, posted to Gristmere. The Wardens found him in a flooded chamber beneath the Weighing House, where his body unraveled into something monstrous. He is part of the Drowned Court.",
+      "last": "Wounded, and fighting the Wardens beneath the Weighing House",
+      "aliases": [
+        "Prentis Vole"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "caterina-fitzroy",
+      "name": "Caterina Fitzroy",
+      "section": "gristmere",
+      "href": "../npcs.html#caterina-fitzroy",
+      "portrait": "../npc/caterina-fitzroy.jpg",
+      "bio": "Innkeeper of the Queen and Elephant. She twice invited the Tax Collector to stay and never heard back.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Caterina Fitzroy"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "rowan-roger-reviers",
+      "name": "Rowan Roger-Reviers",
+      "section": "gristmere",
+      "href": "../npcs.html#rowan-roger-reviers",
+      "portrait": "../npc/rowan-roger-reviers.jpg",
+      "bio": "Halfling proprietor of the Briarhollow Ore Traders. He rewarded the Wardens with 80 gold for reopening the wagon trail.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Rowan Roger-Reviers"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "edward-de-civille",
+      "name": "Edward De Civille",
+      "section": "gristmere",
+      "href": "../npcs.html#edward-de-civille",
+      "portrait": "../npc/edward-de-civille.jpg",
+      "bio": "Of the Bull Ores Company, a rival of Rowan's. He gave the Wardens 30 gold and invited them to visit his shop.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Edward De Civille"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "kessel-duchamp",
+      "name": "Kessel Duchamp",
+      "section": "gristmere",
+      "href": "../npcs.html#kessel-duchamp",
+      "portrait": "../npc/kessel-duchamp.jpg",
+      "bio": "A travelling minstrel from nowhere in particular and everywhere, who has played as far north as the Shield Lands. He pointed Vesper to a man who can move goods quietly.",
+      "last": "At the Plowing Rooster",
+      "aliases": [
+        "Kessel Duchamp"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "hendrick-thibault",
+      "name": "Hendrick Thibault",
+      "section": "gristmere",
+      "href": "../npcs.html#hendrick-thibault",
+      "portrait": "../npc/hendrick-thibault.jpg",
+      "bio": "A fence and rogue who runs The Prestigious Friend, a general store. He sells information by the question.",
+      "last": "At his shop",
+      "aliases": [
+        "Hendrick Thibault"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "mathilde-ferrars",
+      "name": "Mathilde Ferrars",
+      "section": "gristmere",
+      "href": "../npcs.html#mathilde-ferrars",
+      "portrait": "../npc/mathilde-ferrars.jpg",
+      "bio": "A merchant who holds the Frugal Association guild's seat on the Town Council. Topher found her caged beneath the Weighing House.",
+      "last": "A captive beneath the Weighing House",
+      "aliases": [
+        "Mathilde Ferrars"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "aldus-vance",
+      "name": "Aldus Vance",
+      "section": "gristmere",
+      "href": "../npcs.html#aldus-vance",
+      "portrait": null,
+      "bio": "A drover whose logbook did not match the Weighing House records held by the Bailiff.",
+      "last": "His logbook was found at Vrak's Hollow",
+      "aliases": [
+        "Aldus Vance"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "baron-kellan-tervish",
+      "name": "Baron Kellan Tervish",
+      "section": "willip",
+      "href": "../npcs.html#baron-kellan-tervish",
+      "portrait": null,
+      "bio": "Ruler of Willip and the surrounding Barony. The Wardens have heard a rumor that he leads the Drowned Court.",
+      "last": "Not met",
+      "aliases": [
+        "Baron Kellan Tervish",
+        "Kellan Tervish"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "king-belvoir-iv",
+      "name": "King Belvoir IV",
+      "section": "heard-of",
+      "href": "../npcs.html#king-belvoir-iv",
+      "portrait": null,
+      "bio": "King of Furyondy.",
+      "last": "Not met",
+      "aliases": [
+        "King Belvoir IV",
+        "King Belvoir",
+        "Belvoir"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "brother-halveth",
+      "name": "Brother Halveth",
+      "section": "heard-of",
+      "href": "../npcs.html#brother-halveth",
+      "portrait": null,
+      "bio": "A figure in the Cult of Iuz who appears to handle its activity in the Vallorca region.",
+      "last": "Said to be hiding in Harrowstead",
+      "aliases": [
+        "Brother Halveth",
+        "Halveth"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "the-still-eye",
+      "name": "The Still Eye",
+      "section": "heard-of",
+      "href": "../npcs.html#the-still-eye",
+      "portrait": null,
+      "bio": "The name to whom the Drowned Court's spies in Morrowick answered.",
+      "last": "Identity unknown",
+      "aliases": [
+        "The Still Eye",
+        "Still Eye"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "the-factor",
+      "name": "The Factor",
+      "section": "heard-of",
+      "href": "../npcs.html#the-factor",
+      "portrait": null,
+      "bio": "A contact the Iron Circle told the Wardens to seek at Mell & Weft Textiles in Willip.",
+      "last": "Not met",
+      "aliases": [
+        "The Factor",
+        "Factor"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "venom",
+      "name": "Venom",
+      "section": "heard-of",
+      "href": "../npcs.html#venom",
+      "portrait": null,
+      "bio": "The name of the Iuz agent who has been sending orders to Huntmaster Vrak. Venom is not the orc runner who brought Vrak his orders every few weeks.",
+      "last": "Not met",
+      "aliases": [
+        "Venom"
+      ],
+      "kind": ""
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "config": {
+    "anchor_debug": true
+  },
+  "neighbors": [
+    { "dir": "s",  "label": "Gristmere",     "href": "map-gristmere.html",  "type": "map" },
+    { "dir": "w",  "label": "Morrowick",      "href": "map-morrowick.html",  "type": "map" },
+    { "dir": "ne", "label": "Vinters Rest",   "action": "open-location", "locationId": 10, "type": "town", "edge": "corner" },
+    { "dir": "e",  "label": "Tinmere",        "action": "open-location", "locationId": 11, "type": "town" },
+    { "dir": "se", "label": "Willip",        "href": "map-willip.html", "type": "map" },
+    { "dir": "sw", "label": "Selbrook",       "action": "open-location", "locationId": 12, "type": "town", "edge": "corner" },
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map"}
+
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "Gristmere",
+      "type": "town",
+      "hotspot": "legend",
+      "pinned": true,
+      "desc": "The walled town on the Vallorca whose ore trade drives the economy of the whole northern region. The Wardens were based here during the investigation into the missing ore wagon drivers.",
+      "known": [
+        "The Wardens were deputized by {{npc:Luella De Bethencourt|Bailiff De Bethencourt}} and investigated the missing drivers, the gnoll warband, and the Crown's Collector {{npc:Prentis Vole}}."
+      ],
+      "connections": [
+        "[Gristmere Interactive Map](map-gristmere.html) — full location detail for the town."
+      ],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "gristmere"
+    },
+    {
+      "id": 2,
+      "name": "Morrowick",
+      "type": "town",
+      "hotspot": "legend",
+      "pinned": true,
+      "desc": "A market town on the Vallorca to the west of Gristmere, visible at the left edge of this map. The Wardens traveled from Morrowick to Gristmere along the river road.",
+      "known": [
+        "The road west from Gristmere through the {{7|Ore Trade Road}} leads back to Morrowick."
+      ],
+      "connections": [
+        "[Morrowick Interactive Map](map-morrowick.html) — full location detail for the town."
+      ],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "morrowick"
+    },
+    {
+      "id": 3,
+      "name": "Thistlemoor Forest",
+      "type": "forest",
+      "desc": "The dense forest north of Gristmere along the ore wagon trail. The town's mercenary posse made camp here — marked on this survey as the *Gristmere Mercenary Camp* — and was destroyed by {{npc:Huntmaster Vrak|Vrak's}} gnoll warband before the Wardens arrived.",
+      "known": [
+        "The Gristmere posse camp was established in a clearing within the forest. Only bones and wreckage remained when the Wardens found it.",
+        "The Wardens confronted {{npc:Huntmaster Vrak}} here. He surrendered and was permitted to leave with his people.",
+        "The bones of the Gristmere dead were gathered from the dens and buried near the road."
+      ],
+      "connections": [
+        "{{gristmere:18|Thistlemoor Forest, Gristmere}} — full entry with detailed notes lives on the Gristmere map.",
+        "{{4|Briarhollow Knolls}} — the hollow north of the forest where Vrak's pack lived.",
+        "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak)"
+      ],
+      "npcs": [
+        {
+          "name": "Huntmaster Vrak",
+          "role": "Gnoll Warmaster",
+          "note": "Surrendered to the Wardens here. He owes [[Dell]] a debt on the battlefield."
+        }
+      ],
+      "gm": {
+        "notes": ["Cross-reference entry. Full data is in gristmere-locations.json id 18."],
+        "status": "draft"
+      },
+      "slug": "thistlemoor-forest",
+      "slug_aliases": ["gristmere-mercenary-camp", "mercenary-camp"]
+    },
+    {
+      "id": 4,
+      "name": "Briarhollow Knolls",
+      "type": "mine",
+      "desc": "The hilly mining region at the north of this map, source of the ore that drives Gristmere's economy. The Gristmere-controlled mining claims are marked here on the survey.",
+      "known": [
+        "{{npc:Huntmaster Vrak}} and his pack lived in a hollow here for years after the Greyhawk Wars — until agents of {{god:Iuz}} re-enslaved them two months before the Wardens arrived.",
+        "The Wardens allowed Vrak and his family to leave, taking them south around Gristmere to find a new home."
+      ],
+      "connections": [
+        "{{gristmere:23|Briarhollow Knolls, Gristmere}} — full entry with detailed notes lives on the Gristmere map.",
+        "{{5|The Bone Cairns}} — ancient cairns within the Knolls region.",
+        "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak)"
+      ],
+      "npcs": [],
+      "gm": {
+        "notes": ["Cross-reference entry. Full data is in gristmere-locations.json id 23."],
+        "status": "draft"
+      },
+      "slug": "briarhollow-knolls"
+    },
+    {
+      "id": 5,
+      "name": "The Bone Cairns",
+      "type": "ruin",
+      "desc": "A cluster of ancient stone cairns in the Briarhollow Knolls, visible on the survey between the mining claims and the Thistlemoor Forest. Their origin is not recorded in Gristmere's histories.",
+      "known": [],
+      "connections": [
+        "{{4|Briarhollow Knolls}} — the mining region that surrounds them.",
+        "{{3|Thistlemoor Forest}} — the forest camp to the south."
+      ],
+      "npcs": [],
+      "gm": {
+        "notes": ["New location — not yet visited by the Wardens. Origin and significance unknown."],
+        "status": "draft"
+      },
+      "slug": "the-bone-cairns",
+      "slug_aliases": ["bone-cairns"]
+    },
+    {
+      "id": 6,
+      "name": "The Currin Farm Fire",
+      "type": "farm",
+      "desc": "The Currin Farm, northwest of Gristmere's North Gate, marked on this survey as *The Farm Fire* — the site of the gnoll raid led by {{npc:Skarn the Red Jawed}} in which the barn was burned.",
+      "known": [
+        "The farm was attacked at night by gnolls led by {{npc:Skarn the Red Jawed}}. The barn was destroyed; the house was saved by the town's fire brigade.",
+        "The Wardens arrived during the raid and fought off the gnolls. [[Theron]] appeared here and fought alongside them for the **first time**.",
+        "[[Jacques]] administered rites for the two farmhands killed by {{npc:Skarn the Red Jawed|Skarn}}, and consoled {{npc:Sally Currin}}.",
+        "A Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property."
+      ],
+      "connections": [
+        "{{gristmere:15|Currin Farm, Gristmere}} — full entry with detailed notes lives on the Gristmere map.",
+        "[Chronicle VII — The Wild Hunt at Currin Farm](../chronicle-7.html#the-wild-hunt-at-currin-farm)"
+      ],
+      "npcs": [
+        {
+          "name": "Sally Currin",
+          "role": "Farmer",
+          "note": "Wife and mother of the Currin family. Was present during the gnoll attack."
+        },
+        {
+          "name": "Skarn the Red Jawed",
+          "role": "Gnoll Raider",
+          "note": "Led the raid on the farm. Killed by the Wardens during the attack."
+        }
+      ],
+      "gm": {
+        "notes": ["Cross-reference entry. Full data is in gristmere-locations.json id 15."],
+        "status": "draft"
+      },
+      "slug": "currin-farm-fire",
+      "slug_aliases": ["currin-farm", "farm-fire"]
+    },
+    {
+      "id": 7,
+      "name": "Ore Trade Road",
+      "type": "road",
+      "pinned": "bottom",
+      "desc": "The ore wagon trail running north from Gristmere's North Gate through the Thistlemoor Forest to the Briarhollow Knolls mines. Called the *Ore Trade Road* on this survey.",
+      "known": [
+        "The Wardens traveled north on this road to investigate the missing ore wagon drivers.",
+        "{{npc:Ferrin Cambray}}, the sole survivor of the first gnoll attack on the wagon drivers, was found near this road."
+      ],
+      "connections": [
+        "{{gristmere:17|Road to Briarhollow Knolls, Gristmere}} — full entry lives on the Gristmere map.",
+        "{{3|Thistlemoor Forest}} — the forest camp north of Gristmere along this road.",
+        "{{4|Briarhollow Knolls}} — the mining region at the end of the road north."
+      ],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "ore-trade-road"
+    },
+    {
+      "id": 8,
+      "name": "Ferrin Cambray Attack",
+      "type": "landmark",
+      "desc": "The site on the Ore Trade Road marked on this survey as the *Ferrin Cambray Attack* — where the ore wagon posse was ambushed by {{npc:Huntmaster Vrak|Vrak's}} gnolls. {{npc:Ferrin Cambray}} was the sole survivor.",
+      "known": [
+        "{{npc:Ferrin Cambray}}, a Gristmere town guard, was the only person to survive the initial gnoll attack on the wagon posse. He was found wounded near the road and brought back to the {{gristmere:4|Plowing Rooster}} to recover.",
+        "The ambush site lies between Gristmere and the Thistlemoor Forest along the Ore Trade Road."
+      ],
+      "connections": [
+        "{{7|Ore Trade Road}} — the road where the ambush took place.",
+        "{{3|Thistlemoor Forest}} — where the main posse camp was established and later destroyed.",
+        "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak)"
+      ],
+      "npcs": [
+        {
+          "name": "Ferrin Cambray",
+          "role": "Sole Survivor",
+          "note": "A Gristmere town guard. The only survivor of the gnoll attack on the ore wagon posse. Was recovering at the Plowing Rooster when the Wardens arrived in Gristmere."
+        }
+      ],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "ferrin-cambray-attack"
+    },
+    {
+      "id": 9,
+      "name": "Surveyor's Notes",
+      "type": "school",
+      "pinned": "bottom",
+      "desc": "Notes from this survey concerning the marches about Gristmere on movement toward the mines.",
+      "known": [],
+      "connections": [],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "sections": [
+        {
+          "label": "Surveyor's Record",
+          "format": "",
+          "text": [
+            {
+              "block": "parchment",
+              "lines": [
+                "A Surveie of the Marches about Gristmere",
+                "Aº dni. MCCCC LXXII fr.",
+                "★ = Assault, Raid, or Notable Affray",
+                "○ = Camp"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Surveyor's Note",
+          "format": "muted",
+          "text": [
+            {
+              "block": "parchment",
+              "lines": [
+                "Nota.",
+                "Movements of men and carriage to the Mine-workes much encreased of late. Watch to be kept."
+              ]
+            }
+          ]
+        }
+      ],
+      "slug": "surveyors-notes"
+    },
+    {
+      "id": 10,
+      "name": "Vinters Rest",
+      "type": "town",
+      "pinned": "bottom",
+      "desc": "A settlement to the northeast, visible in the top-right corner of this survey.",
+      "known": [],
+      "connections": [],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "vinters-rest"
+    },
+    {
+      "id": 11,
+      "name": "Tinmere",
+      "type": "town",
+      "pinned": "bottom",
+      "desc": "A settlement to the east of the Thistlemoor region.",
+      "known": [],
+      "connections": [
+        "{{9|Surveyor's Notes}} — the surveyor's Nota about increased traffic to the mines is recorded there."
+      ],
+      "npcs": [],
+      "gm": {
+        "notes": ["The surveyor's note about increased traffic toward the mines may be worth developing — a second route into the Briarhollow Knolls from the east?"],
+        "status": "draft"
+      },
+      "slug": "tinmere"
+    },
+    {
+      "id": 12,
+      "name": "Selbrook",
+      "type": "town",
+      "pinned": "bottom",
+      "desc": "A settlement to the southwest, visible at the bottom-left corner of this survey.",
+      "known": [],
+      "connections": [],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "selbrook"
+    }
+  ]
+}

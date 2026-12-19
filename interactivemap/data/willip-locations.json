@@ -1,0 +1,1147 @@
+{
+  "config": {
+    "anchor_debug": true
+  },
+  "neighbors": [
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
+    { "dir": "nw", "label": "Gristmere",            "href": "map-gristmere.html",            "type": "map", "edge": "corner" },
+    { "dir": "ne", "label": "Tinmere",               "action": "open-location", "locationId": 52, "type": "town", "edge": "corner" },
+    { "dir": "w",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "Maple's Assassin",
+      "type": "tavern",
+      "coords": [
+        763,
+        16,
+        891,
+        36
+      ],
+      "slug": "maples-assassin"
+    },
+    {
+      "id": 2,
+      "name": "The Friar and the Cheetah",
+      "type": "inn",
+      "coords": [
+        933,
+        56,
+        1123,
+        82
+      ],
+      "desc": "Far north end, near the lake shore. Largest inn in Willip.",
+      "known": [
+        "Bertolf Herrmann keeps it."
+      ],
+      "npcs": [
+        {
+          "name": "Bertolf Herrmann",
+          "role": "Innkeeper",
+          "note": "Dwarf, 93. Innkeeper."
+        }
+      ],
+      "slug": "the-friar-and-the-cheetah",
+      "slug_aliases": [
+        "friar-and-the-cheetah"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Love Savings",
+      "type": "bank",
+      "coords": [
+        878,
+        100,
+        983,
+        122
+      ],
+      "slug": "love-savings"
+    },
+    {
+      "id": 4,
+      "name": "Pagoda of Rao",
+      "type": "pagoda",
+      "coords": [
+        715,
+        120,
+        826,
+        140
+      ],
+      "desc": "House of {{god:Rao|the god of peace}}, in the north, near the Church of {{god:Pelor}}.",
+      "known": [
+        "[[Dell]] served here as an acolyte. The temple library could help [[Dell|Dell's]] research on {{god:Iuz}}."
+      ],
+      "connections": [
+        "{{5|Church of Pelor}} — neighbouring temple on the same block."
+      ],
+      "npcs": [
+        {
+          "name": "Dell",
+          "role": "The Wardens",
+          "note": "[[Dell]] served here as an acolyte. The temple library could aid his research on Iuz."
+        },
+        {
+          "name": "Hayden Rainecourt",
+          "role": "Cleric",
+          "note": "Sympathetic Rao cleric and {{npc:Hayden Rainecourt|Dell's}} friend at the temple."
+        },
+        {
+          "name": "Mark Hitchens",
+          "role": "Cleric",
+          "note": "True believer. Rival to [[Dell]]."
+        },
+        {
+          "name": "Drogo Gael",
+          "role": "Cleric",
+          "note": "True believer. Rival to [[Dell]]."
+        }
+      ],
+      "slug": "pagoda-of-rao"
+    },
+    {
+      "id": 5,
+      "name": "Church of Pelor",
+      "type": "temple",
+      "coords": [
+        738,
+        167,
+        859,
+        187
+      ],
+      "desc": "{{god:Pelor|Sun god's}} church beside the Pagoda of {{god:Rao}}.",
+      "known": [
+        "Church of the sun god."
+      ],
+      "connections": [
+        "{{4|Pagoda of Rao}} — neighbouring temple."
+      ],
+      "slug": "church-of-pelor"
+    },
+    {
+      "id": 6,
+      "name": "Aether's ruined home",
+      "type": "ruin",
+      "coords": [
+        916,
+        192,
+        1074,
+        214
+      ],
+      "desc": "Petty noble house of magic-using parents, now a ruin in the north near the Castle.",
+      "known": [
+        "[[Aether|Aether's]] parents died here and his brother *Aeturnus* was flung through time.",
+        "Neighbors remember the house, the fire, and the family."
+      ],
+      "connections": [
+        "{{11|Castle Willip}} — the ruin stands in the north, near the Castle."
+      ],
+      "npcs": [
+        {
+          "name": "Aether",
+          "role": "The Wardens",
+          "note": "[[Aether]] grew up here. His parents died in the fire that destroyed the house; his brother *Aeturnus* was flung through time."
+        }
+      ],
+      "gm": {
+        "notes": [
+          "Neighbors who remember the fire are a hook — they may know more about how the parents died and what caused the rift that displaced Aeturnus."
+        ]
+      },
+      "slug": "aethers-ruined-home"
+    },
+    {
+      "id": 7,
+      "name": "Tervish House",
+      "type": "castle",
+      "coords": [
+        525,
+        226,
+        641,
+        248
+      ],
+      "desc": "Large manor on the western edge of the north half, outside the wall. The Baron's private household.",
+      "known": [
+        "The household guard patrols here; their uniforms and armor now carry deep-sea imagery.",
+        "{{npc:Baron Kellan Tervish}} resides here when not holding court at the Castle."
+      ],
+      "connections": [
+        "{{11|Castle Willip}} — the Baron's official seat; the same man holds court at both."
+      ],
+      "npcs": [
+        {
+          "name": "Baron Kellan Tervish",
+          "role": "Baron",
+          "note": "Human, 42. Once counted a strong and fair ruler. Now isolated and obsessed with the lake."
+        },
+        {
+          "name": "Faramond Burroughs",
+          "role": "Guard captain",
+          "note": "{{npc:Faramond Burroughs}} leads the household guard at Tervish House."
+        }
+      ],
+      "gm": {
+        "notes": [
+          "The Wardens have heard — unconfirmed — that Baron Tervish leads the Drowned Court. The Iron Circle was not told this. Tervish House may be where the Court's deeper operations are hidden."
+        ]
+      },
+      "slug": "tervish-house"
+    },
+    {
+      "id": 8,
+      "name": "Drowned Tooth",
+      "type": "inn",
+      "coords": [
+        841,
+        286,
+        959,
+        309
+      ],
+      "desc": "Medium inn.",
+      "npcs": [
+        {
+          "name": "Woodrow Reviers",
+          "role": "Innkeeper",
+          "note": "Owner, 25."
+        }
+      ],
+      "slug": "drowned-tooth"
+    },
+    {
+      "id": 9,
+      "name": "Old Standing Stone",
+      "type": "standing_stone",
+      "coords": [
+        98,
+        323,
+        256,
+        349
+      ],
+      "desc": "An ancient standing stone on the western road outside the city.",
+      "slug": "old-standing-stone"
+    },
+    {
+      "id": 10,
+      "name": "Harbourmaster",
+      "type": "harbor",
+      "coords": [
+        1118,
+        344,
+        1231,
+        365
+      ],
+      "desc": "Waterfront office at the harbor mouth.",
+      "known": [
+        "Oversees all waterfront activity."
+      ],
+      "npcs": [
+        {
+          "name": "Concze Fferber",
+          "role": "Harbourmaster",
+          "note": "Dwarf, 50. Harbourmaster."
+        }
+      ],
+      "slug": "harbourmaster"
+    },
+    {
+      "id": 11,
+      "name": "Castle Willip",
+      "type": "castle",
+      "coords": [
+        846,
+        360,
+        953,
+        381
+      ],
+      "desc": "Moated keep on the north bank near the harbor. Seat of the Baron and of the royal guard barracks.",
+      "known": [
+        "Guards' uniforms and armor now carry deep-sea imagery.",
+        "{{npc:Baron Kellan Tervish}} holds court here, but has grown isolated and strange of mood."
+      ],
+      "connections": [
+        "{{7|Tervish House}} — the Baron's private household; the same man holds court at both.",
+        "{{10|Harbourmaster}} — the harbor office sits nearby on the waterfront."
+      ],
+      "npcs": [
+        {
+          "name": "Baron Kellan Tervish",
+          "role": "Baron",
+          "note": "Holds court here. His behaviour has become erratic and his inner guard has changed."
+        },
+        {
+          "name": "Artemisia De Montfort",
+          "role": "Guard captain",
+          "note": "{{npc:Artemisia De Montfort}} leads the royal guard at the castle barracks."
+        }
+      ],
+      "gm": {
+        "notes": [
+          "The Iron Circle believes the Baron is ripe for recruitment and sent the Wardens to assess him. Their own agents in Willip have gone silent — finding out why is part of the mission."
+        ]
+      },
+      "slug": "castle-willip"
+    },
+    {
+      "id": 12,
+      "name": "Shrine of St. Cuthbert",
+      "type": "temple",
+      "coords": [
+        610,
+        385,
+        756,
+        405
+      ],
+      "desc": "A small shrine only. There is no church of {{god:St. Cuthbert}} in Willip.",
+      "known": [
+        "[[Jacques|Jacques's]] borrowed robes have no local authority here to contradict them."
+      ],
+      "slug": "shrine-of-st-cuthbert"
+    },
+    {
+      "id": 13,
+      "name": "Lake Hospital",
+      "type": "hospital",
+      "coords": [
+        462,
+        404,
+        562,
+        425
+      ],
+      "slug": "lake-hospital"
+    },
+    {
+      "id": 14,
+      "name": "Mortified Panther",
+      "type": "tavern",
+      "coords": [
+        967,
+        412,
+        1096,
+        432
+      ],
+      "slug": "mortified-panther"
+    },
+    {
+      "id": 15,
+      "name": "The Gauntlet's Butler",
+      "type": "inn",
+      "coords": [
+        470,
+        435,
+        613,
+        457
+      ],
+      "desc": "Medium inn, north bank, west of the castle.",
+      "npcs": [
+        {
+          "name": "Heynrich Krause",
+          "role": "Innkeeper",
+          "note": "Dwarf, 132. Innkeeper."
+        }
+      ],
+      "slug": "the-gauntlets-butler",
+      "slug_aliases": [
+        "gauntlets-butler"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Trades Guild HQ",
+      "type": "guild",
+      "coords": [
+        747,
+        426,
+        862,
+        444
+      ],
+      "slug": "trades-guild-hq"
+    },
+    {
+      "id": 17,
+      "name": "Minotaur Lending",
+      "type": "bank",
+      "coords": [
+        691,
+        446,
+        825,
+        467
+      ],
+      "desc": "Lending house in Finchtown, inside the wall near the Castle.",
+      "known": [
+        "{{npc:Hayden Duval}} holds [[Jacques|Jacques's]] loan here. He is moved by wealth and power.",
+        "Duval is tied to the {{29|Pagoda of Nerull}}."
+      ],
+      "connections": [
+        "{{29|Pagoda of Nerull}} — Hayden Duval is tied to this temple.",
+        "{{25|Silver Mind General Store}} — Manning Duval, likely kin to Hayden, works there.",
+        "{{33|Caelan Mord's warehouse}} — Caelan Mord (harbor crime boss) is also owed by [[Jacques]]."
+      ],
+      "npcs": [
+        {
+          "name": "Hayden Duval",
+          "role": "Lender",
+          "note": "Holds [[Jacques|Jacques's]] loan. Tied to the {{29|Pagoda of Nerull}}. Moved by wealth and power."
+        }
+      ],
+      "slug": "minotaur-lending"
+    },
+    {
+      "id": 18,
+      "name": "Saltmark Exchange",
+      "type": "bank",
+      "coords": [
+        910,
+        445,
+        1046,
+        466
+      ],
+      "desc": "Grand bank on the commercial strip between the castle and the river.",
+      "known": [
+        "The party holds promissory note **SMX-1147**: 15 gp, debtor Aldous Pren, guarantor Ser Mavan Drest, fell due 585 CY — two years overdue.",
+        "{{npc:Corvin Salterly}} witnessed the note."
+      ],
+      "sections": [
+        {
+          "label": "Promissory Note SMX-1147",
+          "format": "handout",
+          "text": [
+            {
+              "block": "paper",
+              "lines": [
+                "SMX-1147",
+                "Debtor: Aldous Pren",
+                "Guarantor: Ser Mavan Drest",
+                "Amount: 15 gp",
+                "Due: 585 CY — OVERDUE"
+              ]
+            }
+          ]
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Grite Schmidt",
+          "role": "Chief clerk",
+          "note": "Gnome chief clerk."
+        },
+        {
+          "name": "Corvin Salterly",
+          "role": "Licensed agent",
+          "note": "Halfling licensed agent. Witnessed note SMX-1147."
+        }
+      ],
+      "slug": "saltmark-exchange"
+    },
+    {
+      "id": 19,
+      "name": "Vegetable Animals market",
+      "type": "market",
+      "coords": [
+        487,
+        480,
+        658,
+        499
+      ],
+      "slug": "vegetable-animals-market"
+    },
+    {
+      "id": 20,
+      "name": "The Dartois Seer",
+      "type": "shop",
+      "coords": [
+        933,
+        474,
+        1052,
+        493
+      ],
+      "desc": "Elf seer's shop in the city.",
+      "npcs": [
+        {
+          "name": "Garnot Dartois",
+          "role": "Seer",
+          "note": "Elf seer, 286 years old."
+        }
+      ],
+      "slug": "the-dartois-seer",
+      "slug_aliases": [
+        "dartois-seer"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Faulty Birch",
+      "type": "tavern",
+      "coords": [
+        665,
+        499,
+        762,
+        518
+      ],
+      "slug": "faulty-birch"
+    },
+    {
+      "id": 22,
+      "name": "Powell Market",
+      "type": "market",
+      "coords": [
+        731,
+        477,
+        838,
+        496
+      ],
+      "desc": "Open market square, north bank.",
+      "known": [
+        "Main market for the northern half of the city."
+      ],
+      "connections": [
+        "{{31|City of Willip Market}} — Lyndon Seller is also known at the south-bank market."
+      ],
+      "npcs": [
+        {
+          "name": "Lyndon Seller",
+          "note": "Very old halfling laborer. Long memory, well known at the market. [[Jacques]] owes him winnings."
+        }
+      ],
+      "slug": "powell-market"
+    },
+    {
+      "id": 23,
+      "name": "Master's Monastery",
+      "type": "temple",
+      "coords": [
+        937,
+        498,
+        1060,
+        513
+      ],
+      "slug": "masters-monastery"
+    },
+    {
+      "id": 24,
+      "name": "Mell & Weft Textiles",
+      "type": "guild",
+      "coords": [
+        633,
+        521,
+        780,
+        542
+      ],
+      "desc": "Textile business.",
+      "known": [
+        "{{npc:Denholm Ashe}} told the Wardens to find *'the Factor'* here but gave no description.",
+        "The business may be linked to Corvan Mell's former crew of thieves that [[Vesper]] once ran with."
+      ],
+      "npcs": [
+        {
+          "name": "The Factor",
+          "note": "Unknown identity. {{npc:The Factor|The Iron Circle contact}} the Wardens were told to seek here."
+        }
+      ],
+      "gm": {
+        "notes": [
+          "The Factor's identity is unknown — could be anyone at the business. Corvan Mell, who Vesper once worked for, is the likeliest lead through the textile cover."
+        ]
+      },
+      "slug": "mell-weft-textiles"
+    },
+    {
+      "id": 25,
+      "name": "Silver Mind General Store",
+      "type": "shop",
+      "coords": [
+        802,
+        520,
+        970,
+        537
+      ],
+      "desc": "General store.",
+      "known": [
+        "{{npc:Manning Duval}} works here — likely kin to {{npc:Hayden Duval}} of {{17|Minotaur Lending}}.",
+        "[[Jacques]] owes him winnings from the old betting book."
+      ],
+      "connections": [
+        "{{17|Minotaur Lending}} — Manning Duval appears to be kin to Hayden Duval."
+      ],
+      "npcs": [
+        {
+          "name": "Manning Duval",
+          "note": "Human merchant. Likely kin to {{npc:Hayden Duval}}. [[Jacques]] owes him winnings."
+        }
+      ],
+      "slug": "silver-mind-general-store"
+    },
+    {
+      "id": 26,
+      "name": "Supine Flats",
+      "type": "residence",
+      "coords": [
+        743,
+        553,
+        837,
+        576
+      ],
+      "slug": "supine-flats"
+    },
+    {
+      "id": 27,
+      "name": "Majestic Diviner",
+      "type": "tavern",
+      "coords": [
+        933,
+        569,
+        1053,
+        590
+      ],
+      "slug": "majestic-diviner"
+    },
+    {
+      "id": 28,
+      "name": "Opulent Flats",
+      "type": "residence",
+      "coords": [
+        713,
+        584,
+        813,
+        603
+      ],
+      "desc": "Residential flats — anything but opulent.",
+      "known": [
+        "[[Jacques]] lived here when he ran his betting book at the {{31|City of Willip Market}}."
+      ],
+      "history": [
+        "A stranger offered [[Jacques]] a draw from a *Deck of Many Things*. He pulled *Ruin*, lost everything overnight, and fled Willip for {{stoneford:1|Stoneford}} with nothing."
+      ],
+      "connections": [
+        "{{31|City of Willip Market}} — where [[Jacques]] ran his betting book while living here."
+      ],
+      "npcs": [
+        {
+          "name": "Jacques",
+          "role": "The Wardens",
+          "note": "[[Jacques]] lived here before his luck ran out — a draw of *Ruin* from a *Deck of Many Things* cost him everything."
+        }
+      ],
+      "slug": "opulent-flats"
+    },
+    {
+      "id": 29,
+      "name": "Pagoda of Nerull",
+      "type": "temple",
+      "coords": [
+        953,
+        592,
+        1077,
+        615
+      ],
+      "desc": "Small, dark temple beside the City of Willip Market.",
+      "known": [
+        "{{npc:Hayden Duval}} of {{17|Minotaur Lending}} is tied to this temple.",
+        "[[Jacques]] is said to have worked secret betting rooms beneath a nearby church — this may be the one."
+      ],
+      "connections": [
+        "{{17|Minotaur Lending}} — Hayden Duval is connected to both.",
+        "{{31|City of Willip Market}} — the temple sits beside the market."
+      ],
+      "npcs": [
+        {
+          "name": "Gerard of Warwick",
+          "role": "Cleric",
+          "note": "{{npc:Gerard of Warwick|Clergy}} at the Pagoda of Nerull."
+        },
+        {
+          "name": "Evaine Rainecourt",
+          "role": "Cleric",
+          "note": "{{npc:Evaine Rainecourt|Clergy}} at the Pagoda of Nerull."
+        }
+      ],
+      "gm": {
+        "notes": [
+          "The secret betting rooms Jacques ran were almost certainly beneath this temple. Hayden Duval's tie to Nerull — god of death and secrets — makes the connection worth exploring."
+        ]
+      },
+      "slug": "pagoda-of-nerull"
+    },
+    {
+      "id": 30,
+      "name": "Glowing Monk Rare Books",
+      "type": "shop",
+      "coords": [
+        880,
+        624,
+        1061,
+        641
+      ],
+      "slug": "glowing-monk-rare-books"
+    },
+    {
+      "id": 31,
+      "name": "City of Willip Market",
+      "type": "market",
+      "coords": [
+        930,
+        648,
+        1095,
+        668
+      ],
+      "desc": "Large square near the south-bank waterfront, in the Loughburn quarter.",
+      "known": [
+        "[[Jacques]] ran his betting book here.",
+        "He also worked secret betting rooms beneath a church nearby — likely the {{29|Pagoda of Nerull}}."
+      ],
+      "connections": [
+        "{{28|Opulent Flats}} — [[Jacques]] lived there while running his book.",
+        "{{29|Pagoda of Nerull}} — the dark temple sits beside the market.",
+        "{{22|Powell Market}} — {{npc:Lyndon Seller}} is known at both markets."
+      ],
+      "npcs": [
+        {
+          "name": "Lyndon Seller",
+          "note": "Very old halfling laborer. Well known at the market. [[Jacques]] owes him winnings."
+        },
+        {
+          "name": "Jacques",
+          "role": "The Wardens",
+          "note": "[[Jacques]] ran his betting book here — and secret gambling rooms beneath the nearby {{29|Pagoda of Nerull}}."
+        }
+      ],
+      "slug": "city-of-willip-market"
+    },
+    {
+      "id": 32,
+      "name": "The Lake and Lady",
+      "type": "inn",
+      "coords": [
+        963,
+        675,
+        1097,
+        696
+      ],
+      "desc": "Medium inn, south bank, inside the wall by the market.",
+      "npcs": [
+        {
+          "name": "Macho Heinrich",
+          "role": "Innkeeper",
+          "note": "Dwarf, 180. Innkeeper."
+        }
+      ],
+      "slug": "the-lake-and-lady",
+      "slug_aliases": [
+        "lake-and-lady"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Caelan Mord's warehouse",
+      "type": "warehouse",
+      "coords": [
+        1168,
+        667,
+        1349,
+        686
+      ],
+      "desc": "Warehouse on the harbor waterfront.",
+      "known": [
+        "{{npc:Caelan Mord}} is a rich harbor crime boss who wants a word with [[Jacques]]."
+      ],
+      "connections": [
+        "{{17|Minotaur Lending}} — Caelan Mord is connected to [[Jacques|Jacques's]] debts there.",
+        "{{10|Harbourmaster}} — Mord operates on the same waterfront."
+      ],
+      "npcs": [
+        {
+          "name": "Caelan Mord",
+          "role": "Crime boss",
+          "note": "Rich harbor crime boss. Wants a word with [[Jacques]]."
+        }
+      ],
+      "slug": "caelan-mords-warehouse"
+    },
+    {
+      "id": 34,
+      "name": "Hound Savings",
+      "type": "bank",
+      "coords": [
+        355,
+        695,
+        465,
+        716
+      ],
+      "slug": "hound-savings"
+    },
+    {
+      "id": 35,
+      "name": "Willow and the Rooster",
+      "type": "tavern",
+      "coords": [
+        763,
+        693,
+        911,
+        712
+      ],
+      "slug": "willow-and-the-rooster"
+    },
+    {
+      "id": 36,
+      "name": "Star Grain Co.",
+      "type": "guild",
+      "coords": [
+        1023,
+        707,
+        1124,
+        726
+      ],
+      "desc": "Grain merchant company.",
+      "known": [
+        "[[Jacques]] owes Everard Berthelmi winnings from his betting book."
+      ],
+      "npcs": [
+        {
+          "name": "Everard Berthelmi",
+          "note": "Half-elf merchant. [[Jacques]] owes him winnings."
+        }
+      ],
+      "slug": "star-grain-co"
+    },
+    {
+      "id": 37,
+      "name": "Penitent School",
+      "type": "school",
+      "coords": [
+        741,
+        722,
+        854,
+        740
+      ],
+      "slug": "penitent-school"
+    },
+    {
+      "id": 38,
+      "name": "Le Galois squat",
+      "type": "residence",
+      "coords": [
+        1117,
+        739,
+        1228,
+        758
+      ],
+      "desc": "Abandoned squat.",
+      "known": [
+        "[[Jacques]] owes both residents winnings from his old betting book.",
+        "{{npc:Athelina Harcourt}} was once a merchant; she is now destitute. {{npc:Gundred Brooke}} is a laborer sharing the same squat."
+      ],
+      "connections": [
+        "{{44|Harcourt squat}} — the same people are associated with both squats.",
+        "{{31|City of Willip Market}} — where [[Jacques]] originally owed them winnings."
+      ],
+      "npcs": [
+        {
+          "name": "Athelina Harcourt",
+          "note": "Tiefling merchant, now destitute. [[Jacques]] owes her winnings."
+        },
+        {
+          "name": "Gundred Brooke",
+          "note": "Tiefling laborer. [[Jacques]] owes him winnings."
+        }
+      ],
+      "slug": "le-galois-squat"
+    },
+    {
+      "id": 39,
+      "name": "Walking Mountain",
+      "type": "gaming",
+      "coords": [
+        220,
+        749,
+        356,
+        771
+      ],
+      "desc": "Gaming house. Rival to the Bard and the Nymph.",
+      "connections": [
+        "{{47|Bard and the Nymph}} — rival gaming house."
+      ],
+      "npcs": [
+        {
+          "name": "Perrenet De la Pole",
+          "role": "Proprietor",
+          "note": "Runs the Walking Mountain gaming house."
+        }
+      ],
+      "slug": "walking-mountain"
+    },
+    {
+      "id": 40,
+      "name": "The Limping Queen",
+      "type": "tavern",
+      "coords": [
+        804,
+        753,
+        945,
+        772
+      ],
+      "desc": "A grubby dive just outside the south wall.",
+      "known": [
+        "[[Dell]] and [[Vesper]] first met here, before either came to {{stoneford:1|Stoneford}}.",
+        "{{npc:Anderlin Sybenberger}} is [[Vesper|Vesper's]] likeliest underworld contact in Willip."
+      ],
+      "history": [
+        "[[Vesper]] had been working in Willip in stints for years — drifting in with coin and leaving when things got hot. His last stint was his longest, and it ended when he crossed paths with [[Dell]] at the Limping Queen.",
+        "[[Vesper]] once ran with Corvan Mell's crew of thieves. As the crew grew into something more organized, Vesper drifted away. {{npc:Anderlin Sybenberger}} at the Limping Queen is the most likely person who remembers that history."
+      ],
+      "connections": [
+        "{{24|Mell & Weft Textiles}} — Corvan Mell's name may still carry weight here; Mell & Weft could be his operation grown legitimate."
+      ],
+      "npcs": [
+        {
+          "name": "Anderlin Sybenberger",
+          "role": "Proprietor",
+          "note": "Dwarf, 114. Runs the Limping Queen. [[Vesper|Vesper's]] likeliest underworld contact in Willip."
+        },
+        {
+          "name": "Dell",
+          "role": "The Wardens",
+          "note": "[[Dell]] first met [[Vesper]] here — neither had yet come to Stoneford."
+        },
+        {
+          "name": "Vesper",
+          "role": "The Wardens",
+          "note": "[[Vesper]] knows this place well. He and [[Dell]] first met here."
+        }
+      ],
+      "slug": "the-limping-queen",
+      "slug_aliases": [
+        "limping-queen"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "White Trap",
+      "type": "tavern",
+      "coords": [
+        365,
+        773,
+        449,
+        793
+      ],
+      "desc": "Tavern.",
+      "npcs": [
+        {
+          "name": "Oudinet Donzeaux",
+          "role": "Innkeeper",
+          "note": "Elf, 567. Keeps the White Trap."
+        }
+      ],
+      "slug": "white-trap"
+    },
+    {
+      "id": 42,
+      "name": "Exquisite School",
+      "type": "school",
+      "coords": [
+        978,
+        781,
+        1089,
+        801
+      ],
+      "slug": "exquisite-school"
+    },
+    {
+      "id": 43,
+      "name": "The Goose Yards",
+      "type": "market",
+      "coords": [
+        1110,
+        784,
+        1286,
+        810
+      ],
+      "desc": "The Goose Yards district on the south-bank waterfront.",
+      "known": [
+        "Site of the yearly Goose Fair, one of Willip's most famous events."
+      ],
+      "slug": "the-goose-yards",
+      "slug_aliases": [
+        "goose-yards"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Harcourt squat",
+      "type": "residence",
+      "coords": [
+        1107,
+        812,
+        1226,
+        834
+      ],
+      "desc": "Abandoned squat.",
+      "connections": [
+        "{{38|Le Galois squat}} — the same people are associated with both squats.",
+        "{{31|City of Willip Market}} — where [[Jacques]] originally owed them winnings."
+      ],
+      "slug": "harcourt-squat"
+    },
+    {
+      "id": 45,
+      "name": "Temple of Fharlanghn",
+      "type": "temple",
+      "coords": [
+        464,
+        887,
+        619,
+        907
+      ],
+      "desc": "Lone temple on the south road, far outside the city.",
+      "known": [
+        "A temple of roads and travel."
+      ],
+      "connections": [
+        "{{46|The Fir and Anvil}} — small wayside inn nearby for travelers on the same road."
+      ],
+      "slug": "temple-of-fharlanghn"
+    },
+    {
+      "id": 46,
+      "name": "The Fir and Anvil",
+      "type": "inn",
+      "coords": [
+        615,
+        936,
+        740,
+        954
+      ],
+      "desc": "Small wayside inn for travelers, south road near the Temple of Fharlanghn.",
+      "known": [
+        "For travelers who never reach the walls."
+      ],
+      "connections": [
+        "{{45|Temple of Fharlanghn}} — the temple is just up the road."
+      ],
+      "slug": "the-fir-and-anvil",
+      "slug_aliases": [
+        "fir-and-anvil"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Bard and the Nymph",
+      "type": "gaming",
+      "coords": [
+        425,
+        988,
+        569,
+        1008
+      ],
+      "desc": "Casino.",
+      "known": [
+        "Familiar ground for [[Vesper]] and [[Jacques]] — both spent time here in earlier days."
+      ],
+      "history": [
+        "Before [[Jacques]] moved his operation to the {{31|City of Willip Market}}, the gaming houses were his world. The Bard and the Nymph and the {{39|Walking Mountain}} were the two main houses, and he knew both well."
+      ],
+      "connections": [
+        "{{39|Walking Mountain}} — rival gaming house run by {{npc:Perrenet De la Pole}}."
+      ],
+      "npcs": [
+        {
+          "name": "Blaine De Blaise",
+          "role": "Proprietor",
+          "note": "{{npc:Blaine De Blaise}} runs the Bard and the Nymph casino."
+        }
+      ],
+      "slug": "bard-and-the-nymph"
+    },
+    {
+      "id": 48,
+      "name": "Masterful School",
+      "type": "school",
+      "coords": [
+        558,
+        1021,
+        682,
+        1043
+      ],
+      "slug": "masterful-school"
+    },
+    {
+      "id": 49,
+      "name": "Willip",
+      "type": "landmark",
+      "hotspot": "legend",
+      "coords": [
+        11,
+        18,
+        396,
+        225
+      ],
+      "pinned": true,
+      "desc": "A coastal city at the mouth of the Vallorca on the Nyr Dyv. Willip is the seat of {{npc:Baron Kellan Tervish}} and the main port connecting the inland settlements of Furyondy to the lake trade routes. The city is walled, heavily garrisoned, and watched by the Crown's agents.",
+      "known": [
+        "{{npc:Baron Kellan Tervish}} rules here. His behavior has grown erratic and isolated — the Wardens were sent by {{npc:Osric Dane|the Iron Circle}} to assess him.",
+        "[[Jacques]] fled Willip after his luck ran out — he lost everything overnight and still owes money to former customers.",
+        "{{npc:Captain Eric Vale}} promised to send word ahead to Critwall that the Wardens would be coming north."
+      ],
+      "history": [
+        "Willip has long been the commercial and military gateway between the Nyr Dyv and inland Furyondy. The river road runs west through {{gristmere:1|Gristmere}}, {{morrowick:1|Morrowick}}, and on to {{stoneford:1|Stoneford}}.",
+        "The city's allegiances during the Greyhawk Wars were complicated by Baron Tervish's cautious neutrality, which some saw as cowardice and others as pragmatism.",
+        "Four of the Wardens have history here: [[Dell]] served at the {{4|Pagoda of Rao}}; [[Aether]] grew up in the {{6|ruined noble house}} to the north; [[Jacques]] ran a betting book at the {{31|City of Willip Market}}; and [[Vesper]] worked the underworld before drifting south to {{stoneford:1|Stoneford}}."
+      ],
+      "npcs": [],
+      "slug": "willip"
+    },
+    {
+      "id": 50,
+      "name": "River Vallorca",
+      "type": "water",
+      "hotspot": "legend",
+      "coords": [
+        188,
+        517,
+        354,
+        551
+      ],
+      "desc": "The Vallorca flows east through Furyondy past Stoneford, Morrowick, and Gristmere, and empties into the Nyr Dyv at Willip.",
+      "known": [
+        "The Vallorca connects the inland settlements of Furyondy to the Nyr Dyv and the lake trade routes through Willip."
+      ],
+      "connections": [
+        "{{stoneford:1|Stoneford}} — upriver to the west, the first settlement on the road.",
+        "{{morrowick:1|Morrowick}} — a day's ride upriver from Gristmere.",
+        "{{gristmere:1|Gristmere}} — the river settlement midway between Morrowick and Willip."
+      ],
+      "slug": "river-vallorca"
+    },
+    {
+      "id": 51,
+      "name": "Nyr Dyv",
+      "type": "water",
+      "hotspot": "legend",
+      "coords": [
+        1163,
+        185,
+        1414,
+        241
+      ],
+      "desc": "A vast freshwater lake forming the eastern boundary of Furyondy. The Vallorca River empties into it at Willip. Lake traffic connects the city to the Shield Lands, Dyvers, and beyond.",
+      "known": [
+        "The Wardens departed Willip northward along the Nyr Dyv coast, bound for Critwall and the Shield Lands.",
+        "Captain Eric Vale promised to send word ahead to Critwall that the Wardens were coming."
+      ],
+      "slug": "nyr-dyv"
+    },
+    {
+      "id": 52,
+      "name": "Tinmere",
+      "type": "town",
+      "pinned": "bottom",
+      "desc": "A small settlement up the Nyr Dyv coast northeast of Willip.",
+      "known": [],
+      "connections": [],
+      "npcs": [],
+      "gm": {
+        "status": "draft"
+      },
+      "slug": "tinmere"
+    }
+  ]
+}

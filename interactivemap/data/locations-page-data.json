@@ -1,0 +1,365 @@
+{
+  "generated": "2026-12-18T19:39:44Z",
+  "locations": [
+    {
+      "id": "stoneford-village",
+      "name": "Stoneford",
+      "section": "stoneford",
+      "href": "../locations.html#stoneford-village",
+      "image": "../locations/riverside2.jpg",
+      "desc": "A small farming village along the Vallorca River, and home to the Wardens.",
+      "chronicle": "../chronicle-1.html",
+      "aliases": [
+        "Stoneford"
+      ]
+    },
+    {
+      "id": "the-riverside",
+      "name": "The Riverside",
+      "section": "stoneford",
+      "href": "../locations.html#the-riverside",
+      "image": "../locations/riverside.jpg",
+      "desc": "Stoneford stands beside the Vallorca, which flows east past the village toward Willip and the Nyr Dyv.",
+      "chronicle": "../chronicle-1.html",
+      "aliases": [
+        "The Riverside"
+      ]
+    },
+    {
+      "id": "the-goat-and-gallows",
+      "name": "The Goat and Gallows",
+      "section": "stoneford",
+      "href": "../locations.html#the-goat-and-gallows",
+      "image": "../locations/goat.jpg",
+      "desc": "Stoneford's inn, run by Ma'am Rowan. Villagers gather on the commons right in front of it.",
+      "chronicle": "../chronicle-2.html",
+      "aliases": [
+        "The Goat and Gallows"
+      ]
+    },
+    {
+      "id": "the-church-of-st-cuthbert",
+      "name": "The Church of St. Cuthbert",
+      "section": "stoneford",
+      "href": "../locations.html#the-church-of-st-cuthbert",
+      "image": "../locations/cuthbert.jpg",
+      "desc": "Brother Aldred's church, where Brother Jacques assists him.",
+      "chronicle": "../chronicle-1.html",
+      "aliases": [
+        "The Church of St. Cuthbert"
+      ]
+    },
+    {
+      "id": "the-guard-tower",
+      "name": "The Guard Tower",
+      "section": "stoneford",
+      "href": "../locations.html#the-guard-tower",
+      "image": "../locations/tower.jpg",
+      "desc": "Where Ser Harwin and the men of the village watch are garrisoned.",
+      "chronicle": null,
+      "aliases": [
+        "The Guard Tower"
+      ]
+    },
+    {
+      "id": "the-old-lantern-house",
+      "name": "The Old Lantern House",
+      "section": "stoneford",
+      "href": "../locations.html#the-old-lantern-house",
+      "image": "../locations/lantern-house.jpg",
+      "desc": "A gambling house in an old guardhouse south of town.",
+      "chronicle": "../chronicle-4.html",
+      "aliases": [
+        "The Old Lantern House"
+      ]
+    },
+    {
+      "id": "the-standing-stone",
+      "name": "The Standing Stone",
+      "section": "stoneford",
+      "href": "../locations.html#the-standing-stone",
+      "image": "../locations/standing-stone.jpg",
+      "desc": "The menhir on the village commons. Syfka's bones were buried at its foot.",
+      "chronicle": "../chronicle-1.html",
+      "aliases": [
+        "The Standing Stone"
+      ]
+    },
+    {
+      "id": "the-haunted-river",
+      "name": "The Haunted River",
+      "section": "stoneford",
+      "href": "../locations.html#the-haunted-river",
+      "image": "../locations/spirits.jpg",
+      "desc": "While searching for a missing fisherman, the Wardens fought spirits haunting the river.",
+      "chronicle": "../chronicle-1.html",
+      "aliases": [
+        "The Haunted River"
+      ]
+    },
+    {
+      "id": "the-weeping-stones",
+      "name": "The Weeping Stones",
+      "section": "stoneford",
+      "href": "../locations.html#the-weeping-stones",
+      "image": "../locations/weeping.jpg",
+      "desc": "A ruined barrow mound northeast of Stoneford, believed to be a place for locking away evil spirits and objects.",
+      "chronicle": "../chronicle-1.html",
+      "aliases": [
+        "The Weeping Stones"
+      ]
+    },
+    {
+      "id": "the-old-flannish-temple",
+      "name": "The Old Flannish Temple",
+      "section": "on-the-road",
+      "href": "../locations.html#the-old-flannish-temple",
+      "image": "../locations/flan-temple.jpg",
+      "desc": "A ruin northeast of Stoneford where the Wardens fought bandits and carrion crawlers.",
+      "chronicle": "../chronicle-2.html",
+      "aliases": [
+        "The Old Flannish Temple"
+      ]
+    },
+    {
+      "id": "the-brackenveil-forest",
+      "name": "The Brackenveil Forest",
+      "section": "on-the-road",
+      "href": "../locations.html#the-brackenveil-forest",
+      "image": "../locations/brackenveil.jpg",
+      "desc": "Here the Wardens found a garden of statues guarded by basilisks, and the Black Rider's empty camp.",
+      "chronicle": "../chronicle-2.html",
+      "aliases": [
+        "The Brackenveil Forest"
+      ]
+    },
+    {
+      "id": "the-bell-and-buckle",
+      "name": "The Bell and Buckle",
+      "section": "on-the-road",
+      "href": "../locations.html#the-bell-and-buckle",
+      "image": "../locations/bell-and-buckle.jpg",
+      "desc": "The ruin of a carriage house destroyed in the Greyhawk Wars, now a campsite for travelers.",
+      "chronicle": "../chronicle-2.html",
+      "aliases": [
+        "The Bell and Buckle"
+      ]
+    },
+    {
+      "id": "the-logging-camp",
+      "name": "The Logging Camp",
+      "section": "on-the-road",
+      "href": "../locations.html#the-logging-camp",
+      "image": "../locations/logging-camp.jpg",
+      "desc": "An abandoned camp in the forested hills north of the river, where the Wardens faced the Black Rider.",
+      "chronicle": "../chronicle-2.html",
+      "aliases": [
+        "The Logging Camp"
+      ]
+    },
+    {
+      "id": "brackenford-village",
+      "name": "Brackenford",
+      "section": "brackenford",
+      "href": "../locations.html#brackenford-village",
+      "image": "../locations/brackenford.jpg",
+      "desc": "A village west of Stoneford. The Wardens last saw it empty of its people.",
+      "chronicle": "../chronicle-3.html",
+      "aliases": [
+        "Brackenford"
+      ]
+    },
+    {
+      "id": "the-church-of-st-cuthbert-brackenford",
+      "name": "The Church of St. Cuthbert of Brackenford",
+      "section": "brackenford",
+      "href": "../locations.html#the-church-of-st-cuthbert-brackenford",
+      "image": "../locations/brackenford-church.jpg",
+      "desc": "Brother Orlan's church, later burned to the ground.",
+      "chronicle": "../chronicle-3.html",
+      "aliases": [
+        "The Church of St. Cuthbert of Brackenford"
+      ]
+    },
+    {
+      "id": "the-crooked-oar-inn",
+      "name": "The Crooked Oar Inn",
+      "section": "brackenford",
+      "href": "../locations.html#the-crooked-oar-inn",
+      "image": "../locations/crooked-oar.jpg",
+      "desc": "The village inn and tavern.",
+      "chronicle": "../chronicle-3.html",
+      "aliases": [
+        "The Crooked Oar Inn"
+      ]
+    },
+    {
+      "id": "the-flannish-mound",
+      "name": "The Flannish Mound",
+      "section": "brackenford",
+      "href": "../locations.html#the-flannish-mound",
+      "image": "../locations/flan-mound.jpg",
+      "desc": "A ruin where the Cult of Iuz held its ceremony.",
+      "chronicle": "../chronicle-3.html",
+      "aliases": [
+        "The Flannish Mound"
+      ]
+    },
+    {
+      "id": "the-roadside-standing-stone",
+      "name": "The Roadside Standing Stone",
+      "section": "morrowick",
+      "href": "../locations.html#the-roadside-standing-stone",
+      "image": "../locations/roadside-stone.jpg",
+      "desc": "A menhir north of the trade road, a half-day's ride west of Morrowick. The Wardens found it defiled and later healed it.",
+      "chronicle": "../chronicle-6.html",
+      "aliases": [
+        "The Roadside Standing Stone"
+      ]
+    },
+    {
+      "id": "morrowick",
+      "name": "Morrowick",
+      "section": "morrowick",
+      "href": "../locations.html#morrowick",
+      "image": "../locations/morrowick.jpg",
+      "desc": "A town on the Vallorca with a thriving ore trade.",
+      "chronicle": "../chronicle-5.html",
+      "aliases": [
+        "Morrowick"
+      ]
+    },
+    {
+      "id": "the-minotaur-and-the-labyrinth",
+      "name": "The Minotaur and the Labyrinth",
+      "section": "morrowick",
+      "href": "../locations.html#the-minotaur-and-the-labyrinth",
+      "image": "../locations/minotaur-inn.jpg",
+      "desc": "An inn and tavern known to welcome travelers.",
+      "chronicle": "../chronicle-5.html",
+      "aliases": [
+        "The Minotaur and the Labyrinth"
+      ]
+    },
+    {
+      "id": "the-temple-of-beory",
+      "name": "The Temple of Beory",
+      "section": "morrowick",
+      "href": "../locations.html#the-temple-of-beory",
+      "image": "../locations/temple-beory.jpg",
+      "desc": "Father Gray Dumont's temple, which keeps extensive records.",
+      "chronicle": "../chronicle-5.html",
+      "aliases": [
+        "The Temple of Beory"
+      ]
+    },
+    {
+      "id": "konigs-school",
+      "name": "König's School",
+      "section": "morrowick",
+      "href": "../locations.html#konigs-school",
+      "image": "../locations/konigs-school.jpg",
+      "desc": "A preparatory school with a small, well-stocked library.",
+      "chronicle": "../chronicle-5.html",
+      "aliases": [
+        "König's School"
+      ]
+    },
+    {
+      "id": "the-bailiffs-office",
+      "name": "The Bailiff's Office",
+      "section": "morrowick",
+      "href": "../locations.html#the-bailiffs-office",
+      "image": "../locations/bailiff-office.jpg",
+      "desc": "Where Bailiff Gisela Bigge keeps order.",
+      "chronicle": "../chronicle-5.html",
+      "aliases": [
+        "The Bailiff's Office"
+      ]
+    },
+    {
+      "id": "the-old-flan-bridge",
+      "name": "The Old Flan Bridge",
+      "section": "morrowick",
+      "href": "../locations.html#the-old-flan-bridge",
+      "image": "../locations/flan-bridge.jpg",
+      "desc": "A collapsed bridge about half a mile west of town, where the Wardens slew a chuul.",
+      "chronicle": "../chronicle-5.html",
+      "aliases": [
+        "The Old Flan Bridge"
+      ]
+    },
+    {
+      "id": "the-crypt-of-100-kings",
+      "name": "The Crypt of 100 Kings",
+      "section": "morrowick",
+      "href": "../locations.html#the-crypt-of-100-kings",
+      "image": "../locations/crypt.jpg",
+      "desc": "The resting place of Flan kings south of Morrowick. After the Wardens left, it sank back into the ground.",
+      "chronicle": "../chronicle-6.html",
+      "aliases": [
+        "The Crypt of 100 Kings"
+      ]
+    },
+    {
+      "id": "gristmere",
+      "name": "Gristmere",
+      "section": "gristmere",
+      "href": "../locations.html#gristmere",
+      "image": "../locations/gristmere.jpg",
+      "desc": "A walled town on the Vallorca whose economy leans heavily on ore from the Briarhollow Knolls.",
+      "chronicle": "../chronicle-7.html",
+      "aliases": [
+        "Gristmere"
+      ]
+    },
+    {
+      "id": "the-plowing-rooster",
+      "name": "The Plowing Rooster",
+      "section": "gristmere",
+      "href": "../locations.html#the-plowing-rooster",
+      "image": "../locations/plowing-rooster.jpg",
+      "desc": "The inn run by Maud Finch.",
+      "chronicle": "../chronicle-7.html",
+      "aliases": [
+        "The Plowing Rooster"
+      ]
+    },
+    {
+      "id": "the-weighing-house",
+      "name": "The Weighing House",
+      "section": "gristmere",
+      "href": "../locations.html#the-weighing-house",
+      "image": "../locations/weighing-house.jpg",
+      "desc": "Where Gristmere's ore is weighed, beside the ore yard. Osmund Pike is the lead clerk, and the Crown's Collector is said to work from here.",
+      "chronicle": "../chronicle-7.html",
+      "aliases": [
+        "The Weighing House"
+      ]
+    },
+    {
+      "id": "currin-farm",
+      "name": "Currin Farm",
+      "section": "gristmere",
+      "href": "../locations.html#currin-farm",
+      "image": null,
+      "desc": "A farm northwest of the North Gate, attacked by gnolls.",
+      "chronicle": "../chronicle-7.html",
+      "aliases": [
+        "Currin Farm"
+      ]
+    },
+    {
+      "id": "the-thistlemoor-forest",
+      "name": "The Thistlemoor Forest",
+      "section": "gristmere",
+      "href": "../locations.html#the-thistlemoor-forest",
+      "image": "../locations/thistlemoor.jpg",
+      "desc": "North of Gristmere, where the town's posse made camp.",
+      "chronicle": "../chronicle-7.html",
+      "aliases": [
+        "The Thistlemoor Forest"
+      ]
+    }
+  ]
+}

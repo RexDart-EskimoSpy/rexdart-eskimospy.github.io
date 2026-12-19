@@ -1,0 +1,417 @@
+{
+  "config": {
+    "anchor_debug": true
+  },
+  "neighbors": [
+    { "dir": "e", "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
+    { "dir": "e", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
+    { "dir": "e", "label": "Stoneford",           "href": "map-stoneford.html",   "type": "map" },
+    { "dir": "s", "label": "The Flannish Mound",   "action": "open-location", "locationId": 5, "type": "ruin" }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "The Crooked Oar Inn",
+      "type": "inn",
+      "coords": [
+        712,
+        464,
+        825,
+        506
+      ],
+      "image": {
+        "src": "../locations/crooked-oar.jpg",
+        "caption": "The Crooked Oar Inn"
+      },
+      "images": [
+        {
+          "src": "../locations/crooked-oar.jpg",
+          "caption": "The Crooked Oar Inn"
+        },
+        {
+          "src": "../scenes/part-3-1.jpg",
+          "caption": "Vesper watches hooded figures in the fog while the others sleep"
+        }
+      ],
+      "desc": "The village inn and tavern of Brackenford, run by {{npc:Tollan Redcap}}.",
+      "known": [
+        "The Wardens stayed here on their arrival in Brackenford, and found {{npc:Davin Aldric|Davin}} and {{npc:Torvald Brim}} already lodged there.",
+        "During the Night of Black Robes, the Wardens dragged the unconscious cultists inside to sleep off their injuries. When the Party returned from the Flannish Mound the next day, they found those cultists murdered.",
+        "[[Jasper]] was here with the Party on their arrival and throughout the investigation of the village."
+      ],
+      "npcs": [
+        {
+          "name": "Tollan Redcap",
+          "role": "Proprietor",
+          "note": "Proprietor of the Crooked Oar. Later revealed as one of the senior cultists of Iuz attending Isolde's ceremony beneath the Flannish Mound. Killed when Isolde dropped a fireball on her own ceremony."
+        }
+      ],
+      "connections": [
+        "{{2|Crooked Oar Tavern}} — the taproom attached to the inn.",
+        "{{5|The Flannish Mound}} — where Tollan was found among Isolde's cultists.",
+        "[Chronicle III — The Road to Brackenford](../chronicle-3.html#the-road-to-brackenford) — the Wardens' arrival and check-in here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-crooked-oar-inn",
+      "slug_aliases": [
+        "crooked-oar-inn"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Crooked Oar Tavern",
+      "type": "tavern",
+      "coords": [
+        757,
+        523,
+        873,
+        566
+      ],
+      "desc": "The taproom of the Crooked Oar, open to locals and travelers alike.",
+      "known": [
+        "The common room of the Crooked Oar where the Wardens first met {{npc:Torvald Brim}} and {{npc:Davin Aldric|Davin}}. {{npc:Brother Clarke}} had already departed when the Wardens arrived."
+      ],
+      "connections": [
+        "{{1|Crooked Oar Inn}} — the inn above the taproom.",
+        "[Chronicle III — The Road to Brackenford](../chronicle-3.html#the-road-to-brackenford) — the Wardens met Torvald and Davin here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "crooked-oar-tavern"
+    },
+    {
+      "id": 3,
+      "name": "Church of St. Cuthbert",
+      "type": "temple",
+      "coords": [
+        381,
+        482,
+        505,
+        536
+      ],
+      "image": {
+        "src": "../locations/brackenford-church.jpg",
+        "caption": "The scorched ruins of the Church of St. Cuthbert, Brackenford"
+      },
+      "images": [
+        {
+          "src": "../locations/brackenford-church.jpg",
+          "caption": "The scorched ruins of the Church of St. Cuthbert, Brackenford"
+        },
+        {
+          "src": "../scenes/part-3-3.jpg",
+          "caption": "The Wardens bury Brother Orlan beside the ruins of St. Cuthbert's"
+        }
+      ],
+      "desc": "The parish church of Brackenford, dedicated to {{god:St. Cuthbert}} of the Cudgel. It was later burned to the ground.",
+      "known": [
+        "{{npc:Brother Orlan}} served here and had stopped conducting public services a month before the Wardens arrived — the villagers had stopped attending.",
+        "The Wardens found symbols of {{god:Iuz}} carved into the underside of the Altar Table, emanating enchantment magic. The candles had been burning down despite no services for over a month.",
+        "After Isolde's ritual was disrupted, she returned to town and set the church ablaze. Brother Orlan was found chained inside, dead. [[Jacques|Brother Jacques]] led the Wardens in giving him a proper burial in consecrated ground."
+      ],
+      "npcs": [
+        {
+          "name": "Brother Orlan",
+          "role": "Priest of St. Cuthbert",
+          "note": "A priest of {{god:St. Cuthbert}} whose letter of warning drew the Wardens to Brackenford. He confided that his thoughts had grown fuzzy and that he could no longer trust the villagers. He was chained inside the church and burned alive the night Isolde fled."
+        }
+      ],
+      "connections": [
+        "{{4|Rectory}} — Brother Orlan's residence beside the church.",
+        "{{5|The Flannish Mound}} — where the cult conducted its ceremonies.",
+        "[St. Cuthbert](../gods.html#cuthbert) — the god of this parish.",
+        "[Chronicle III — A Village Gone Quiet](../chronicle-3.html#a-village-gone-quiet) — the Wardens found Iuz symbols carved beneath the altar here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "church-of-st-cuthbert"
+    },
+    {
+      "id": 4,
+      "name": "Rectory",
+      "type": "residence",
+      "coords": [
+        452,
+        410,
+        547,
+        447
+      ],
+      "desc": "The rectory adjoining the Church of St. Cuthbert, residence of Brother Orlan.",
+      "known": [
+        "[[Jacques|Brother Jacques]] slipped away from {{npc:Ser Dathen Haelwick|Ser Haelwick}} to warn {{npc:Brother Orlan}} here that the village was not safe."
+      ],
+      "connections": [
+        "{{3|Church of St. Cuthbert}} — the parish church beside the rectory.",
+        "[Chronicle III — A Village Gone Quiet](../chronicle-3.html#a-village-gone-quiet) — Jacques slipped away here to warn Brother Orlan."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "rectory"
+    },
+    {
+      "id": 5,
+      "name": "The Flannish Mound",
+      "type": "ruin",
+      "image": {
+        "src": "../locations/flan-mound.jpg",
+        "caption": "The Flannish Mound"
+      },
+      "images": [
+        {
+          "src": "../locations/flan-mound.jpg",
+          "caption": "The Flannish Mound"
+        },
+        {
+          "src": "../scenes/part-3-2.jpg",
+          "caption": "Isolde's ceremony erupts in flame beneath the mound"
+        }
+      ],
+      "desc": "An ancient Flan burial mound south of the village, its stone entrance leading into a network of ritual chambers. The Cult of {{god:Iuz}} converted the site for its ceremonies.",
+      "known": [
+        "The Wardens followed fresh tracks from the fog-shrouded village south through a large copse of trees to reach this ruin. Cultist guards stood watch outside; a heavy stone door sealed the interior.",
+        "Inside, Flan sacred imagery had been desecrated with graffiti of Iuz. A riddle in Abyssal barred the inner door. Beyond it: a robe room, a blood-tainted ritual basin, and finally the ceremony chamber.",
+        "[[Aether]] took a cultist's necklace bearing *the spiral symbol of Iuz* — while wearing it, he heard unintelligible whispers in Abyssal.",
+        "A Shadow Demon guarded the flooded antechamber before the ceremony room.",
+        "{{npc:Isolde}} conducted her ritual here with four senior cultists, including {{npc:Elder Mortwyn}} and {{npc:Tollan Redcap}}. When the Wardens gained the upper hand, Isolde dropped a fireball on the entire room, killing her fellow cultists and leaving Frances and Jacques near death. *She then walked calmly back to the village.*",
+        "[[Jasper]] fought through the mound with the Party and was present when Isolde's fireball ended the ceremony."
+      ],
+      "history": [
+        "The mound dates to the Flan era. The stone decorations atop it were damaged; {{god:Iuz}}'s cultists repurposed its inner chambers for their own rites."
+      ],
+      "npcs": [
+        {
+          "name": "Isolde",
+          "role": "Cult of Iuz",
+          "note": "A rising star in the Cult of Iuz who posed as the Widow Gorman's caretaker. She led the ceremony beneath the mound and escaped after the Wardens disrupted it. Last known: at large, possibly headed south to Harrowstead."
+        },
+        {
+          "name": "Elder Mortwyn",
+          "role": "Village Elder",
+          "note": "Leader of Brackenford, found among Isolde's senior cultists at the ceremony. Killed by Isolde's fireball."
+        }
+      ],
+      "connections": [
+        "{{9|The Copse South of Town}} — the approach through the trees.",
+        "{{6|The Elder's Home}} — Elder Mortwyn's home, whose leader was found here as a cultist.",
+        "{{1|Crooked Oar Inn}} — Tollan Redcap's inn; he died here as a senior cultist.",
+        "[Chronicle III — The Night of Black Robes](../chronicle-3.html#the-night-of-black-robes) — the Wardens followed tracks here after the ambush.",
+        "[Chronicle III — Beneath the Mound](../chronicle-3.html#beneath-the-mound) — the ceremony, the fireball, and Isolde's escape."
+      ],
+      "gm": {
+        "hidden": false,
+        "notes": [
+          "The mound is south of the village, outside the map boundary — no hotspot. Appears in the Locations list only."
+        ],
+        "status": "ready"
+      },
+      "slug": "the-flannish-mound",
+      "slug_aliases": [
+        "flannish-mound"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "The Elder's Home",
+      "type": "residence",
+      "coords": [
+        432,
+        580,
+        542,
+        635
+      ],
+      "desc": "Home of {{npc:Elder Mortwyn}}, the leader of Brackenford.",
+      "known": [
+        "The Wardens visited Elder Mortwyn here to ask about the village's strange behaviour. She dismissed their concerns and offered no good explanation for why the villagers had stopped attending church.",
+        "She mentioned that a visitor named {{npc:Isolde}} had arrived over a month ago and was caring for the Widow Gorman."
+      ],
+      "npcs": [
+        {
+          "name": "Elder Mortwyn",
+          "role": "Village Elder",
+          "note": "Leader of Brackenford, later revealed as one of the senior cultists at Isolde's ceremony beneath the Flannish Mound. Killed when Isolde dropped a fireball on the ceremony room."
+        }
+      ],
+      "connections": [
+        "{{5|The Flannish Mound}} — where the Elder was found as a senior cultist.",
+        "{{7|Widow Gorman's House}} — the Widow whose caretaker first drew the Wardens' suspicion.",
+        "[Chronicle III — A Village Gone Quiet](../chronicle-3.html#a-village-gone-quiet) — the Elder deflected the Wardens' concerns here.",
+        "[Isolde's Journal](../handouts.html#isolde) — the journal found in Brackenford that named Halveth and the Crypt."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-elders-home",
+      "slug_aliases": [
+        "elders-home"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Widow Gorman's House",
+      "type": "residence",
+      "coords": [
+        645,
+        123,
+        792,
+        169
+      ],
+      "desc": "A cottage on the edge of Brackenford, home of {{npc:Widow Gorman}}.",
+      "known": [
+        "The Wardens found the Widow in a comatose state in bed, with no sign of {{npc:Isolde}} — only a crimson robe matching Isolde's description.",
+        "A *cursed doll* hidden in a root cellar beneath the floorboards was afflicting the Widow. When the Wardens removed it, she woke, confused but unharmed.",
+        "{{npc:Ser Dathen Haelwick|Ser Haelwick}} arrived while the Wardens were still there, forcing [[Jacques|Brother Jacques]] to disguise himself as a traveling healer.",
+        "Some of the Wardens scattered while [[Jacques|Brother Jacques]] stayed with Haelwick. The rest — including [[Jasper]] — escorted the still-dazed Widow down the street, creating enough of a spectacle that when Haelwick turned to speak to them, [[Jacques|Jacques]] slipped away to warn {{npc:Brother Orlan}}."
+      ],
+      "npcs": [
+        {
+          "name": "Widow Gorman",
+          "role": "Brackenford resident",
+          "note": "A widow kept in a cursed coma by a doll planted in her root cellar. The Wardens woke her by removing the doll. She was missing when the Wardens returned to the village after the events at the mound."
+        },
+        {
+          "name": "Isolde",
+          "role": "Cult of Iuz",
+          "note": "Posed as the Widow's caretaker. Only a crimson robe was left behind when the Wardens arrived."
+        }
+      ],
+      "connections": [
+        "{{6|The Elder's Home}} — Ser Haelwick took Jacques there after the encounter here.",
+        "{{8|Riverwarden's Lodge}} — Ser Haelwick's base; he arrived here from his rounds.",
+        "[Chronicle III — A Village Gone Quiet](../chronicle-3.html#a-village-gone-quiet) — the cursed doll was found here; the Widow woke when it was removed.",
+        "[Isolde's Journal](../handouts.html#isolde) — only a crimson robe was left behind, confirming Isolde had been here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "widow-gormans-house"
+    },
+    {
+      "id": 8,
+      "name": "Riverwarden's Lodge",
+      "type": "residence",
+      "coords": [
+        778,
+        609,
+        928,
+        667
+      ],
+      "desc": "The lodge of {{npc:Ser Dathen Haelwick}}, the retired knight and watchman of Brackenford, situated near the river crossing.",
+      "known": [
+        "The Wardens encountered Ser Haelwick outside this building on two occasions. On the first night he appeared to have no memory of his earlier encounter with the Wardens — a sign of the enchantment that had taken hold of him.",
+        "Haelwick showed up at {{7|Widow Gorman's House}} while the Wardens were still inside. [[Jacques|Brother Jacques]] disguised himself as a traveling healer; the rest of the Wardens — including [[Jasper]] — took the newly awakened Widow down the street to draw Haelwick's attention, letting Jacques slip away. He also arrived during the Night of Black Robes ambush."
+      ],
+      "npcs": [
+        {
+          "name": "Ser Dathen Haelwick",
+          "role": "Retired Knight / Watchman",
+          "note": "A retired knight and watchman of Brackenford, revealed as a possessed creature of Iuz. Killed by the Wardens during the Night of Black Robes."
+        }
+      ],
+      "connections": [
+        "{{7|Widow Gorman's House}} — Haelwick arrived there uninvited on two occasions.",
+        "{{1|Crooked Oar Inn}} — site of the Night of Black Robes battle where Haelwick fell.",
+        "[Chronicle III — The Night of Black Robes](../chronicle-3.html#the-night-of-black-robes) — Haelwick confronted the Wardens during the cultist ambush."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "riverwardens-lodge"
+    },
+    {
+      "id": 9,
+      "name": "The Copse South of Town",
+      "type": "forest",
+      "desc": "A large stand of trees south of Brackenford, between the village and the Flannish Mound. The Wardens used it as cover on their approach to the mound and retreated here after the ceremony.",
+      "known": [
+        "The Wardens followed the cultists' tracks through this copse on the Night of Black Robes, arriving at the Flannish Mound beyond it.",
+        "After Isolde's fireball and the destruction of the ceremony, [[Aether]] hid here and watched {{npc:Isolde}} walk calmly back through these trees toward the village.",
+        "The Wardens took their long rest here, hidden among the trees, before returning to find Brackenford empty and the church burned.",
+        "[[Jasper]] rested here with the Party after the ceremony, too wounded to pursue Isolde or investigate the village until morning."
+      ],
+      "connections": [
+        "{{5|The Flannish Mound}} — through the trees to the south, where the cult held its ceremony.",
+        "[Chronicle III — The Night of Black Robes](../chronicle-3.html#the-night-of-black-robes) — the Wardens followed tracks through here to reach the mound."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-copse-south-of-town",
+      "slug_aliases": [
+        "copse-south-of-town"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Brackenford",
+      "type": "landmark",
+      "hotspot": "legend",
+      "coords": [
+        44,
+        37,
+        429,
+        251
+      ],
+      "pinned": true,
+      "images": [
+        {
+          "src": "../locations/brackenford.jpg",
+          "caption": "Brackenford"
+        },
+        {
+          "src": "../locations/brackenford-church.jpg",
+          "caption": "The Church of St. Cuthbert of Brackenford"
+        }
+      ],
+      "desc": "A village west of Stoneford on the Vallorca trade road. The Wardens last saw it empty of its people — the survivors taken by {{npc:Isolde}} and her cult *into the night*.",
+      "known": [
+        "The Wardens arrived here following a letter from {{npc:Brother Orlan}} about strange behavior among the villagers.",
+        "The Night of Black Robes: villagers in robes ambushed the Wardens, who defeated them and followed tracks to the Flannish Mound.",
+        "Isolde's ceremony was disrupted beneath the mound. When the Wardens emerged the next morning, Brackenford was deserted and the Church of St. Cuthbert was ash.",
+        "[[Jasper]] was with the Wardens throughout the investigation and the events of the Night of Black Robes."
+      ],
+      "connections": [
+        "{{5|The Flannish Mound}} — where Isolde held her ceremony.",
+        "{{3|Church of St. Cuthbert}} — burned to the ground on the night of Isolde's departure.",
+        "{{stoneford:16|Stoneford}} — the Wardens came from here and returned here after.",
+        "[Chronicle III — A Village Gone Quiet](../chronicle-3.html#a-village-gone-quiet) — the fog, the shadows, and the investigation of the village.",
+        "[Chronicle III — Beneath the Mound](../chronicle-3.html#beneath-the-mound) — the ceremony disrupted, the village emptied.",
+        "[Isolde's Journal](../handouts.html#isolde) — the journal that led the Wardens toward the Crypt of 100 Kings."
+      ],
+      "slug": "brackenford"
+    },
+    {
+      "id": 11,
+      "name": "River Vallorca",
+      "type": "water",
+      "hotspot": "legend",
+      "coords": [
+        313,
+        969,
+        493,
+        1072
+      ],
+      "desc": "The Vallorca flows west past Brackenford toward Morrowick and east toward Stoneford and Willip. The Brackenveil Forest borders the river to the north.",
+      "known": [
+        "The Wardens crossed the Vallorca on the road to and from Brackenford."
+      ],
+      "connections": [
+        "{{stoneford:10|River Vallorca, Stoneford}} — the same river upstream to the east.",
+        "{{willip:49|Willip}} — the river mouth city far to the east."
+      ],
+      "slug": "river-vallorca"
+    }
+  ]
+}

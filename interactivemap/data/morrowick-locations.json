@@ -1,0 +1,673 @@
+{
+  "config": {
+    "anchor_debug": true
+  },
+  "neighbors": [
+    { "dir": "n",  "label": "The Northern Marches",      "href": "map-northern-marches.html", "type": "map" },
+    { "dir": "w",  "label": "The Old Flan Bridge",       "action": "open-location", "locationId": 19, "type": "ruin" },
+    { "dir": "w",  "label": "The Roadside Standing Stone", "action": "open-location", "locationId": 21, "type": "standing_stone" },
+    { "dir": "w",  "label": "Stoneford",                 "href": "map-stoneford.html", "type": "map" },
+    { "dir": "s",  "label": "The Crypt of 100 Kings",    "action": "open-location", "locationId": 20, "type": "ruin" },
+    { "dir": "se", "label": "Gristmere",                 "href": "map-gristmere.html", "type": "map", "edge": "corner" },
+    { "dir": "e", "label": "Gristmere",                 "href": "map-gristmere.html", "type": "map", "edge": "corner" }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "The Minotaur and the Labyrinth",
+      "type": "tavern",
+      "coords": [
+        79,
+        445,
+        421,
+        475
+      ],
+      "image": {
+        "src": "../locations/minotaur-inn.jpg",
+        "caption": "The Minotaur and the Labyrinth"
+      },
+      "desc": "Morrowick's principal inn and tavern, known for welcoming travelers of all kinds. The sign above the door shows a minotaur threading a maze.",
+      "known": [
+        "The Wardens stayed here on their first night in Morrowick, and the Frankl family took the other room.",
+        "{{npc:Brook Custer}}, the innkeep, was the first to tell the Wardens about the river closure and the disappearance of the fisherman Birch De Challon.",
+        "[[Jacques]] looked through the inn's visitor register at the bar and found no entry for Isolde."
+      ],
+      "rumors": [
+        "The register at the bar goes back years — Brook Custer keeps meticulous records of every guest."
+      ],
+      "npcs": [
+        {
+          "name": "Brook Custer",
+          "role": "Innkeeper",
+          "note": "Human innkeeper. Friendly and well-informed. First told the Wardens about the Bailiff's river closure and the missing fisherman."
+        }
+      ],
+      "connections": [
+        "{{2|Temple of Beory}} — next door; the Frankl family were directed there first.",
+        "{{3|Bailiff's Office}} — where the Wardens reported their findings.",
+        "[Chronicle V — The Road to Morrowick](../chronicle-5.html#the-road-to-morrowick) — the Wardens' arrival and first night here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-minotaur-and-the-labyrinth",
+      "slug_aliases": [
+        "minotaur-and-the-labyrinth"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Temple of Beory",
+      "type": "temple",
+      "coords": [
+        430,
+        594,
+        611,
+        624
+      ],
+      "image": {
+        "src": "../locations/temple-beory.jpg",
+        "caption": "The Temple of Beory"
+      },
+      "desc": "A temple dedicated to {{god:Beory, Heart of Oerth|Beory, the Oerth Mother}} — goddess of nature, the earth, and the cycle of life. {{npc:Father Gray Dumont}} tends it and keeps extensive historical records within.",
+      "known": [
+        "When the Wardens arrived in Morrowick, Father Dumont answered the door exhausted and barely willing to speak. He had been down at the river for days, praying for a cure.",
+        "After the Wardens defeated the chuul and cleansed the river, Dumont opened the temple's records to them and offered them shelter for the night."
+      ],
+      "history": [
+        "Father Dumont taught [[Jacques]] the [*ancient prayer of healing*](../flan.html#prayer), which [[Jacques]] later used to cleanse the defiled Standing Stone west of town.",
+        "Father Dumont traveled with the Wardens to the {{21|Roadside Standing Stone}} to witness its healing, and later gave full account of the chuul fight to Bailiff Bigge."
+      ],
+      "npcs": [
+        {
+          "name": "Father Gray Dumont",
+          "role": "Priest of Beory",
+          "note": "Human priest of {{god:Beory}}. Exhausted from days of riverside vigil. Earnest and trustworthy. After the river was healed, he gave the Wardens access to the temple's archives. He wept at the healing of the Standing Stone."
+        }
+      ],
+      "connections": [
+        "{{21|Roadside Standing Stone}} — Father Dumont traveled with the Wardens to witness its healing.",
+        "{{15|River Vallorca}} — Dumont prayed on the riverbank to cleanse the corruption.",
+        "[Beory, Heart of Oerth](../gods.html#beory) — the goddess Father Dumont serves.",
+        "[Chronicle V — Day One in Morrowick](../chronicle-5.html#day-one-in-morrowick) — Father Dumont at the river; the Wardens promised to help.",
+        "[Chronicle VI — The Healing Arts](../chronicle-6.html#the-healing-arts) — Jacques used Dumont's prayer to heal the Standing Stone.",
+        "[On the Sacred Menhirs](../handouts.html#menhirs) — Temple records on the menhir network.",
+        "[A Catalogue of Flan Sacred Sites](../handouts.html#catalogue) — Dumont's catalogue of sacred sites in the region.",
+        "[Father Dumont's Prayer](../flan.html#prayer) — the Flan prayer Dumont taught Jacques here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "temple-of-beory"
+    },
+    {
+      "id": 3,
+      "name": "Bailiff's Office",
+      "type": "castle",
+      "coords": [
+        71,
+        667,
+        230,
+        697
+      ],
+      "image": {
+        "src": "../locations/bailiff-office.jpg",
+        "caption": "The Bailiff's Office"
+      },
+      "desc": "A small building housing the Bailiff's desk, a couple of back rooms, and a holding cell. {{npc:Bailiff Gisela Bigge}} runs order in Morrowick from here.",
+      "known": [
+        "Bailiff Gisela Bigge showed the Wardens her visitor log, in which [[Dell]] and [[Jacques]] identified {{npc:Torvald Brim}} and a traveling scholar named {{npc:Sila}}.",
+        "{{npc:Courtney Cambray}}, one of the Bailiff's guards, was present when the Wardens first visited — she left as soon as they arrived.",
+        "After the chuul fight, the Wardens returned here with {{npc:Father Gray Dumont|Father Dumont}} and Birch De Challon's body. The Bailiff confirmed Cambray's false report and gave the Wardens leave to investigate."
+      ],
+      "history": [
+        "The Wardens delivered the captured orc captain {{npc:Vrath}} to Bigge here. She accepted custody and planned to contact the Knights of the Hart.",
+        "[[Frances]] told Bigge the full story of the Crypt of 100 Kings and Valdrek. Despite her skepticism, **she couldn't help herself but believe**."
+      ],
+      "npcs": [
+        {
+          "name": "Gisela Bigge",
+          "role": "Bailiff of Morrowick",
+          "note": "Human woman. By-the-book and strongly principled. Her Town Watch was decimated after the execution of Courtney Cambray and the exposure of the corrupt Krieger guards. She repeatedly bent her own rules for the Wardens."
+        },
+        {
+          "name": "Courtney Cambray",
+          "role": "Town Guard (deceased)",
+          "note": "A town guard who turned out to be a spy of the Drowned Court. She gave a false report on the Flan Bridge investigation. Captured by the Wardens on the river; drowned herself on the riverbank before she could be questioned."
+        }
+      ],
+      "connections": [
+        "{{13|Barracks}} — where Cambray changed clothes after the chuul fight.",
+        "{{20|The Crypt of 100 Kings}} — the Wardens delivered Vrath here after the Crypt.",
+        "[Chronicle V — Day One in Morrowick](../chronicle-5.html#day-one-in-morrowick) — Bailiff Bigge showed the Wardens the visitor log.",
+        "[Chronicle V — The Drowned Court's Servants](../chronicle-5.html#the-drowned-court-s-servants) — the Wardens reported Cambray's false account; Bigge gave leave to investigate.",
+        "[Chronicle VI — The Healing Arts](../chronicle-6.html#the-healing-arts) — the Wardens delivered Vrath and told Bigge the story of the Crypt.",
+        "[The Bailiff's Visitor Register](../handouts.html#register) — the logbook Bigge shared with the Wardens.",
+        "[The Two Drowned Court Letters](../handouts.html#court) — the encrypted letters taken from Cambray and Lucie Krieger."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "bailiffs-office"
+    },
+    {
+      "id": 4,
+      "name": "König's School",
+      "type": "school",
+      "coords": [
+        893,
+        773,
+        1058,
+        803
+      ],
+      "image": {
+        "src": "../locations/konigs-school.jpg",
+        "caption": "König's School"
+      },
+      "desc": "A preparatory school on the eastern edge of town, serving the children of wealthy families and petty nobles from across the Vallorca River Valley. It holds a small but well-stocked historical library.",
+      "known": [
+        "{{npc:Hermann Ponty}}, a teacher, admitted the Wardens and showed them the school's library after a brief conversation.",
+        "The library yielded four documents of historical importance — on Flan settlement, Standing Stone function, {{god:Iuz}}'s corruption of sacred sites, and the Charge of the Sleepers.",
+        "[[Dell]], [[Aether]], and [[Vesper]] spent several hours in the library before bidding Ponty farewell."
+      ],
+      "npcs": [
+        {
+          "name": "Hermann Ponty",
+          "role": "Teacher",
+          "note": "A teacher at König's School who opened the library to the Wardens. Cooperative and curious. Needed to return to his classroom after a couple of hours."
+        }
+      ],
+      "connections": [
+        "[Chronicle V — Day One in Morrowick](../chronicle-5.html#day-one-in-morrowick) — the Wardens geared up and gathered rumors here.",
+        "[The Flan Before Contact](../handouts.html#flan) — one of the four documents found at König's School.",
+        "[Notes Toward a Theory of Standing Stone Function](../handouts.html#stones) — found at König's School.",
+        "[On the Enemies of the Flan](../handouts.html#enemies) — found at König's School.",
+        "[On the Charge of the Sleepers](../handouts.html#charge) — found at König's School."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "k-nigs-school",
+      "slug_aliases": [
+        "konigs-school"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Honored Seed Market",
+      "type": "market",
+      "coords": [
+        783,
+        610,
+        1018,
+        640
+      ],
+      "desc": "One of Morrowick's open-air markets, trading in seeds, herbs, tools, and supplies. The Wardens spent time here on their first full day in town.",
+      "known": [
+        "The Wardens geared up here with tools, supplies, herbs, and potions of healing.",
+        "Market gossip confirmed that the river corruption had been building for weeks before the Bailiff closed it, and that an earthquake some months earlier had damaged some local buildings.",
+        "Merchants spoke of Morrowick's thriving ore trade but were unaware of any talk of war, cults, or grain levies by King Belvoir IV."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "honored-seed-market"
+    },
+    {
+      "id": 6,
+      "name": "Illuminated Bread Market",
+      "type": "market",
+      "coords": [
+        278,
+        803,
+        552,
+        833
+      ],
+      "desc": "An open-air bread and provisions market in the western quarter of town.",
+      "known": [],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "illuminated-bread-market"
+    },
+    {
+      "id": 7,
+      "name": "Opulent Poultry Market",
+      "type": "market",
+      "coords": [
+        661,
+        833,
+        919,
+        863
+      ],
+      "desc": "An open-air poultry and game market in the southern quarter of town. [[Vesper]] learned about it from {{npc:Brook Custer}} at the inn.",
+      "known": [],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "opulent-poultry-market"
+    },
+    {
+      "id": 8,
+      "name": "Seidel's General Store",
+      "type": "shop",
+      "coords": [
+        605,
+        387,
+        835,
+        417
+      ],
+      "desc": "A general store in the northern part of town. [[Vesper]] learned of it from Brook Custer at the {{1|Minotaur and the Labyrinth}}.",
+      "known": [],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "seidels-general-store"
+    },
+    {
+      "id": 9,
+      "name": "Weapons-Tools Store",
+      "type": "shop",
+      "coords": [
+        349,
+        293,
+        573,
+        323
+      ],
+      "desc": "A shop selling weapons and tools in the northern quarter of Morrowick. [[Vesper]] learned of it from Brook Custer at the {{1|Minotaur and the Labyrinth}}.",
+      "known": [],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "weapons-tools-store"
+    },
+    {
+      "id": 10,
+      "name": "De la Pole Ore Trader",
+      "type": "guild",
+      "coords": [
+        845,
+        360,
+        1076,
+        390
+      ],
+      "desc": "An ore trading concern in the northeastern part of town. Morrowick's economy depends heavily on ore brought from mining concerns to the northeast and south.",
+      "known": [],
+      "history": [
+        "The Krieger brothers were found to be stealing ore from the De la Pole works and selling it quietly to Iron Circle buyers. {{npc:Courtney Cambray}} reported this to the Still Eye."
+      ],
+      "connections": [
+        "{{3|Bailiff's Office}} — Bailiff Bigge investigated the Krieger theft."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "de-la-pole-ore-trader"
+    },
+    {
+      "id": 11,
+      "name": "The Vermin and the Knife",
+      "type": "tavern",
+      "coords": [
+        852,
+        515,
+        1129,
+        545
+      ],
+      "desc": "A tavern in the eastern quarter of Morrowick.",
+      "known": [],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-vermin-and-the-knife",
+      "slug_aliases": [
+        "vermin-and-the-knife"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Ogre Store Warehouse",
+      "type": "warehouse",
+      "coords": [
+        116,
+        585,
+        354,
+        615
+      ],
+      "desc": "A warehouse on the western side of town.",
+      "known": [],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "ogre-store-warehouse"
+    },
+    {
+      "id": 13,
+      "name": "Barracks",
+      "type": "castle",
+      "coords": [
+        1068,
+        615,
+        1172,
+        645
+      ],
+      "desc": "The Bailiff's guard barracks on the far eastern edge of town.",
+      "known": [
+        "[[Vesper]] tracked {{npc:Courtney Cambray}} here after the chuul fight. She changed into commoner clothes and left again."
+      ],
+      "connections": [
+        "{{3|Bailiff's Office}} — Cambray was one of the Bailiff's guards."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "barracks"
+    },
+    {
+      "id": 14,
+      "name": "River Gate",
+      "type": "gate",
+      "coords": [
+        437,
+        973,
+        564,
+        1003
+      ],
+      "desc": "The gate leading down to the riverbank. When the Wardens arrived, it was half-closed with a hand-painted wooden sign: \"No fishing. By order of the Bailiff.\"",
+      "known": [],
+      "connections": [
+        "{{19|The Old Flan Bridge}} — a half-mile west along the Vallorca — the source of the corruption.",
+        "{{15|River Vallorca}} — the river the Bailiff had closed to fishing."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "river-gate"
+    },
+    {
+      "id": 15,
+      "name": "River Vallorca",
+      "type": "water",
+      "hotspot": "legend",
+      "coords": [
+        801,
+        988,
+        960,
+        1018
+      ],
+      "image": {
+        "src": "../locations/morrowick.jpg",
+        "caption": "Morrowick on the Vallorca"
+      },
+      "desc": "The Vallorca River flows east past Morrowick toward Willip and the Nyr Dyv.",
+      "known": [
+        "The river smelled of deep rot and ran cloudy and ink-black near the {{19|Old Flan Bridge}}. Fish corpses lined the shore."
+      ],
+      "history": [
+        "The river was poisoned by a chuul lair beneath the {{19|Old Flan Bridge}}. The Wardens defeated the creature and {{npc:Father Gray Dumont}} chanted an ancient Flan prayer at the riverbank — *the inky corruption dissipated and the river ran clear again*."
+      ],
+      "connections": [
+        "{{19|The Old Flan Bridge}} — where the corruption originated.",
+        "{{14|River Gate}} — the town entrance to the riverbank.",
+        "{{gristmere:1|Gristmere}} — downstream to the east along the Vallorca.",
+        "{{willip:49|Willip}} — the river mouth city further east."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "river-vallorca"
+    },
+    {
+      "id": 17,
+      "name": "Road to Gristmere",
+      "type": "road",
+      "pinned": "bottom",
+      "coords": [
+        1060,
+        885,
+        1211,
+        915
+      ],
+      "desc": "The road east along the Vallorca toward Gristmere.",
+      "known": [
+        "{{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} stole a fishing boat from the riverbank and rowed east toward Gristmere before the Wardens intercepted them."
+      ],
+      "connections": [
+        "{{gristmere:1|Gristmere}} — the town downstream to the east."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "road-to-gristmere"
+    },
+    {
+      "id": 19,
+      "name": "The Old Flan Bridge",
+      "type": "ruin",
+      "coords": [
+        58,
+        910,
+        303,
+        940
+      ],
+      "image": {
+        "src": "../locations/flan-bridge.jpg",
+        "caption": "The Old Flan Bridge"
+      },
+      "images": [
+        {
+          "src": "../locations/flan-bridge.jpg",
+          "caption": "The Old Flan Bridge"
+        },
+        {
+          "src": "../scenes/part-5-2.jpg",
+          "caption": "The Wardens battle a chuul beneath the Old Flan Bridge"
+        },
+        {
+          "src": "../scenes/part-5-3.jpg",
+          "caption": "Father Dumont prays as the Vallorca runs clear"
+        }
+      ],
+      "desc": "A collapsed Flan stone bridge about a half-mile west of Morrowick on the Vallorca. Only the stanchions remain, with the arch long fallen into the river forming a rubble island.",
+      "known": [
+        "Birch De Challon's empty fishing boat was found here, the hull gashed by massive claws. The fisherman's body was found sealed inside the northern stanchion.",
+        "A polished river stone carved with the symbol of a *closed eye* was found inside the stanchion. An identical stone was found in {{npc:Lucie Krieger|Lucie Krieger's}} knapsack."
+      ],
+      "history": [
+        "The bridge dates to the Flan era. Its arch collapsed long ago, leaving two stanchions and a rubble island in the river. A journal found inside the stanchion mentions a barge captain warning of strange currents near the foundations — written approximately twelve years ago.",
+        "A chuul had made its lair in the northern stanchion, using the rubble island as a feeding ground. The Wardens fought and killed it in the river.",
+        "Concentric circles made from river weeds were found on top of the stanchion — made by the chuul or someone who summoned it. [[Dell]] destroyed the pattern.",
+        "{{npc:Father Gray Dumont}} prayed on the riverbank and the corruption of the Vallorca dissipated entirely."
+      ],
+      "connections": [
+        "{{15|River Vallorca}} — the stretch the Wardens cleansed.",
+        "{{2|Temple of Beory}} — Father Dumont prayed here before and after the fight.",
+        "[Chronicle V — The Drowned Court's Servants](../chronicle-5.html#the-drowned-court-s-servants) — the chuul fight beneath the bridge and the river's cleansing."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-old-flan-bridge",
+      "slug_aliases": [
+        "old-flan-bridge"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "The Crypt of 100 Kings",
+      "type": "ruin",
+      "coords": [
+        381,
+        1177,
+        659,
+        1207
+      ],
+      "image": {
+        "src": "../locations/crypt.jpg",
+        "caption": "The Crypt of 100 Kings"
+      },
+      "images": [
+        {
+          "src": "../locations/crypt.jpg",
+          "caption": "The Crypt of 100 Kings"
+        },
+        {
+          "src": "../scenes/part-6-1.jpg",
+          "caption": "Frances approaches Halden the Stormreader"
+        },
+        {
+          "src": "../scenes/part-6-2.jpg",
+          "caption": "Frances claims Valdrek — the ancient scabbard blazes with light as the sword is lifted"
+        }
+      ],
+      "desc": "An ancient Flan burial site south of Morrowick, containing the tombs of one hundred Flan kings and their most trusted warriors.",
+      "known": [
+        "The Wardens learned of the Crypt from {{npc:Isolde|Isolde's journal}} — Brother Halveth believed it held something useful.",
+        "A party of {{god:Iuz}}'s Seekers, led by the orc captain {{npc:Vrath}}, had been inside for over a week when the Wardens arrived. They were searching for a relic but lacked the three keys to open the vault."
+      ],
+      "history": [
+        "The Crypt holds one hundred Flan kings and {{npc:Halden}} — the Stormreader — a wight who kept vigil for three centuries awaiting the next bearer of the Thrommel bloodline.",
+        "The last Thrommel buried his sword ***Valdrek*** here, knowing someone of his bloodline would one day come to claim it. His letter said: *\"I held it until you came. I am glad the waiting is over.\"*",
+        "Halden judged [[Frances]] and taught him the [Steward's Oath](../flan.html#oath) and the Word of Return. [[Frances]] opened the Vault of the Last King and **claimed the greatsword *Valdrek*** — when he picked it up, his father's ancient scabbard began to glow.",
+        "The Seekers were defeated. Their leader {{npc:Vrath}} was taken alive and handed to {{npc:Bailiff Gisela Bigge|Bailiff Bigge}}.",
+        "As the Wardens left, the mound corkscrewed back into the ground. *The Crypt is hidden again.*"
+      ],
+      "npcs": [
+        {
+          "name": "Halden",
+          "role": "The Stormreader",
+          "note": "A Flan wight, lieutenant of the last Thrommel, who stood vigil in the Crypt for three centuries. He judged [[Frances]], taught him the Oath, and then returned to his alcove — his task complete."
+        },
+        {
+          "name": "Vrath",
+          "role": "Orc Captain, Army of Iuz",
+          "note": "Leader of the Seekers of Iuz at the Crypt. Captured unconscious by the Wardens and handed to Bailiff Bigge. She hoped to pass him to the Knights of the Hart."
+        },
+        {
+          "name": "Sila",
+          "role": "Seeker of Iuz (deceased)",
+          "note": "Presented herself in Morrowick as a traveling scholar curious about Flan ruins. Actually one of the Seekers. Killed in the Crypt during the fight with the Wardens."
+        }
+      ],
+      "connections": [
+        "{{3|Bailiff's Office}} — Vrath was delivered here after the Crypt.",
+        "{{22|Morrowick}} — the Wardens' base of operations during this chapter.",
+        "[Chronicle VI — The Weight Is Yours Now](../chronicle-6.html#the-weight-is-yours-now) — Frances claimed Valdrek and was named Thrommel.",
+        "[The Journal of Sila](../handouts.html#sila) — the Seeker's journal found in the Crypt, naming Brother Halveth.",
+        "[The Steward's Oath](../flan.html#oath) — the oath Halden taught Frances, and the Word of Return.",
+        "[Names and Titles](../flan.html#names) — Thrommel, Valdrek, Drenavar, Brynn-keth."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-crypt-of-100-kings",
+      "slug_aliases": [
+        "crypt-of-100-kings"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "The Roadside Standing Stone",
+      "type": "standing_stone",
+      "image": {
+        "src": "../locations/roadside-stone.jpg",
+        "caption": "The Roadside Standing Stone"
+      },
+      "images": [
+        {
+          "src": "../locations/roadside-stone.jpg",
+          "caption": "The Roadside Standing Stone"
+        },
+        {
+          "src": "../scenes/part-5-1.jpg",
+          "caption": "The Wardens find the defiled Standing Stone"
+        },
+        {
+          "src": "../scenes/part-6-3.jpg",
+          "caption": "The healed Standing Stone glows as the Wardens look on"
+        }
+      ],
+      "desc": "A menhir in an open field north of the trade road, about a half-day's ride west of Morrowick.",
+      "known": [
+        "[[Aether]] felt a pull toward it on the road to Morrowick. When he tried to connect, the corrupted stone blasted him with psychic damage.",
+        "[[Jasper]] found spiral symbols of {{god:Iuz}} scratched into its surface — magically bound and impossible to remove by ordinary means."
+      ],
+      "history": [
+        "[[Jacques]] recited {{npc:Father Gray Dumont|Father Dumont's}} [ancient prayer of healing](../flan.html#prayer) on the return from the Crypt. The {{god:Iuz}} vandalism burned away and the stone began to hum — *alive again, like the menhir in Stoneford*.",
+        "Father Dumont wept at its healing."
+      ],
+      "connections": [
+        "{{stoneford:7|The Standing Stone of Stoneford}} — the same network of menhir across Eastern Furyondy.",
+        "{{2|Temple of Beory}} — Father Dumont taught [[Jacques]] the prayer used here.",
+        "[Chronicle V — The Road to Morrowick](../chronicle-5.html#the-road-to-morrowick) — the Wardens first found the stone defiled with Iuz symbols.",
+        "[Chronicle VI — The Healing Arts](../chronicle-6.html#the-healing-arts) — Jacques healed the stone with Father Dumont's ancient prayer.",
+        "[Father Dumont's Prayer](../flan.html#prayer) — the Flan prayer used to heal this stone.",
+        "[Names and Titles — Menhir](../flan.html#names) — the old Flan word for Standing Stones."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "the-roadside-standing-stone",
+      "slug_aliases": [
+        "roadside-standing-stone"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Morrowick",
+      "type": "landmark",
+      "hotspot": "legend",
+      "coords": [
+        25,
+        47,
+        500,
+        239
+      ],
+      "pinned": true,
+      "images": [
+        {
+          "src": "../locations/morrowick.jpg",
+          "caption": "Morrowick on the Vallorca"
+        }
+      ],
+      "desc": "A town on the Vallorca with a thriving ore trade and a river quay that handles cargo between the inland settlements and Willip. Morrowick has a Bailiff, a small militia, and a temple of {{god:Beory}} that serves the surrounding farming communities.",
+      "known": [
+        "The Wardens came here following a trail of corrupted river water and a missing fisherman.",
+        "The river closure ordered by {{npc:Bailiff Gisela Bigge|the Bailiff}} was eventually lifted after the Wardens defeated the chuul beneath the {{19|Old Flan Bridge}} and {{npc:Father Gray Dumont|Father Dumont}} cleansed the waters.",
+        "{{npc:Prentis Vole}} passed through Morrowick on his way to Gristmere — the Wardens found evidence of his dealings here."
+      ],
+      "connections": [
+        "{{19|The Old Flan Bridge}} — where the river corruption originated.",
+        "{{15|River Vallorca}} — the stretch the Wardens cleansed.",
+        "{{gristmere:1|Gristmere}} — downstream to the east.",
+        "{{willip:49|Willip}} — the Wardens' destination beyond Gristmere.",
+        "[Chronicle V — Day One in Morrowick](../chronicle-5.html#day-one-in-morrowick) — the Wardens investigated the river corruption.",
+        "[Chronicle VI — The Healing Arts](../chronicle-6.html#the-healing-arts) — Vrath delivered, the Crypt's aftermath resolved here."
+      ],
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      },
+      "slug": "morrowick"
+    }
+  ]
+}
