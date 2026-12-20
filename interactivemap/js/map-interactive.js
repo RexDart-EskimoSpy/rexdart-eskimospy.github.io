@@ -1662,7 +1662,7 @@
       } else if (m[5] !== undefined) { result += `<s>${renderText(m[5])}</s>`;
       } else if (m[6] !== undefined) { result += `<code>${esc(m[6])}</code>`;
       } else if (m[7] !== undefined) { // [label](url)
-        result += `<a href="${esc(m[8])}" target="_blank" rel="noopener">${esc(m[7])}</a>`;
+        result += `<a href="${esc(m[8])}" rel="noopener">${esc(m[7])}</a>`; //target="_blank" removed
       } else if (m[9] !== undefined) { result += `<em>${renderText(m[9])}</em>`;
       }
       last = m.index + m[0].length;

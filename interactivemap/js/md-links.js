@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     html = html.replace(/\[([^\]]*(?:<img[^>]*>)?[^\]]*)\]\(([^)]+)\)/g,
       (_, text, href) => {
         const ext = /^https?:\/\/|^\/\//.test(href)
-          ? ' target="_blank" rel="noopener"' : '';
+          ? ' rel="noopener"' : ''; // target="_blank" removed
         return `<a href="${href}"${ext}>${text}</a>`;
       });
     el.innerHTML = html;
