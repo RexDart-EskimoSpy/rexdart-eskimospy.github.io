@@ -49,7 +49,7 @@ def npc_aliases(name):
 
     Handles:
       - Title prefix removal:   "Brother Aldred"              → ["Aldred"]
-      - Comma epithet:          "Ser Caldus, the Black Rider"  → ["Caldus", "Ser Caldus"]
+      - Comma epithet:          "Ser Caldus, the Black Rider"  → ["the Black Rider", "Black Rider", "Ser Caldus the Black Rider", "Caldus", "Ser Caldus"]
       - Roman numeral suffix:   "Brother Jacques IV"           → ["Brother Jacques", "Jacques"]
       - 'The' prefix:           "The Frankl Family"            → ["Frankl Family"]  (no title strip)
       - 'X the Y' epithet:      "Skarn the Red Jawed"          → ["Skarn"]
@@ -63,6 +63,18 @@ def npc_aliases(name):
     # Strip comma epithet first: "Ser Caldus, the Black Rider" → base "Ser Caldus"
     comma_base = name.split(',')[0].strip() if ',' in name else None
     working = comma_base or name
+
+    # Emit epithet aliases from the comma part: ", the Black Rider" → "the Black Rider", "Black Rider"
+    # Also emit the no-comma form: "Ser Caldus the Black Rider"
+    if comma_base:
+        epithet = name[name.index(',') + 1:].strip()
+        if epithet:
+            aliases.append(epithet)
+            # Also emit without a leading "the"/"The"
+            if epithet.lower().startswith('the '):
+                aliases.append(epithet[4:].strip())
+            # No-comma concatenation: "Ser Caldus the Black Rider"
+            aliases.append(f'{comma_base} {epithet}')
 
     # Strip roman numeral suffix: "Brother Jacques IV" → "Brother Jacques"
     roman_stripped = ROMAN_SUFFIX.sub('', working).strip()

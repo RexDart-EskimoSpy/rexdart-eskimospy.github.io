@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:44:57Z",
+  "generated": "2026-12-20T02:52:57Z",
   "npcs": [
     {
       "id": "jasper",
@@ -201,8 +201,12 @@
       "last": "At large",
       "aliases": [
         "Ser Caldus, the Black Rider",
+        "the Black Rider",
+        "Black Rider",
+        "Ser Caldus the Black Rider",
         "Caldus",
-        "Ser Caldus"
+        "Ser Caldus",
+        "The Black Rider"
       ],
       "kind": ""
     },

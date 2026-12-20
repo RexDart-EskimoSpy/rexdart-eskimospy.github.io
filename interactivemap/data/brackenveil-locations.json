@@ -46,7 +46,7 @@
       ],
       "connections": [
         "{{1|Bell and Buckle}} — the Trade Road ambush site south of here, where the chase began.",
-        "{{3|Abandoned Camp}} — the Black Rider's empty hunting lodge, further north in the forest.",
+        "{{5|Abandoned Camp}} — the Black Rider's empty hunting lodge, further north in the forest.",
         "[Chronicle II — The Hunt for Davin's Cargo](../chronicle-2.html#the-hunt-for-davin-s-cargo) — the garden of statues and the basilisk encounter."
       ],
       "npcs": [],
@@ -92,7 +92,7 @@
       ],
       "npcs": [
         {
-          "name": "Ser Caldus of the Shattered Banner",
+          "name": "Ser Caldus",
           "role": "The Black Rider",
           "note": "A Revenant — a famous Furyondian knight from the Greyhawk Wars who returned from death driven by vengeance against King Belvoir IV, whom he blames for the military stalemate with Iuz. His camp here was used as a base for bandit operations along the Trade Road. Last known: at large in the region."
         }
