@@ -6,7 +6,9 @@
     { "dir": "w",  "label": "Brackenford",        "href": "map-brackenford.html", "type": "map" },
     { "dir": "e",  "label": "Stoneford",          "href": "map-stoneford.html", "type": "map" },
     { "dir": "e",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "map" },
-    { "dir": "n", "label": "Fairhallow",          "action": "open-location", "locationId": 12, "type": "town" },
+    { "dir": "n", "label":  "Fairhallow",          "action": "open-location", "locationId": 12, "type": "town" },
+    { "dir": "n",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
     { "dir": "nw", "label": "Oakenshire",          "action": "open-location", "locationId": 11, "edge": "corner", "type": "town" },
     { "dir": "s",  "label": "Harrowstead",         "action": "open-location", "locationId": 10, "type": "town"},
     { "dir": "sw", "label": "The Flannish Mound",  "action": "open-location", "locationId": 3,  "edge": "corner", "type": "ruin" },
@@ -15,7 +17,7 @@
   "locations": [
     {
       "id": 1,
-      "name": "Bell and Buckle",
+      "name": "Bell and Buckle Inn",
       "type": "inn",
       "desc": "The ruins of a once-popular carriage house inn on the Trade Road between Brackenford and Stoneford, destroyed during the Greyhawk Wars. Merchants and travelers still stop here to camp among the broken walls.",
       "known": [
@@ -29,6 +31,17 @@
         "[Chronicle II — A Trap on the Trade Road](../chronicle-2.html#a-trap-on-the-trade-road) — the ambush at the Bell and Buckle."
       ],
       "npcs": [],
+      "images": 
+      [
+        {
+          "src": "../locations/bell-and-buckle.jpg",
+          "caption": "The ruins of the Bell and Buckle Inn."
+        },
+        {
+          "src": "../scenes/part-2-2.jpg",
+          "caption": "The Wardens, and their companions, camp out and await an ambush from the bandits."
+        }
+      ],
       "gm": {
         "status": "draft"
       },
@@ -48,6 +61,17 @@
         "{{1|Bell and Buckle}} — the Trade Road ambush site south of here, where the chase began.",
         "{{5|Abandoned Camp}} — the Black Rider's empty hunting lodge, further north in the forest.",
         "[Chronicle II — The Hunt for Davin's Cargo](../chronicle-2.html#the-hunt-for-davin-s-cargo) — the garden of statues and the basilisk encounter."
+      ],
+      "images": 
+      [
+        {
+          "src": "../locations/brackenveil.jpg",
+          "caption": "The Garden of Statues"
+        },
+        {
+          "src": "../scenes/part-2-1.jpg",
+          "caption": "The Wardens find themselves becoming permanent additions to the Basilisk's statue collection"
+        }
       ],
       "npcs": [],
       "gm": {
@@ -69,10 +93,16 @@
         "{{npc:Isolde}} conducted her ritual here with four senior cultists, including {{npc:Elder Mortwyn}} and {{npc:Tollan Redcap}}. When the Wardens disrupted the ceremony, Isolde dropped a fireball on her own cultists and walked calmly back to the village."
       ],
       "connections": [
-        "{{brackenford:5|The Flannish Mound, Brackenford}} — the full entry with detailed notes lives on the Brackenford map.",
+        "[The Flannish Mound, Brackenford](map-brackenford.html#location-5) — the full entry with detailed notes lives on the Brackenford map.",
         "[Chronicle III — Beneath the Mound](../chronicle-3.html#beneath-the-mound) — the ceremony disrupted and Isolde's escape."
       ],
       "npcs": [],
+      "images": [
+        {
+          "src": "../locations/flan-mound.jpg",
+          "caption": "The Flannish Mound"
+        }
+      ],
       "gm": {
         "notes": ["This is a cross-reference entry. Full data is in brackenford-locations.json id 5."],
         "status": "draft"
@@ -81,20 +111,32 @@
     },
     {
       "id": 4,
-      "name": "Rundown Camp",
+      "name": "Rundown Logging Camp",
       "type": "camp",
       "desc": "An old abandoned logging camp in the western Brackenveil Forest, used by the Black Rider — Ser Caldus of the Shattered Banner — as his hidden base of operations.",
       "known": [
-        "After the battle at the logging camp, Ser Caldus captured Dell, Frances, and Aether and woke them by the fire. He spoke at length about the weakness of King Belvoir IV and the dangers of leaving Furyondy exposed to Iuz — revealing himself as a Revenant returned from death to exact revenge on the King.",
+        "After the battle at the logging camp, Ser Caldus captured [[Dell]], [[Frances]], and [[Aether]] and woke them by the fire. He spoke at length about the weakness of {{npc:King Belvoir IV}} and the dangers of leaving Furyondy exposed to {{god:Iuz}} — revealing himself as a **Revenant** returned from death to exact revenge on the King.",
         "Outmatched and exhausted, the Wardens accepted the Black Rider's bargain: in exchange for their lives, they would act as part of his information network — reporting on dangers in Furyondy and on nobles whose loyalty to the King was in question.",
-        "Corvus (Dell's imp familiar) and Topher the druid slipped into the camp during the confrontation, witnessing the bargain firsthand.",
-        "[[Jasper]] fought in the logging camp battle and was present when Ser Caldus confronted the captured Wardens. He was among the Wardens who walked out of the camp under the terms of the bargain."
+        "- Corvus ([[Dell]]'s imp familiar) and [[Topher]] the druid slipped into the camp during the confrontation, witnessing the bargain firsthand.",
+        "- [[Jasper]] fought in the logging camp battle and was present when Ser Caldus confronted the captured Wardens."
       ],
       "npcs": [
         {
           "name": "Ser Caldus",
           "role": "The Black Rider",
-          "note": "A Revenant — a famous Furyondian knight from the Greyhawk Wars who returned from death driven by vengeance against King Belvoir IV, whom he blames for the military stalemate with Iuz. His camp here was used as a base for bandit operations along the Trade Road. Last known: at large in the region."
+          "note": "A Revenant — a famous Furyondian knight from the Greyhawk Wars who returned from death driven by vengeance against {{npc:King Belvoir IV}}, whom he blames for the military stalemate with {{god:Iuz}}. His camp here was used as a base for bandit operations along the Trade Road. Last known: at large in the region."
+        }
+      ],
+      "images": 
+      [
+        {
+          "src": "../locations/logging-camp.jpg",
+          "caption": "The abandoned logging camp north of the river"
+        },
+        {
+          "src": "../scenes/part-2-3.jpg",
+          "caption": "Captured by the Black Rider, the Wardens make a deal to save their lives",
+          "anchor": "top"
         }
       ],
       "connections": [
@@ -114,12 +156,12 @@
       "desc": "The ruins of what may have been an ancient hunting lodge in the northern Brackenveil Forest. Used briefly by the Black Rider as a campsite before it was abandoned.",
       "known": [
         "The Wardens arrived here after their long rest in the Basilisk's Garden, expecting to find the Black Rider's men. The camp was completely empty — the bandit captain had reached Ser Caldus in time to warn him, and the entire band had scattered into the night.",
-        "Documents recovered from the initial bandit camp (the Flannish temple ruins near Stoneford) had pointed here, but the trail had gone cold.",
+        "Documents recovered from the initial bandit camp (the {{flannish-ruins|Flannish temple ruins}} near Stoneford) had pointed here, but the trail had gone cold.",
         "[[Jasper]] arrived with the Party to find nothing but cold ashes."
       ],
       "connections": [
         "{{2|The Basilisk's Garden}} — where the Wardens rested before arriving here.",
-        "{{4|Rundown Camp}} — the Black Rider's real base, found later.",
+        "{{4|Rundown Logging Camp}} — the Black Rider's real base, found later.",
         "[Chronicle II — The Hunt for Davin's Cargo](../chronicle-2.html#the-hunt-for-davin-s-cargo) — the empty hunting lodge."
       ],
       "npcs": [],
@@ -139,7 +181,7 @@
         "[[Jasper]] fought here with the Party when the carrion crawlers emerged from the ruins."
       ],
       "connections": [
-        "{{4|Rundown Camp}} — the forest camp the captured documents pointed to.",
+        "{{4|Rundown Logging Camp}} — the forest camp the captured documents pointed to.",
         "{{2|The Basilisk's Garden}} — encountered while following the bandit captain north through the forest.",
         "[Chronicle II — The Hunt for Davin's Cargo](../chronicle-2.html#the-hunt-for-davin-s-cargo) — the ruined Flannish temple and the carrion crawlers."
       ],
@@ -163,6 +205,12 @@
         "[Chronicle II — The Hunt for Davin's Cargo](../chronicle-2.html#the-hunt-for-davin-s-cargo) — the defaced prayer stone."
       ],
       "npcs": [],
+      "images": [
+        {
+          "src": "../locations/flan-temple.jpg",
+          "caption": "Ruins of an old Flannish temple"
+        }
+      ],
       "gm": {
         "status": "draft"
       },
@@ -173,14 +221,13 @@
       "name": "Brackenford",
       "type": "town",
       "hotspot": "legend",
-      "pinned": true,
       "desc": "A village on the western end of the Vallorca Trade Road, west of the Brackenveil Forest. The Wardens last saw it emptied of its people — the survivors taken by {{npc:Isolde}} and her cult into the night.",
       "known": [
         "The Wardens' investigation of the village uncovered a Cult of Iuz operating beneath the Flannish Mound to the south.",
         "After Isolde's ceremony was disrupted, she returned to burn the Church of St. Cuthbert and lead the remaining villagers away. When the Wardens emerged the next morning, Brackenford was deserted."
       ],
       "connections": [
-        "[Brackenford Interactive Map](map-brackenford.html) — full location detail for the village.",
+        "[Brackenford Map](map-brackenford.html) — full location detail for the village.",
         "{{3|Flannish Mound}} — the Cult of Iuz ceremony site south of town."
       ],
       "npcs": [],
@@ -201,10 +248,16 @@
         "[[Jasper]] deciphered the scroll that opened the barrow's stone door using *Comprehend Languages*, and was nearly killed during the bandit ambush outside the stones after the Party emerged."
       ],
       "connections": [
-        "{{stoneford:12|The Weeping Stones, Stoneford}} — full entry with detailed notes lives on the Stoneford map.",
+        "[The Weeping Stones](map-stoneford.html#location-12) — full entry with detailed notes lives on the Stoneford map.",
         "[Chronicle I — Beneath the Weeping Stones](../chronicle-1.html#beneath-the-weeping-stones) — the barrow, Syfka's spirit, and the recovery of her bones."
       ],
       "npcs": [],
+      "images": [
+        {
+          "src": "../locations/weeping.jpg",
+          "caption": "The Weeping Stones"
+        }
+      ],
       "gm": {
         "notes": ["Cross-reference entry. Full data is in stoneford-locations.json id 12."],
         "status": "draft"
@@ -284,6 +337,30 @@
         "status": "draft"
       },
       "slug": "morrowick"
+    },
+    {
+      "id": 14,
+      "name": "Brackenveil Forest",
+      "type": "forest",
+      "desc": "The forest was where the bandit captain had escaped from the battle had at the {{iron-fang-watch|ruins of Iron Fang Watch}}.  The Wardens gave chase north through the thick forest.",
+      "pinned": "top",
+      "images": [
+        {
+          "src": "../locations/brackenveil.jpg",
+          "caption": "The Brakenveil Forest."
+        }
+      ],
+      "connections":
+        [
+          "{{iron-fang-watch|Iron Fang Watch}}",
+          "{{2|The Basilisk's Garden}} — encountered while following the bandit captain north through the forest.",
+          "{{abandoned-camp|Abandoned Camp}}",
+          "{{4|Rundown Camp}} — the {{npc:Black Rider}}'s logging camp hideout on the western side of the forest, where the Wardens were taken prisoner."
+
+
+
+        ],
+      "slug": "brackenveil-forest"
     }
   ]
 }

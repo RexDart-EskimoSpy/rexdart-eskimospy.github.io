@@ -3,7 +3,9 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "n",  "label": "The Northern Marches",      "href": "map-northern-marches.html", "type": "map" },
+    { "dir": "n",  "label": "Northern Reaches", "href": "map-gristmere-north.html", "type": "map" },
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
+    { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
     { "dir": "w",  "label": "The Old Flan Bridge",       "action": "open-location", "locationId": 19, "type": "ruin" },
     { "dir": "w",  "label": "The Roadside Standing Stone", "action": "open-location", "locationId": 21, "type": "standing_stone" },
     { "dir": "w",  "label": "Stoneford",                 "href": "map-stoneford.html", "type": "map" },

@@ -3,6 +3,8 @@
     "anchor_debug": true
   },
   "neighbors": [
+    { "dir": "n",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
     { "dir": "e", "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
     { "dir": "e", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
     { "dir": "e", "label": "Stoneford",           "href": "map-stoneford.html",   "type": "map" },

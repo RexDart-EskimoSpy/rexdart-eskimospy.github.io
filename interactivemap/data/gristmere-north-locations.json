@@ -9,8 +9,8 @@
     { "dir": "e",  "label": "Tinmere",        "action": "open-location", "locationId": 11, "type": "town" },
     { "dir": "se", "label": "Willip",        "href": "map-willip.html", "type": "map" },
     { "dir": "sw", "label": "Selbrook",       "action": "open-location", "locationId": 12, "type": "town", "edge": "corner" },
-    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map"}
-
+    { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" }
   ],
   "locations": [
     {
@@ -24,7 +24,7 @@
         "The Wardens were deputized by {{npc:Luella De Bethencourt|Bailiff De Bethencourt}} and investigated the missing drivers, the gnoll warband, and the Crown's Collector {{npc:Prentis Vole}}."
       ],
       "connections": [
-        "[Gristmere Interactive Map](map-gristmere.html) — full location detail for the town."
+        "[Gristmere Map](map-gristmere.html) — full location detail for the town."
       ],
       "npcs": [],
       "gm": {
@@ -43,7 +43,7 @@
         "The road west from Gristmere through the {{7|Ore Trade Road}} leads back to Morrowick."
       ],
       "connections": [
-        "[Morrowick Interactive Map](map-morrowick.html) — full location detail for the town."
+        "[Morrowick Map](map-morrowick.html) — full location detail for the town."
       ],
       "npcs": [],
       "gm": {
@@ -58,11 +58,11 @@
       "desc": "The dense forest north of Gristmere along the ore wagon trail. The town's mercenary posse made camp here — marked on this survey as the *Gristmere Mercenary Camp* — and was destroyed by {{npc:Huntmaster Vrak|Vrak's}} gnoll warband before the Wardens arrived.",
       "known": [
         "The Gristmere posse camp was established in a clearing within the forest. Only bones and wreckage remained when the Wardens found it.",
-        "The Wardens confronted {{npc:Huntmaster Vrak}} here. He surrendered and was permitted to leave with his people.",
+        "The Wardens lured {{npc:Huntmaster Vrak}} here from his base in {{4|Briarhollow Knolls}} by rebuilding part of the campsite again. He surrendered and was permitted to leave with his people.",
         "The bones of the Gristmere dead were gathered from the dens and buried near the road."
       ],
       "connections": [
-        "{{gristmere:18|Thistlemoor Forest, Gristmere}} — full entry with detailed notes lives on the Gristmere map.",
+        "[Thistlemoor Forest, Gristmere](map-gristmere.html#location-18) — Additional notes on the Thistlemoor Forest",
         "{{4|Briarhollow Knolls}} — the hollow north of the forest where Vrak's pack lived.",
         "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak)"
       ],
@@ -70,7 +70,21 @@
         {
           "name": "Huntmaster Vrak",
           "role": "Gnoll Warmaster",
-          "note": "Surrendered to the Wardens here. He owes [[Dell]] a debt on the battlefield."
+          "note": "Surrendered to the Wardens here after being lured back to the camp. He owes [[Dell]] a debt on the battlefield."
+        }
+      ],
+      "images": [
+        {
+          "src": "../locations/thistlemoor.jpg",
+          "caption": "The remains of the Gristmere Mercenary Camp in the Thistlemoor Forest."
+        },
+        {
+          "src": "../scenes/part-7-3.jpg",
+          "caption": "The Wardens fight Vrak's warband in the moonlit posse camp"
+        },
+        {
+          "src": "../scenes/part-7-4.jpg",
+          "caption": "Huntmaster Vrak kneels in surrender before the Wardens"
         }
       ],
       "gm": {
@@ -83,18 +97,31 @@
     {
       "id": 4,
       "name": "Briarhollow Knolls",
-      "type": "mine",
+      "type": "mountain",
       "desc": "The hilly mining region at the north of this map, source of the ore that drives Gristmere's economy. The Gristmere-controlled mining claims are marked here on the survey.",
       "known": [
         "{{npc:Huntmaster Vrak}} and his pack lived in a hollow here for years after the Greyhawk Wars — until agents of {{god:Iuz}} re-enslaved them two months before the Wardens arrived.",
         "The Wardens allowed Vrak and his family to leave, taking them south around Gristmere to find a new home."
       ],
       "connections": [
-        "{{gristmere:23|Briarhollow Knolls, Gristmere}} — full entry with detailed notes lives on the Gristmere map.",
+        "[Road To the Briarhollow Knolls](map-gristmere.html#location-23) — Explore the travels to the Briarhollow Knolls.",
         "{{5|The Bone Cairns}} — ancient cairns within the Knolls region.",
         "[Chronicle VII — The Hunt for Huntmaster Vrak](../chronicle-7.html#the-hunt-for-huntmaster-vrak)"
       ],
-      "npcs": [],
+      "npcs": [
+        {
+          "name": "Huntmaster Vrak",
+          "role": "Gnoll Warmaster",
+          "note": "A huge gnoll warrior who had lived peacefully in the Briarhollow Knolls for years before being re-enslaved by agents of Iuz two months ago. He surrendered to the Wardens and was permitted to leave with his people. He owes [[Dell]] a debt on the battlefield."
+        }
+      ],
+      "images": [
+        {
+          "src": "../scenes/part-7-5.jpg",
+          "caption": "Dell and Vrak face each other at the gnoll hollow while Vesper holds a watch badge",
+          "anchor": "top-right"
+        }
+      ],
       "gm": {
         "notes": ["Cross-reference entry. Full data is in gristmere-locations.json id 23."],
         "status": "draft"
@@ -128,10 +155,10 @@
         "The farm was attacked at night by gnolls led by {{npc:Skarn the Red Jawed}}. The barn was destroyed; the house was saved by the town's fire brigade.",
         "The Wardens arrived during the raid and fought off the gnolls. [[Theron]] appeared here and fought alongside them for the **first time**.",
         "[[Jacques]] administered rites for the two farmhands killed by {{npc:Skarn the Red Jawed|Skarn}}, and consoled {{npc:Sally Currin}}.",
-        "A Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property."
+        "Later, when the Wardens were returning from the {{briarhollow-knolls|Briarhollow Knolls}}, a Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property."
       ],
       "connections": [
-        "{{gristmere:15|Currin Farm, Gristmere}} — full entry with detailed notes lives on the Gristmere map.",
+        "[Currin Farm](map-gristmere.html#location-15) — Additional information can be found here",
         "[Chronicle VII — The Wild Hunt at Currin Farm](../chronicle-7.html#the-wild-hunt-at-currin-farm)"
       ],
       "npcs": [
@@ -141,9 +168,20 @@
           "note": "Wife and mother of the Currin family. Was present during the gnoll attack."
         },
         {
+          "name": "Robert Currin",
+          "role": "Farmer",
+          "note": "Husband and father. Was already framing the replacement barn when the Wardens returned to Gristmere. He accepted the Wardens' offer to take the Crown levy notice to Vole, as he feared he would murder Vole on the spot."
+        },
+        {
           "name": "Skarn the Red Jawed",
           "role": "Gnoll Raider",
           "note": "Led the raid on the farm. Killed by the Wardens during the attack."
+        }
+      ],
+      "images": [
+        {
+          "src": "../scenes/part-7-1.jpg",
+          "caption": "The Wardens fight alongside Theron against gnolls as the Currin Farm burns"
         }
       ],
       "gm": {
@@ -288,6 +326,28 @@
         "status": "draft"
       },
       "slug": "selbrook"
+    },
+    {
+      "id": 16,
+      "name": "Idina De Bauvais Attack",
+      "type": "landmark",
+      "desc": "The road north-east out of Gristmere leads toward the De Bauvais farmstead where the attack occurred.",
+      "known": [
+        "{{npc:Idina De Bauvais}} was attacked by gnolls in the night at her farm east of Gristmere. She was brought to the {{4|Plowing Rooster}} to recover."
+      ],
+      "connections": [
+        "[The Plowing Rooster](map-gristmere.html#location-4) — where Idina De Bauvais was taken to recover.",
+        "[North Gate](map-gristmere.html#location-2) — the road east passes through the town's outer edge."
+      ],
+      "npcs": [
+        {
+          "name": "Idina De Bauvais",
+          "role": "Farmer",
+          "note": "A farmer attacked by gnolls in the night at her farmstead east of Gristmere. She was brought to the Plowing Rooster to recover."
+        }
+      ],
+      "slug": "to-de-bauvais-farm"
     }
   ]
+  
 }

@@ -1,18 +1,20 @@
 {
   "config": {},
   "neighbors": [
-    { "dir": "w",  "label": "Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
+    { "dir": "w",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
     { "dir": "s", "label": "Willip",                 "href": "map-willip.html",            "type": "map" },
     { "dir": "n",  "label": "The Horned Lands", "action": "open-location", "locationId": "54", "type": "landmark" },
-    { "dir": "ne",  "label": "Occupied Shield Lands", "action": "open-location", "locationId": 5, "type": "landmark" }
+    { "dir": "ne",  "label": "Shield Lands", "action": "open-location", "locationId": 5, "type": "landmark" },
+    { "dir": "ne",  "label": "White Plume Mountains", "action": "open-location", "locationId": 59, "type": "mountain" }
   ],
   "locations": [
     {
+      "pinned": "top",
       "id": 1,
       "name": "The Northern Marches",
       "type": "landmark",
       "no_scroll": true,
-      "desc": "The northern frontier of the Kingdom of Furyondy, stretching from Gorsend east to the Nyr Dyv. Critwall stands as the last great Furyondian stronghold before the occupied Shield Lands. The road north from Willip passes through Gorsend and climbs toward Critwall Bridge, where the River Veng marks a border that shifts with the fortunes of war."
+      "desc": "The northern frontier of the Kingdom of Furyondy, stretching from Gorsend east to the {{48|Nyr Dyv}}. Critwall stands as the last great Furyondian stronghold before the occupied Shield Lands. The road north from Willip passes through Gorsend and climbs toward Critwall Bridge, where the River Veng marks a border that shifts with the fortunes of war."
     },
     {
       "id": 2,
@@ -20,22 +22,43 @@
       "type": "castle",
       "desc": "The great walled city at the Critwall Bridge over the River Veng — the principal crossing between Furyondy and the Shield Lands.",
       "known": [
-        "Osric, the Crown Agent, told the Wardens he would send word to Critwall that they were coming north from Willip.",
-        "Dell was among the thousands of refugees who crossed Critwall Bridge fleeing south ahead of the armies of Iuz during the Greyhawk Wars.",
-        "As the last refugees ran across, the allied forces of Furyondy held the bridge long enough for King Belvoir's men to destroy it — halting the invasion.",
-        "It was at Critwall Bridge that a young Theron sang, stiffening the Furyondian line. Dell witnessed it.",
+        "{{npc:Osric Dane|Osric, the Crown Agent}}, told the Wardens he would send word to Critwall that they were coming north from Willip.",
+        "[[Dell]] was among the thousands of refugees who crossed Critwall Bridge fleeing south ahead of the armies of Iuz during the Greyhawk Wars.",
+        "- As the last refugees ran across, the allied forces of Furyondy held the bridge long enough for {{npc:King Belvoir|King Belvoir's}} men to destroy it — halting the invasion.",
+        "- It was at {{3|Critwall Bridge}} that a young [[Theron]] sang, stiffening the Furyondian line. Dell witnessed it.",
         "The Knights of Holy Shielding under Lady Katarina of Walworth have held or recovered parts of this city."
+      ],
+      "connections": [
+        "{{3|Critwall Bridge}} - Site of the Battle of Critwall Bridge during the Greyhawk Wars."
       ]
     },
     {
       "id": 3,
       "name": "Critwall Bridge",
       "type": "landmark",
-      "desc": "The bridge over the River Veng at Critwall — once the principal crossing between Furyondy and the Shield Lands.",
+      "desc": "The bridge over the River Veng at {{2|Critwall}} — once the principal crossing between Furyondy and the {{5|Shield Lands}}.",
       "known": [
-        "Dell crossed this bridge as a child, fleeing south with his mother among thousands of refugees with the Army of Iuz on their tail.",
-        "King Belvoir's men destroyed the bridge to halt the invasion after the last refugees had crossed.",
-        "Theron's song at the bridge is a moment Dell has never forgotten."
+        "- [[Dell]] crossed this bridge as a child, fleeing south with his mother among thousands of refugees with the Army of Iuz on their tail.",
+        "- {{npc:King Belvoir|King Belvoir's}} men destroyed the bridge to halt the invasion after the last refugees had crossed.",
+        "- [[Theron]]'s song at the bridge is a moment Dell has never forgotten."
+      ],
+      "images": [
+        {
+          "src": "../scenes/part-7-2.jpg",
+          "caption": "Dell recalls Theron's song from the Battle of Critwall Bridge."
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Dell",
+          "role": "The Wardens",
+          "note": "During the Greyhawk Wars, Dell and his mother fled from the Army of Iuz across this bridge."
+        },
+        {
+          "name": "Theron",
+          "role": "The Wardens",
+          "note": "At the Battle of Critwall Bridge, he sang to rally the troops of Furyondy.  Dell will never forget his song."
+        }
       ]
     },
     {
@@ -44,28 +67,33 @@
       "type": "castle",
       "desc": "The principal town and capital of the Viscounty of the March. Viscount Luther Derwent rules it, and the Knights of the Hart keep a presence here. Walls, watchtowers and a large garrison make it a key stronghold against Iuz.",
       "known": [
-        "Osric described himself as a Crown Agent from the City of Gorsend.",
+        "{{npc:Osric}} described himself as a Crown Agent from the City of Gorsend.",
         "The grain convoy's ledger books tracked stores from villages westward toward Gorsend.",
         "Notable places include Castle Gorsend, the Hall of the Vigilant (a temple of Heironeous), the Iron Anvil forge and the Marcher's Rest inn."
       ]
     },
     {
       "id": 5,
-      "name": "Occupied Shield Lands",
+      "name": "Shield Lands",
       "type": "landmark",
-      "desc": "The Shield Lands — a confederation of nobles along the Nyr Dyv, long defended by knightly orders — were overrun by Iuz in the Greyhawk Wars. The Knights of Holy Shielding under Lady Katarina of Walworth have won back parts, including Critwall, but much remains in enemy hands. Many of its people live as refugees.",
+      "desc": "The Shield Lands — a confederation of nobles along the {{48|Nyr Dyv}}, long defended by knightly orders — were overrun by {{god:iuz|Iuz}} in the Greyhawk Wars. The Knights of Holy Shielding under Lady Katarina of Walworth have won back parts, including {{2|Critwall}}, but much remains in enemy hands. Many of its people live as refugees.",
       "known": [
-        "Dell is from the Shield Lands. He and his mother fled south across Critwall Bridge as refugees during the Greyhawk Wars, with the Army of Iuz on their tail. His goal is to defeat Iuz and free his ancestral lands.",
-        "Dell shared with Jacques that in the Shield Lands, the dead are often released by fire.",
-        "Theron fought at the Battle of Critwall Bridge with Furyondy. His song held the line long enough for the last refugees to cross.",
-        "Kessel Duchamp the bard told Dell he had traveled and played in the Shield Lands before the war drove him south."
+        "[[Dell]] is from the Shield Lands. He and his mother fled south across {{3|Critwall Bridge}} as refugees during the Greyhawk Wars, with the Army of Iuz on their tail. His goal is to defeat {{god:iuz|Iuz}} and free his ancestral lands.",
+        "- Dell shared with [[Jacques]] that in the Shield Lands, the dead are often released by fire.",
+        "Theron fought at the {{2|Battle of Critwall Bridge}} with Furyondy. His song held the line long enough for the last refugees to cross.",
+        "[[Kessel Duchamp]] the bard told Dell he had traveled and played in the Shield Lands before the war drove him south."
+      ],
+      "connections" : [
+        "{{59|White Plume Mountains}} - This mountain range resides further north-east.",
+        "{{2|Critwall}} - The great walled city of Critwall resides southwest of the Shield Lands.",
+        "{{3|Critwall Bridge}} - Site of the Battle of Critwall Bridge during the Greyhawk Wars."
       ]
     },
     {
       "id": 56,
       "name": "Admundfort",
       "type": "castle",
-      "desc": "An island fortress in the Nyr Dyv, held by Iuz."
+      "desc": "An island fortress in the {{48|Nyr Dyv}}, held by {{god:iuz|Iuz}}."
     },
     {
       "id": 6,
@@ -146,7 +174,7 @@
       "id": 21,
       "name": "Axeport",
       "type": "ruin",
-      "desc": "A razed port on the eastern Nyr Dyv shore."
+      "desc": "A razed port on the eastern {{48|Nyr Dyv}} shore."
     },
     {
       "id": 22,
@@ -259,7 +287,10 @@
       "type": "town",
       "no_scroll": true,
       "desc": "A small farming village along the Vallorca River — home to the Wardens.",
-      "href": "map-stoneford.html"
+      "href": "map-stoneford.html",
+      "connections": [
+        "[Map of Stoneford](map-stoneford.html)"
+      ]
     },
     {
       "id": 44,
@@ -267,7 +298,10 @@
       "type": "town",
       "no_scroll": true,
       "desc": "A town on the Vallorca with a thriving ore trade.",
-      "href": "map-morrowick.html"
+      "href": "map-morrowick.html",
+      "connections": [
+        "[Map of Morrowick](map-morrowick.html)"
+      ]
     },
     {
       "id": 45,
@@ -275,15 +309,21 @@
       "type": "town",
       "no_scroll": true,
       "desc": "A walled town on the Vallorca whose economy depends on ore from the Briarhollow Knolls.",
-      "href": "map-gristmere.html"
+      "href": "map-gristmere.html",
+      "connections": [
+        "[Map of Gristmere](map-gristmere.html)"
+      ]
     },
     {
       "id": 46,
       "name": "Willip",
       "type": "town",
       "no_scroll": true,
-      "desc": "A city on the Nyr Dyv at the mouth of the Vallorca.",
-      "href": "map-willip.html"
+      "desc": "A city on the {{48|Nyr Dyv}} at the mouth of the Vallorca.",
+      "href": "map-willip.html",
+      "connections": [
+        "[Map of Willip](map-willip.html)"
+      ]
     },
     {
       "id": 47,
@@ -298,31 +338,30 @@
       "name": "Nyr Dyv",
       "type": "water",
       "desc": "The Lake of Unknown Depths — the great inland sea at the heart of the Flanaess. The Vallorca River empties into it at Willip. Admundfort, held by Iuz, rises from its waters.",
-      "pinned": "bottom"
+      "connections": [
+        "{{46|Willip}} - The Vallorca River's mouth cuts right through this city."
+      ]
     },
     {
       "id": 49,
-      "name": "R. Veng",
+      "name": "Veng River",
       "type": "water",
       "pinned": "bottom"
     },
     {
       "id": 50,
       "name": "Stonetread Heights",
-      "type": "mountain",
-      "pinned": "bottom"
+      "type": "mountain"
     },
     {
       "id": 51,
       "name": "Dreadwood Thickets",
-      "type": "forest",
-      "pinned": "bottom"
+      "type": "forest"
     },
     {
       "id": 52,
       "name": "Stormcrag Hills",
-      "type": "mountain",
-      "pinned": "bottom"
+      "type": "mountain"
     },
     {
       "id": 53,
@@ -330,11 +369,14 @@
       "type": "mountain",
       "desc": "Ore-bearing knolls north of Morrowick and Gristmere.",
       "known": [
-        "Gristmere's economy depends heavily on ore from the Briarhollow Knolls.",
-        "Vrak and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of Iuz.",
-        "Rowan Roger-Reviers of Briarhollow Ore Traders paid the Wardens 80 gold for reopening the wagon trail."
+        "Gristmere's economy depends heavily on ore from the [Briarhollow Knolls](map-gristmere-north.html#location-4).",
+        "{{npc:Vrak}} and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of {{god:iuz|Iuz}}.",
+        "{{npc:Rowan Roger-Reviers}} of Briarhollow Ore Traders paid the Wardens 80 gold for reopening the wagon trail."
       ],
-      "pinned": "bottom"
+      "pinned": "bottom",
+      "connections": [
+        "[Map of Gristmere North Region](map-gristmere-north.html)"
+      ]
     },
     {
       "id": 54,
@@ -344,13 +386,15 @@
     },
     {
       "id": 55,
-      "name": "Thistlemoor",
+      "name": "Thistlemoor Forest",
       "type": "forest",
       "known": [
-        "The Wardens tracked the gnoll warband into the Thistlemoor Forest and defeated Huntmaster Vrak here.",
+        "The Wardens tracked the gnoll warband into the [Thistlemoor Forest](map-gristmere-north.html#location-3) and defeated Huntmaster Vrak here.",
         "The posse camp from Gristmere was decimated before the Wardens arrived. Dell built a small pyre for the dead."
       ],
-      "pinned": "bottom"
+      "connections": [
+        "[Map of Gristmere North Region](map-gristmere-north.html) - Where the Thistlemoor Forest is located."
+      ]
     },
     {
       "id": 57,
@@ -365,10 +409,18 @@
     },
     {
       "id": 58,
-      "name": "Brackenveil Wood",
+      "name": "Brackenveil Forest",
       "type": "forest",
       "known": [
-        "The Wardens found a garden of basilisk-petrified statues here, and the Black Rider's empty camp."
+        "The Wardens found a [garden of basilisk-petrified statues](map-brackenveil.html#location-2) here, and the {{npc:Black Rider}}'s [empty camp](map-brackenveil.html#location-5)."
+      ]
+    },
+    {
+      "id": 59,
+      "name": "White Plume Mountains",
+      "type": "mountain",
+      "known": [
+        "Further north-east, well into the {{5|Shield Lands}}, is the White Plume Mountains. [[Dell]] hopes to visit there one day."
       ]
     }
   ]
