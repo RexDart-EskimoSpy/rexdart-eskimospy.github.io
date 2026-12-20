@@ -1,0 +1,46 @@
+/* ==========================================================================
+   nav-icons.css
+   Nav icon background-images for pages inside interactivemap/.
+   URLs are relative to this file (interactivemap/css/), so ../../art/ resolves
+   to stoneford/art/.
+
+   This is the single source of truth for nav icon paths within the
+   interactivemap/ subtree. Do not duplicate these rules in map-page.css,
+   map-atlas.html, or any other file.
+
+   Loaded by:
+     - map-atlas.html   via <link rel="stylesheet" href="css/nav-icons.css">
+     - all map-*.html   via map-shell.js  <link rel="stylesheet"> injection
+
+   NOTE: icon for atlas may be added in the future. When ready, add the SVG to
+   stoneford/art/ and uncomment the rule below, then remove this note.
+   ========================================================================== */
+
+/* nav a[href="map-atlas.html"]::before { background-image: url(../../art/icon-atlas.svg) } */
+
+nav a[href="../index.html"]::before,
+#mobile-nav nav a[href="../index.html"]::before     { background-image: url(../../art/icon-hall.svg) }
+
+nav a[href="../chronicle.html"]::before,
+#mobile-nav nav a[href="../chronicle.html"]::before { background-image: url(../../art/icon-chronicle.svg) }
+
+nav a[href="../party.html"]::before,
+#mobile-nav nav a[href="../party.html"]::before     { background-image: url(../../art/icon-party.svg) }
+
+nav a[href="../npcs.html"]::before,
+#mobile-nav nav a[href="../npcs.html"]::before      { background-image: url(../../art/icon-npcs.svg) }
+
+nav a[href="../locations.html"]::before,
+#mobile-nav nav a[href="../locations.html"]::before { background-image: url(../../art/icon-locations.svg) }
+
+nav a[href="../maps.html"]::before,
+#mobile-nav nav a[href="../maps.html"]::before      { background-image: url(../../art/icon-maps.svg) }
+
+nav a[href="../handouts.html"]::before,
+#mobile-nav nav a[href="../handouts.html"]::before  { background-image: url(../../art/icon-handouts.svg) }
+
+nav a[href="../lore.html"]::before,
+#mobile-nav nav a[href="../lore.html"]::before      { background-image: url(../../art/icon-lore.svg) }
+
+nav a[href="../gods.html"]::before,
+#mobile-nav nav a[href="../gods.html"]::before      { background-image: url(../../art/icon-gods.svg) }

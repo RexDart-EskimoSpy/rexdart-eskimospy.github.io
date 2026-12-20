@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Map Atlas – The Wardens of Stoneford</title>
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="css/nav-icons.css">
 <style>
   /*
     Atlas grid — 3 rows, 6 columns:
@@ -72,17 +73,7 @@
     margin-top: 4px;
   }
 
-  /* Nav icon fix: atlas lives in interactivemap/ but style.css icon rules match
-     href="maps.html" (no ../). Override to match the actual href used here. */
-  nav a[href="../index.html"]::before    { background-image: url(../art/icon-hall.svg) }
-  nav a[href="../chronicle.html"]::before{ background-image: url(../art/icon-chronicle.svg) }
-  nav a[href="../party.html"]::before    { background-image: url(../art/icon-party.svg) }
-  nav a[href="../npcs.html"]::before     { background-image: url(../art/icon-npcs.svg) }
-  nav a[href="../locations.html"]::before{ background-image: url(../art/icon-locations.svg) }
-  nav a[href="../maps.html"]::before     { background-image: url(../art/icon-maps.svg) }
-  nav a[href="../handouts.html"]::before { background-image: url(../art/icon-handouts.svg) }
-  nav a[href="../lore.html"]::before     { background-image: url(../art/icon-lore.svg) }
-  nav a[href="../gods.html"]::before     { background-image: url(../art/icon-gods.svg) }
+  /* Nav icons: loaded via css/nav-icons.css (linked in <head>) — do not add them here. */
 
   /* ── Responsive ── */
   @media (max-width: 860px) {

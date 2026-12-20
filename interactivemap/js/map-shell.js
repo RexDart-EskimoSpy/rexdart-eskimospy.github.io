@@ -127,6 +127,19 @@ const ALL_MAPS = [
     '<a href="../lore.html">World Lore</a>' +
     '<a href="../gods.html">The Gods</a>';
 
+  /* ---- Nav icon stylesheet -----------------------------------------------
+     css/nav-icons.css is the single source of truth for nav icon paths.
+     Inject it as a <link> so the browser resolves URLs relative to the HTML
+     file (always in interactivemap/), making ../art/ the correct path.
+     Do not duplicate icon rules in map-page.css or any inline <style> block.
+     ---------------------------------------------------------------------- */
+  (function () {
+    var l = document.createElement('link');
+    l.rel  = 'stylesheet';
+    l.href = 'css/nav-icons.css';
+    document.head.appendChild(l);
+  })();
+
   /* ---- Map-picker: build entry list HTML --------------------------------- */
   /* Separators:
      - After the Atlas entry (between atlas and the interactive maps)

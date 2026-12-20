@@ -170,16 +170,7 @@ header p a:hover { color: #fff; opacity: 1; }
 }
 #mobile-nav-backdrop.open { display: block; }
 
-/* ---- Icons for mobile nav flyout links (hrefs are relative to interactivemap/) */
-#mobile-nav nav a[href="../index.html"]::before    { background-image: url(../art/icon-hall.svg); }
-#mobile-nav nav a[href="../chronicle.html"]::before{ background-image: url(../art/icon-chronicle.svg); }
-#mobile-nav nav a[href="../party.html"]::before    { background-image: url(../art/icon-party.svg); }
-#mobile-nav nav a[href="../npcs.html"]::before     { background-image: url(../art/icon-npcs.svg); }
-#mobile-nav nav a[href="../locations.html"]::before{ background-image: url(../art/icon-locations.svg); }
-#mobile-nav nav a[href="../maps.html"]::before     { background-image: url(../art/icon-maps.svg); }
-#mobile-nav nav a[href="../handouts.html"]::before { background-image: url(../art/icon-handouts.svg); }
-#mobile-nav nav a[href="../lore.html"]::before     { background-image: url(../art/icon-lore.svg); }
-#mobile-nav nav a[href="../gods.html"]::before     { background-image: url(../art/icon-gods.svg); }
+/* Nav flyout icons are injected by map-shell.js (NAV_ICON_STYLES) — do not add them here. */
 
 @media (max-width: 640px) {
   /* Gutters handled by .map-gutter siblings; no extra margin needed here */
