@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T02:52:57Z",
+  "generated": "2026-12-20T03:05:56Z",
   "npcs": [
     {
       "id": "jasper",
@@ -79,7 +79,10 @@
       "bio": "Operator and face of the Old Lantern House, the gambling house on the edge of Stoneford.",
       "last": "In Stoneford",
       "aliases": [
-        "Maud \"Three-Penny\" Kress"
+        "Maud \"Three-Penny\" Kress",
+        "Maud Kress",
+        "Three-Penny Kress",
+        "Three-Penny"
       ],
       "kind": ""
     },

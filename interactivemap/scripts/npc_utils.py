@@ -50,6 +50,7 @@ def npc_aliases(name):
     Handles:
       - Title prefix removal:   "Brother Aldred"              → ["Aldred"]
       - Comma epithet:          "Ser Caldus, the Black Rider"  → ["the Black Rider", "Black Rider", "Ser Caldus the Black Rider", "Caldus", "Ser Caldus"]
+      - Quoted nickname:        'Maud "Three-Penny" Kress'     → ["Maud Kress", "Three-Penny Kress", "Three-Penny"]
       - Roman numeral suffix:   "Brother Jacques IV"           → ["Brother Jacques", "Jacques"]
       - 'The' prefix:           "The Frankl Family"            → ["Frankl Family"]  (no title strip)
       - 'X the Y' epithet:      "Skarn the Red Jawed"          → ["Skarn"]
@@ -57,6 +58,7 @@ def npc_aliases(name):
         (heuristic: '<word> and <word> <surname>' pattern)
     Does NOT strip titles from group/family names (detected by trailing
     "Family", "Household", "Group", "Clan", "Company", "Band").
+    Duplicates are removed (order-preserving) before returning.
     """
     aliases = []
 
@@ -75,6 +77,16 @@ def npc_aliases(name):
                 aliases.append(epithet[4:].strip())
             # No-comma concatenation: "Ser Caldus the Black Rider"
             aliases.append(f'{comma_base} {epithet}')
+
+    # Quoted nickname: 'Maud "Three-Penny" Kress' → ["Maud Kress", "Three-Penny Kress", "Three-Penny"]
+    nick_m = re.match(r'^(.+?)\s+"([^"]+)"\s+(.+)$', working)
+    if nick_m:
+        first_part, nickname, last_part = nick_m.group(1), nick_m.group(2), nick_m.group(3)
+        aliases.append(f'{first_part} {last_part}')   # Maud Kress
+        aliases.append(f'{nickname} {last_part}')     # Three-Penny Kress
+        aliases.append(nickname)                       # Three-Penny
+        seen = dict.fromkeys(aliases)
+        return list(seen)
 
     # Strip roman numeral suffix: "Brother Jacques IV" → "Brother Jacques"
     roman_stripped = ROMAN_SUFFIX.sub('', working).strip()
@@ -108,7 +120,9 @@ def npc_aliases(name):
     if any(working.lower().endswith(s) for s in GROUP_SUFFIXES):
         if comma_base:
             aliases.append(comma_base)
-        return aliases
+        # Deduplicate (order-preserving)
+        seen = dict.fromkeys(aliases)
+        return list(seen)
 
     # Title prefix stripping — strip the first matching prefix only
     for title in TITLE_PREFIXES:
