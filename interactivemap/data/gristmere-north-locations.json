@@ -202,7 +202,7 @@
         "{{npc:Ferrin Cambray}}, the sole survivor of the first gnoll attack on the wagon drivers, was found near this road."
       ],
       "connections": [
-        "{{gristmere:17|Road to Briarhollow Knolls, Gristmere}} — full entry lives on the Gristmere map.",
+        "[Road to Briarhollow Knolls, Gristmere](map-gristmere.html#location-17) — full entry lives on the Gristmere map.",
         "{{3|Thistlemoor Forest}} — the forest camp north of Gristmere along this road.",
         "{{4|Briarhollow Knolls}} — the mining region at the end of the road north."
       ],
@@ -218,7 +218,7 @@
       "type": "landmark",
       "desc": "The site on the Ore Trade Road marked on this survey as the *Ferrin Cambray Attack* — where the ore wagon posse was ambushed by {{npc:Huntmaster Vrak|Vrak's}} gnolls. {{npc:Ferrin Cambray}} was the sole survivor.",
       "known": [
-        "{{npc:Ferrin Cambray}}, a Gristmere town guard, was the only person to survive the initial gnoll attack on the wagon posse. He was found wounded near the road and brought back to the {{gristmere:4|Plowing Rooster}} to recover.",
+        "{{npc:Ferrin Cambray}}, a Gristmere town guard, was the only person to survive the initial gnoll attack on the wagon posse. He was found wounded near the road and brought back to the [Plowing Rooster](map-gristmere.html#location-4) to recover.",
         "The ambush site lies between Gristmere and the Thistlemoor Forest along the Ore Trade Road."
       ],
       "connections": [

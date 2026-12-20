@@ -830,7 +830,7 @@
     {
       "id": 23,
       "name": "Briarhollow Knolls",
-      "type": "mine",
+      "type": "mountain",
       "images": [
         {
           "src": "../scenes/part-7-5.jpg",
