@@ -1,5 +1,7 @@
 {
-  "config": {},
+  "config": {
+    "anchor_debug": true
+  },
   "neighbors": [
     { "dir": "w",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
     { "dir": "s", "label": "Willip",                 "href": "map-willip.html",            "type": "city" },
@@ -45,7 +47,8 @@
       "images": [
         {
           "src": "../scenes/part-7-2.jpg",
-          "caption": "Dell recalls Theron's song from the Battle of Critwall Bridge."
+          "caption": "Dell recalls Theron's song from the Battle of Critwall Bridge.",
+          "anchor": "top"
         }
       ],
       "npcs": [

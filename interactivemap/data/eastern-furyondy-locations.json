@@ -1,5 +1,7 @@
 {
-  "config": {},
+  "config": {
+    "anchor_debug": true
+  },
   "neighbors": [
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
     { "dir": "e",  "label": "Willip",               "href": "map-willip.html",           "type": "city" }
