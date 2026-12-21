@@ -1,0 +1,286 @@
+{
+  "config": {},
+  "neighbors": [
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
+    { "dir": "e",  "label": "Willip",               "href": "map-willip.html",           "type": "city" }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "Eastern Furyondy Region",
+      "type": "landmark",
+      "pinned": "top",
+      "no_scroll": true,
+      "desc": "The heartland of the Wardens' travels — from the Vallorca River valley in the centre, east to Willip and the Nyr Dyv, west to the Stormcrag Hills and the Wolfsrun Forest. Stoneford, Brackenford, Morrowick, Gristmere and Willip are all in this region, connected by the road along the Vallorca."
+    },
+    {
+      "id": 2,
+      "name": "Stoneford",
+      "type": "village",
+      "no_scroll": true,
+      "desc": "A small farming village along the Vallorca River — home to the Wardens.",
+      "href": "map-stoneford.html"
+    },
+    {
+      "id": 3,
+      "name": "Brackenford",
+      "type": "village",
+      "no_scroll": true,
+      "desc": "A village west of Stoneford on the Vallorca. The Wardens last found it emptied of its people.",
+      "href": "map-brackenford.html"
+    },
+    {
+      "id": 4,
+      "name": "Morrowick",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A town on the Vallorca east of Stoneford with a thriving ore trade.",
+      "href": "map-morrowick.html"
+    },
+    {
+      "id": 5,
+      "name": "Gristmere",
+      "type": "town",
+      "no_scroll": true,
+      "desc": "A walled town further east along the Vallorca, whose economy depends on ore from the Briarhollow Knolls.",
+      "href": "map-gristmere.html"
+    },
+    {
+      "id": 6,
+      "name": "Willip",
+      "type": "city",
+      "no_scroll": true,
+      "desc": "A city on the Nyr Dyv at the mouth of the Vallorca.",
+      "href": "map-willip.html"
+    },
+    {
+      "id": 7,
+      "name": "Harrowstead",
+      "type": "town",
+      "known": [
+        "The grain convoy was to pass through Kelbrook after Stoneford, then back east toward Harrowstead."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Kelbrook",
+      "type": "town",
+      "known": [
+        "The grain convoy was to pass through Kelbrook after Stoneford."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Thistlemoor",
+      "type": "forest",
+      "known": [
+        "The Wardens tracked the gnoll warband into the Thistlemoor Forest and defeated them here.",
+        "The posse camp from Gristmere was decimated before the Wardens arrived. Dell built a small pyre for the dead."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Briarhollow Knolls",
+      "type": "mountain",
+      "known": [
+        "Gristmere's economy depends heavily on ore from the Briarhollow Knolls.",
+        "Vrak and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of Iuz.",
+        "Rowan Roger-Reviers of Briarhollow Ore Traders paid the Wardens 80 gold for reopening the wagon trail."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Crypt of 100 Kings",
+      "type": "ruin",
+      "known": [
+        "The resting place of Flan kings, south of Morrowick. After the Wardens left, it sank back into the ground.",
+        "The lower gallery held 16 esteemed warriors — the most trusted men and women of the Flannish kings.",
+        "The Wardens defeated an Iuz grave-robbing party called The Seekers here."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Temple of the Silent Gods",
+      "type": "temple"
+    },
+    {
+      "id": 13,
+      "name": "Sepulcher of St. Erris",
+      "type": "temple"
+    },
+    {
+      "id": 14,
+      "name": "Vinters Rest",
+      "type": "inn"
+    },
+    {
+      "id": 15,
+      "name": "Tinmere",
+      "type": "town"
+    },
+    {
+      "id": 16,
+      "name": "Wailing Copse",
+      "type": "forest"
+    },
+    {
+      "id": 17,
+      "name": "Ironroot Grove",
+      "type": "forest"
+    },
+    {
+      "id": 18,
+      "name": "Greyfen Bluffs",
+      "type": "mountain"
+    },
+    {
+      "id": 19,
+      "name": "The Bone Cairns",
+      "type": "ruin"
+    },
+    {
+      "id": 20,
+      "name": "House of Seven Doors",
+      "type": "ruin"
+    },
+    {
+      "id": 21,
+      "name": "Weeping Monastery",
+      "type": "temple"
+    },
+    {
+      "id": 22,
+      "name": "Blackbriar Stand",
+      "type": "forest"
+    },
+    {
+      "id": 23,
+      "name": "Ravenshire",
+      "type": "town"
+    },
+    {
+      "id": 24,
+      "name": "The Warlord's Ossuary",
+      "type": "ruin"
+    },
+    {
+      "id": 25,
+      "name": "Hanging Pillars of St. Aethein",
+      "type": "landmark"
+    },
+    {
+      "id": 26,
+      "name": "Iron Fang Watch",
+      "type": "castle"
+    },
+    {
+      "id": 27,
+      "name": "Brackenveil Wood",
+      "type": "forest",
+      "known": [
+        "The Wardens found a garden of basilisk-petrified statues here, and the Black Rider's empty camp."
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Lycmere",
+      "type": "town"
+    },
+    {
+      "id": 29,
+      "name": "Fairhallow",
+      "type": "town"
+    },
+    {
+      "id": 30,
+      "name": "Oakenshire",
+      "type": "town"
+    },
+    {
+      "id": 31,
+      "name": "Barleyholt",
+      "type": "town"
+    },
+    {
+      "id": 32,
+      "name": "Dunnmere",
+      "type": "town"
+    },
+    {
+      "id": 33,
+      "name": "Dunford Hallow",
+      "type": "town"
+    },
+    {
+      "id": 34,
+      "name": "Ashenhall",
+      "type": "town"
+    },
+    {
+      "id": 35,
+      "name": "Fenwatch",
+      "type": "town"
+    },
+    {
+      "id": 36,
+      "name": "Gloamhallow",
+      "type": "ruin"
+    },
+    {
+      "id": 37,
+      "name": "Sunken Chapel of the Veil",
+      "type": "temple"
+    },
+    {
+      "id": 38,
+      "name": "Oakshadow Vale",
+      "type": "landmark"
+    },
+    {
+      "id": 39,
+      "name": "Stormcrag Hills",
+      "type": "mountain"
+    },
+    {
+      "id": 40,
+      "name": "Stonetread Heights",
+      "type": "mountain"
+    },
+    {
+      "id": 41,
+      "name": "Dreadwood Thickets",
+      "type": "forest"
+    },
+    {
+      "id": 42,
+      "name": "Wolfsrun Forest",
+      "type": "forest"
+    },
+    {
+      "id": 43,
+      "name": "Embercrest Hills",
+      "type": "mountain"
+    },
+    {
+      "id": 44,
+      "name": "Greenwood Verge",
+      "type": "forest"
+    },
+    {
+      "id": 45,
+      "name": "The Barrow Fens",
+      "type": "landmark"
+    },
+    {
+      "id": 46,
+      "name": "Hollowmere Wilds",
+      "type": "forest"
+    },
+    {
+      "id": 47,
+      "name": "Vallorca River",
+      "type": "water",
+      "desc": "The Vallorca River flows east from the highlands through Brackenford, Stoneford, Morrowick, and Gristmere before turning south toward Willip and the Nyr Dyv."
+    }
+  ]
+}

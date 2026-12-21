@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map Atlas – The Wardens of Stoneford</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="css/nav-icons.css">
+<style>
+  /*
+    Atlas grid — 3 rows, 6 columns:
+      Row 1: Northern Marches (full width)
+      Row 2: Eastern Furyondy (cols 1-3) | Gristmere North (cols 4-6)
+      Row 3: BF | BV | SF | MW | GR | WP
+  */
+  .atlas {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: auto auto auto;
+    gap: 16px;
+  }
+  .atlas-nm { grid-column: 1 / 7; grid-row: 1; }
+  .atlas-ef { grid-column: 1 / 4; grid-row: 2; }
+  .atlas-gn { grid-column: 4 / 7; grid-row: 2; }
+  .atlas-bf { grid-column: 1;     grid-row: 3; }
+  .atlas-bv { grid-column: 2;     grid-row: 3; }
+  .atlas-sf { grid-column: 3;     grid-row: 3; }
+  .atlas-mw { grid-column: 4;     grid-row: 3; }
+  .atlas-gr { grid-column: 5;     grid-row: 3; }
+  .atlas-wp { grid-column: 6;     grid-row: 3; }
+
+  /* Cover-crop all images to equal height */
+  .atlas .card img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+  }
+  /* Wide spanning maps get a shallower cinematic crop */
+  .atlas-nm .card img,
+  .atlas-ef .card img,
+  .atlas-gn .card img {
+    aspect-ratio: 16 / 5;
+  }
+  /* Regional overviews get an italic subtitle */
+  .atlas-nm .kind,
+  .atlas-ef .kind,
+  .atlas-gn .kind {
+    font-style: italic;
+  }
+
+  /* Suppress underlines on card link content */
+  .atlas a.card {
+    text-decoration: none;
+  }
+
+  /* Ribbon link: inherit the cream color of the header <p> ribbon */
+  header p a {
+    color: inherit;
+    text-decoration: none;
+  }
+  header p a:hover {
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  /* Compass note below the grid */
+  .atlas-note {
+    text-align: center;
+    font-family: 'IM Fell English SC', Georgia, serif;
+    font-size: 15px;
+    color: var(--crimson);
+    margin-top: 4px;
+  }
+
+  /* Nav icons: loaded via css/nav-icons.css (linked in <head>) — do not add them here. */
+
+  /* ── Responsive ── */
+  @media (max-width: 860px) {
+    .atlas {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    /* Row 1: Northern Marches full width */
+    .atlas-nm { grid-column: 1 / 3; grid-row: 1; }
+    /* Row 2: regional overviews side by side */
+    .atlas-ef { grid-column: 1;     grid-row: 2; }
+    .atlas-gn { grid-column: 2;     grid-row: 2; }
+    /* Rows 3–5: west column | east column (top=west, bottom=east) */
+    .atlas-bf { grid-column: 1;     grid-row: 3; }
+    .atlas-mw { grid-column: 2;     grid-row: 3; }
+    .atlas-bv { grid-column: 1;     grid-row: 4; }
+    .atlas-gr { grid-column: 2;     grid-row: 4; }
+    .atlas-sf { grid-column: 1;     grid-row: 5; }
+    .atlas-wp { grid-column: 2;     grid-row: 5; }
+    .atlas-ef .card img,
+    .atlas-gn .card img { aspect-ratio: 4 / 3; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>The Wardens of Stoneford</h1>
+  <p><a href="../maps.html">Map Room</a> &#8212; <strong>Atlas</strong></p>
+  <nav aria-label="Pages">
+    <a href="../index.html">Great Hall</a>
+    <a href="../chronicle.html">The Chronicle</a>
+    <a href="../party.html">The Party</a>
+    <a href="../npcs.html">Persons of Note</a>
+    <a href="../locations.html">Locations</a>
+    <a href="../maps.html">Map Room</a>
+    <a href="../handouts.html">Handouts</a>
+    <a href="../lore.html">World Lore</a>
+    <a href="../gods.html">The Gods</a>
+  </nav>
+</header>
+<main>
+  <section>
+    <h2>Map Atlas</h2>
+    <p class="note">The known lands of the Wardens, arranged by geography. Select a map to open it.</p>
+
+    <div class="atlas">
+
+      <!-- Row 1: Northern Marches (full width) -->
+      <div class="atlas-nm">
+        <a class="card" href="map-northern-marches.html">
+          <img src="../maps/northern-marches.jpg" alt="Map: The Northern Marches">
+          <div class="body">
+            <h3>The Northern Marches</h3>
+            <p class="kind">Regional overview — northern frontier of Furyondy</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Row 2: Eastern Furyondy (west half) | Gristmere North (east half) -->
+      <div class="atlas-ef">
+        <a class="card" href="map-eastern-furyondy.html">
+          <img src="../maps/eastern-furyondy.jpg" alt="Map: Eastern Furyondy">
+          <div class="body">
+            <h3>Eastern Furyondy</h3>
+            <p class="kind">Regional overview</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="atlas-gn">
+        <a class="card" href="map-gristmere-north.html">
+          <img src="../maps/gristmere-north.jpg" alt="Map: Gristmere, Northern Reaches">
+          <div class="body">
+            <h3>Gristmere North</h3>
+            <p class="kind">Briarhollow Knolls &amp; Northern Reaches</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Row 3: West-to-East spine -->
+      <div class="atlas-bf">
+        <a class="card" href="map-brackenford.html">
+          <img src="../maps/brackenford.jpg" alt="Map: Brackenford">
+          <div class="body">
+            <h3>Brackenford</h3>
+            <p class="kind">Village on the Vallorca</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="atlas-bv">
+        <a class="card" href="map-brackenveil.html">
+          <img src="../maps/brackenveil.jpg" alt="Map: Brackenveil Region">
+          <div class="body">
+            <h3>Brackenveil</h3>
+            <p class="kind">Forest &amp; Trade Road</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="atlas-sf">
+        <a class="card" href="map-stoneford.html">
+          <img src="../maps/stoneford.jpg" alt="Map: Stoneford">
+          <div class="body">
+            <h3>Stoneford</h3>
+            <p class="kind">Home of the Wardens</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="atlas-mw">
+        <a class="card" href="map-morrowick.html">
+          <img src="../maps/morrowick.jpg" alt="Map: Morrowick">
+          <div class="body">
+            <h3>Morrowick</h3>
+            <p class="kind">Town on the Vallorca</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="atlas-gr">
+        <a class="card" href="map-gristmere.html">
+          <img src="../maps/gristmere.jpg" alt="Map: Gristmere">
+          <div class="body">
+            <h3>Gristmere</h3>
+            <p class="kind">Walled ore-trade town</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="atlas-wp">
+        <a class="card" href="map-willip.html">
+          <img src="../maps/willip.jpg" alt="Map: Willip">
+          <div class="body">
+            <h3>Willip</h3>
+            <p class="kind">City on the Nyr Dyv</p>
+          </div>
+        </a>
+      </div>
+
+    </div><!-- /.atlas -->
+
+    <p class="atlas-note">&#8592; West &nbsp;&mdash;&nbsp; East &#8594;</p>
+
+  </section>
+</main>
+<footer><p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p></footer>
+</body>
+</html>

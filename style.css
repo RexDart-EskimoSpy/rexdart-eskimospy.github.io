@@ -192,6 +192,7 @@ nav a[href="maps.html"]::before,.home a[href="maps.html"]::before{background-ima
 nav a[href="handouts.html"]::before,.home a[href="handouts.html"]::before{background-image:url(art/icon-handouts.svg)}
 nav a[href="lore.html"]::before,.home a[href="lore.html"]::before{background-image:url(art/icon-lore.svg)}
 nav a[href="gods.html"]::before,.home a[href="gods.html"]::before{background-image:url(art/icon-gods.svg)}
+nav a[href="interactivemap/map-atlas.html"]::before{background-image:url(art/icon-atlas.svg)}
 
 /* ---- 16. The Flan Tongue ------------------------------------------------ */
 .verse{list-style:none;margin:18px 0 0;padding:0}

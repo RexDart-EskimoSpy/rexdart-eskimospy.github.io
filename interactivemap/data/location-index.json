@@ -1,0 +1,1120 @@
+{
+  "generated": "2026-12-18T19:34:30Z",
+  "brackenford": {
+    "the-crooked-oar-inn": {
+      "id": 1,
+      "name": "The Crooked Oar Inn"
+    },
+    "1": {
+      "slug": "the-crooked-oar-inn",
+      "name": "The Crooked Oar Inn"
+    },
+    "crooked-oar-inn": {
+      "id": 1,
+      "name": "The Crooked Oar Inn"
+    },
+    "crooked-oar-tavern": {
+      "id": 2,
+      "name": "Crooked Oar Tavern"
+    },
+    "2": {
+      "slug": "crooked-oar-tavern",
+      "name": "Crooked Oar Tavern"
+    },
+    "church-of-st-cuthbert": {
+      "id": 3,
+      "name": "Church of St. Cuthbert"
+    },
+    "3": {
+      "slug": "church-of-st-cuthbert",
+      "name": "Church of St. Cuthbert"
+    },
+    "rectory": {
+      "id": 4,
+      "name": "Rectory"
+    },
+    "4": {
+      "slug": "rectory",
+      "name": "Rectory"
+    },
+    "the-flannish-mound": {
+      "id": 5,
+      "name": "The Flannish Mound"
+    },
+    "5": {
+      "slug": "the-flannish-mound",
+      "name": "The Flannish Mound"
+    },
+    "flannish-mound": {
+      "id": 5,
+      "name": "The Flannish Mound"
+    },
+    "the-elders-home": {
+      "id": 6,
+      "name": "The Elder's Home"
+    },
+    "6": {
+      "slug": "the-elders-home",
+      "name": "The Elder's Home"
+    },
+    "elders-home": {
+      "id": 6,
+      "name": "The Elder's Home"
+    },
+    "widow-gormans-house": {
+      "id": 7,
+      "name": "Widow Gorman's House"
+    },
+    "7": {
+      "slug": "widow-gormans-house",
+      "name": "Widow Gorman's House"
+    },
+    "riverwardens-lodge": {
+      "id": 8,
+      "name": "Riverwarden's Lodge"
+    },
+    "8": {
+      "slug": "riverwardens-lodge",
+      "name": "Riverwarden's Lodge"
+    },
+    "the-copse-south-of-town": {
+      "id": 9,
+      "name": "The Copse South of Town"
+    },
+    "9": {
+      "slug": "the-copse-south-of-town",
+      "name": "The Copse South of Town"
+    },
+    "copse-south-of-town": {
+      "id": 9,
+      "name": "The Copse South of Town"
+    },
+    "brackenford": {
+      "id": 10,
+      "name": "Brackenford"
+    },
+    "10": {
+      "slug": "brackenford",
+      "name": "Brackenford"
+    },
+    "river-vallorca": {
+      "id": 11,
+      "name": "River Vallorca"
+    },
+    "11": {
+      "slug": "river-vallorca",
+      "name": "River Vallorca"
+    }
+  },
+  "gristmere": {
+    "gristmere": {
+      "id": 1,
+      "name": "Gristmere"
+    },
+    "1": {
+      "slug": "gristmere",
+      "name": "Gristmere"
+    },
+    "north-gate": {
+      "id": 2,
+      "name": "North Gate"
+    },
+    "2": {
+      "slug": "north-gate",
+      "name": "North Gate"
+    },
+    "southwest-gate": {
+      "id": 3,
+      "name": "Southwest Gate"
+    },
+    "3": {
+      "slug": "southwest-gate",
+      "name": "Southwest Gate"
+    },
+    "the-plowing-rooster": {
+      "id": 4,
+      "name": "The Plowing Rooster"
+    },
+    "4": {
+      "slug": "the-plowing-rooster",
+      "name": "The Plowing Rooster"
+    },
+    "plowing-rooster": {
+      "id": 4,
+      "name": "The Plowing Rooster"
+    },
+    "bailiffs-office": {
+      "id": 5,
+      "name": "Bailiff's Office"
+    },
+    "5": {
+      "slug": "bailiffs-office",
+      "name": "Bailiff's Office"
+    },
+    "the-weighing-house": {
+      "id": 6,
+      "name": "The Weighing House"
+    },
+    "6": {
+      "slug": "the-weighing-house",
+      "name": "The Weighing House"
+    },
+    "weighing-house": {
+      "id": 6,
+      "name": "The Weighing House"
+    },
+    "market-square": {
+      "id": 7,
+      "name": "Market Square"
+    },
+    "7": {
+      "slug": "market-square",
+      "name": "Market Square"
+    },
+    "briarhollow-ore-traders": {
+      "id": 8,
+      "name": "Briarhollow Ore Traders"
+    },
+    "8": {
+      "slug": "briarhollow-ore-traders",
+      "name": "Briarhollow Ore Traders"
+    },
+    "bull-ores-co": {
+      "id": 9,
+      "name": "Bull Ores Co."
+    },
+    "9": {
+      "slug": "bull-ores-co",
+      "name": "Bull Ores Co."
+    },
+    "arrow-herbs": {
+      "id": 10,
+      "name": "Arrow Herbs"
+    },
+    "10": {
+      "slug": "arrow-herbs",
+      "name": "Arrow Herbs"
+    },
+    "hungry-stag-leather-shop": {
+      "id": 11,
+      "name": "Hungry Stag Leather Shop"
+    },
+    "11": {
+      "slug": "hungry-stag-leather-shop",
+      "name": "Hungry Stag Leather Shop"
+    },
+    "cracked-leather-works": {
+      "id": 12,
+      "name": "Cracked Leather Works"
+    },
+    "12": {
+      "slug": "cracked-leather-works",
+      "name": "Cracked Leather Works"
+    },
+    "paschals-remedies": {
+      "id": 13,
+      "name": "Paschal's Remedies"
+    },
+    "13": {
+      "slug": "paschals-remedies",
+      "name": "Paschal's Remedies"
+    },
+    "town-stables": {
+      "id": 14,
+      "name": "Town Stables"
+    },
+    "14": {
+      "slug": "town-stables",
+      "name": "Town Stables"
+    },
+    "currin-farm": {
+      "id": 15,
+      "name": "Currin Farm"
+    },
+    "15": {
+      "slug": "currin-farm",
+      "name": "Currin Farm"
+    },
+    "to-de-bauvais-farm": {
+      "id": 16,
+      "name": "To De Bauvais Farm"
+    },
+    "16": {
+      "slug": "to-de-bauvais-farm",
+      "name": "To De Bauvais Farm"
+    },
+    "road-to-briarhollow-knolls": {
+      "id": 17,
+      "name": "Road to Briarhollow Knolls"
+    },
+    "17": {
+      "slug": "road-to-briarhollow-knolls",
+      "name": "Road to Briarhollow Knolls"
+    },
+    "thistlemoor-forest": {
+      "id": 18,
+      "name": "Thistlemoor Forest"
+    },
+    "18": {
+      "slug": "thistlemoor-forest",
+      "name": "Thistlemoor Forest"
+    },
+    "to-morrowick": {
+      "id": 19,
+      "name": "To Morrowick"
+    },
+    "19": {
+      "slug": "to-morrowick",
+      "name": "To Morrowick"
+    },
+    "river-vallorca": {
+      "id": 20,
+      "name": "River Vallorca"
+    },
+    "20": {
+      "slug": "river-vallorca",
+      "name": "River Vallorca"
+    },
+    "the-queen-and-elephant": {
+      "id": 21,
+      "name": "The Queen and Elephant"
+    },
+    "21": {
+      "slug": "the-queen-and-elephant",
+      "name": "The Queen and Elephant"
+    },
+    "queen-and-elephant": {
+      "id": 21,
+      "name": "The Queen and Elephant"
+    },
+    "the-prestigious-friend": {
+      "id": 22,
+      "name": "The Prestigious Friend"
+    },
+    "22": {
+      "slug": "the-prestigious-friend",
+      "name": "The Prestigious Friend"
+    },
+    "prestigious-friend": {
+      "id": 22,
+      "name": "The Prestigious Friend"
+    },
+    "briarhollow-knolls": {
+      "id": 23,
+      "name": "Briarhollow Knolls"
+    },
+    "23": {
+      "slug": "briarhollow-knolls",
+      "name": "Briarhollow Knolls"
+    }
+  },
+  "morrowick": {
+    "the-minotaur-and-the-labyrinth": {
+      "id": 1,
+      "name": "The Minotaur and the Labyrinth"
+    },
+    "1": {
+      "slug": "the-minotaur-and-the-labyrinth",
+      "name": "The Minotaur and the Labyrinth"
+    },
+    "minotaur-and-the-labyrinth": {
+      "id": 1,
+      "name": "The Minotaur and the Labyrinth"
+    },
+    "temple-of-beory": {
+      "id": 2,
+      "name": "Temple of Beory"
+    },
+    "2": {
+      "slug": "temple-of-beory",
+      "name": "Temple of Beory"
+    },
+    "bailiffs-office": {
+      "id": 3,
+      "name": "Bailiff's Office"
+    },
+    "3": {
+      "slug": "bailiffs-office",
+      "name": "Bailiff's Office"
+    },
+    "k-nigs-school": {
+      "id": 4,
+      "name": "König's School"
+    },
+    "4": {
+      "slug": "k-nigs-school",
+      "name": "König's School"
+    },
+    "konigs-school": {
+      "id": 4,
+      "name": "König's School"
+    },
+    "honored-seed-market": {
+      "id": 5,
+      "name": "Honored Seed Market"
+    },
+    "5": {
+      "slug": "honored-seed-market",
+      "name": "Honored Seed Market"
+    },
+    "illuminated-bread-market": {
+      "id": 6,
+      "name": "Illuminated Bread Market"
+    },
+    "6": {
+      "slug": "illuminated-bread-market",
+      "name": "Illuminated Bread Market"
+    },
+    "opulent-poultry-market": {
+      "id": 7,
+      "name": "Opulent Poultry Market"
+    },
+    "7": {
+      "slug": "opulent-poultry-market",
+      "name": "Opulent Poultry Market"
+    },
+    "seidels-general-store": {
+      "id": 8,
+      "name": "Seidel's General Store"
+    },
+    "8": {
+      "slug": "seidels-general-store",
+      "name": "Seidel's General Store"
+    },
+    "weapons-tools-store": {
+      "id": 9,
+      "name": "Weapons-Tools Store"
+    },
+    "9": {
+      "slug": "weapons-tools-store",
+      "name": "Weapons-Tools Store"
+    },
+    "de-la-pole-ore-trader": {
+      "id": 10,
+      "name": "De la Pole Ore Trader"
+    },
+    "10": {
+      "slug": "de-la-pole-ore-trader",
+      "name": "De la Pole Ore Trader"
+    },
+    "the-vermin-and-the-knife": {
+      "id": 11,
+      "name": "The Vermin and the Knife"
+    },
+    "11": {
+      "slug": "the-vermin-and-the-knife",
+      "name": "The Vermin and the Knife"
+    },
+    "vermin-and-the-knife": {
+      "id": 11,
+      "name": "The Vermin and the Knife"
+    },
+    "ogre-store-warehouse": {
+      "id": 12,
+      "name": "Ogre Store Warehouse"
+    },
+    "12": {
+      "slug": "ogre-store-warehouse",
+      "name": "Ogre Store Warehouse"
+    },
+    "barracks": {
+      "id": 13,
+      "name": "Barracks"
+    },
+    "13": {
+      "slug": "barracks",
+      "name": "Barracks"
+    },
+    "river-gate": {
+      "id": 14,
+      "name": "River Gate"
+    },
+    "14": {
+      "slug": "river-gate",
+      "name": "River Gate"
+    },
+    "river-vallorca": {
+      "id": 15,
+      "name": "River Vallorca"
+    },
+    "15": {
+      "slug": "river-vallorca",
+      "name": "River Vallorca"
+    },
+    "road-to-gristmere": {
+      "id": 17,
+      "name": "Road to Gristmere"
+    },
+    "17": {
+      "slug": "road-to-gristmere",
+      "name": "Road to Gristmere"
+    },
+    "the-old-flan-bridge": {
+      "id": 19,
+      "name": "The Old Flan Bridge"
+    },
+    "19": {
+      "slug": "the-old-flan-bridge",
+      "name": "The Old Flan Bridge"
+    },
+    "old-flan-bridge": {
+      "id": 19,
+      "name": "The Old Flan Bridge"
+    },
+    "the-crypt-of-100-kings": {
+      "id": 20,
+      "name": "The Crypt of 100 Kings"
+    },
+    "20": {
+      "slug": "the-crypt-of-100-kings",
+      "name": "The Crypt of 100 Kings"
+    },
+    "crypt-of-100-kings": {
+      "id": 20,
+      "name": "The Crypt of 100 Kings"
+    },
+    "the-roadside-standing-stone": {
+      "id": 21,
+      "name": "The Roadside Standing Stone"
+    },
+    "21": {
+      "slug": "the-roadside-standing-stone",
+      "name": "The Roadside Standing Stone"
+    },
+    "roadside-standing-stone": {
+      "id": 21,
+      "name": "The Roadside Standing Stone"
+    },
+    "morrowick": {
+      "id": 22,
+      "name": "Morrowick"
+    },
+    "22": {
+      "slug": "morrowick",
+      "name": "Morrowick"
+    }
+  },
+  "stoneford": {
+    "the-goat-and-gallows-inn": {
+      "id": 1,
+      "name": "The Goat and Gallows Inn"
+    },
+    "1": {
+      "slug": "the-goat-and-gallows-inn",
+      "name": "The Goat and Gallows Inn"
+    },
+    "goat-and-gallows-inn": {
+      "id": 1,
+      "name": "The Goat and Gallows Inn"
+    },
+    "church-of-st-cuthbert": {
+      "id": 2,
+      "name": "Church of St. Cuthbert"
+    },
+    "2": {
+      "slug": "church-of-st-cuthbert",
+      "name": "Church of St. Cuthbert"
+    },
+    "old-guard-tower": {
+      "id": 3,
+      "name": "Old Guard Tower"
+    },
+    "3": {
+      "slug": "old-guard-tower",
+      "name": "Old Guard Tower"
+    },
+    "smith-family-farm": {
+      "id": 4,
+      "name": "Smith Family Farm"
+    },
+    "4": {
+      "slug": "smith-family-farm",
+      "name": "Smith Family Farm"
+    },
+    "grain-mill": {
+      "id": 5,
+      "name": "Grain Mill"
+    },
+    "5": {
+      "slug": "grain-mill",
+      "name": "Grain Mill"
+    },
+    "the-commons": {
+      "id": 6,
+      "name": "The Commons"
+    },
+    "6": {
+      "slug": "the-commons",
+      "name": "The Commons"
+    },
+    "commons": {
+      "id": 6,
+      "name": "The Commons"
+    },
+    "standing-stone": {
+      "id": 7,
+      "name": "Standing Stone"
+    },
+    "7": {
+      "slug": "standing-stone",
+      "name": "Standing Stone"
+    },
+    "smithy": {
+      "id": 8,
+      "name": "Smithy"
+    },
+    "8": {
+      "slug": "smithy",
+      "name": "Smithy"
+    },
+    "tanner": {
+      "id": 9,
+      "name": "Tanner"
+    },
+    "9": {
+      "slug": "tanner",
+      "name": "Tanner"
+    },
+    "the-old-lantern-house": {
+      "id": 11,
+      "name": "The Old Lantern House"
+    },
+    "11": {
+      "slug": "the-old-lantern-house",
+      "name": "The Old Lantern House"
+    },
+    "old-lantern-house": {
+      "id": 11,
+      "name": "The Old Lantern House"
+    },
+    "the-weeping-stones": {
+      "id": 12,
+      "name": "The Weeping Stones"
+    },
+    "12": {
+      "slug": "the-weeping-stones",
+      "name": "The Weeping Stones"
+    },
+    "weeping-stones": {
+      "id": 12,
+      "name": "The Weeping Stones"
+    },
+    "the-haunted-river": {
+      "id": 13,
+      "name": "The Haunted River"
+    },
+    "13": {
+      "slug": "the-haunted-river",
+      "name": "The Haunted River"
+    },
+    "haunted-river": {
+      "id": 13,
+      "name": "The Haunted River"
+    },
+    "cunningwomans-house": {
+      "id": 14,
+      "name": "Cunningwoman's House"
+    },
+    "14": {
+      "slug": "cunningwomans-house",
+      "name": "Cunningwoman's House"
+    },
+    "the-schoolhouse": {
+      "id": 15,
+      "name": "The Schoolhouse"
+    },
+    "15": {
+      "slug": "the-schoolhouse",
+      "name": "The Schoolhouse"
+    },
+    "schoolhouse": {
+      "id": 15,
+      "name": "The Schoolhouse"
+    },
+    "river-vallorca": {
+      "id": 10,
+      "name": "River Vallorca"
+    },
+    "10": {
+      "slug": "river-vallorca",
+      "name": "River Vallorca"
+    },
+    "stoneford": {
+      "id": 16,
+      "name": "Stoneford"
+    },
+    "16": {
+      "slug": "stoneford",
+      "name": "Stoneford"
+    }
+  },
+  "willip": {
+    "maples-assassin": {
+      "id": 1,
+      "name": "Maple's Assassin"
+    },
+    "1": {
+      "slug": "maples-assassin",
+      "name": "Maple's Assassin"
+    },
+    "the-friar-and-the-cheetah": {
+      "id": 2,
+      "name": "The Friar and the Cheetah"
+    },
+    "2": {
+      "slug": "the-friar-and-the-cheetah",
+      "name": "The Friar and the Cheetah"
+    },
+    "friar-and-the-cheetah": {
+      "id": 2,
+      "name": "The Friar and the Cheetah"
+    },
+    "love-savings": {
+      "id": 3,
+      "name": "Love Savings"
+    },
+    "3": {
+      "slug": "love-savings",
+      "name": "Love Savings"
+    },
+    "pagoda-of-rao": {
+      "id": 4,
+      "name": "Pagoda of Rao"
+    },
+    "4": {
+      "slug": "pagoda-of-rao",
+      "name": "Pagoda of Rao"
+    },
+    "church-of-pelor": {
+      "id": 5,
+      "name": "Church of Pelor"
+    },
+    "5": {
+      "slug": "church-of-pelor",
+      "name": "Church of Pelor"
+    },
+    "aethers-ruined-home": {
+      "id": 6,
+      "name": "Aether's ruined home"
+    },
+    "6": {
+      "slug": "aethers-ruined-home",
+      "name": "Aether's ruined home"
+    },
+    "tervish-house": {
+      "id": 7,
+      "name": "Tervish House"
+    },
+    "7": {
+      "slug": "tervish-house",
+      "name": "Tervish House"
+    },
+    "drowned-tooth": {
+      "id": 8,
+      "name": "Drowned Tooth"
+    },
+    "8": {
+      "slug": "drowned-tooth",
+      "name": "Drowned Tooth"
+    },
+    "old-standing-stone": {
+      "id": 9,
+      "name": "Old Standing Stone"
+    },
+    "9": {
+      "slug": "old-standing-stone",
+      "name": "Old Standing Stone"
+    },
+    "harbourmaster": {
+      "id": 10,
+      "name": "Harbourmaster"
+    },
+    "10": {
+      "slug": "harbourmaster",
+      "name": "Harbourmaster"
+    },
+    "castle-willip": {
+      "id": 11,
+      "name": "Castle Willip"
+    },
+    "11": {
+      "slug": "castle-willip",
+      "name": "Castle Willip"
+    },
+    "shrine-of-st-cuthbert": {
+      "id": 12,
+      "name": "Shrine of St. Cuthbert"
+    },
+    "12": {
+      "slug": "shrine-of-st-cuthbert",
+      "name": "Shrine of St. Cuthbert"
+    },
+    "lake-hospital": {
+      "id": 13,
+      "name": "Lake Hospital"
+    },
+    "13": {
+      "slug": "lake-hospital",
+      "name": "Lake Hospital"
+    },
+    "mortified-panther": {
+      "id": 14,
+      "name": "Mortified Panther"
+    },
+    "14": {
+      "slug": "mortified-panther",
+      "name": "Mortified Panther"
+    },
+    "the-gauntlets-butler": {
+      "id": 15,
+      "name": "The Gauntlet's Butler"
+    },
+    "15": {
+      "slug": "the-gauntlets-butler",
+      "name": "The Gauntlet's Butler"
+    },
+    "gauntlets-butler": {
+      "id": 15,
+      "name": "The Gauntlet's Butler"
+    },
+    "trades-guild-hq": {
+      "id": 16,
+      "name": "Trades Guild HQ"
+    },
+    "16": {
+      "slug": "trades-guild-hq",
+      "name": "Trades Guild HQ"
+    },
+    "minotaur-lending": {
+      "id": 17,
+      "name": "Minotaur Lending"
+    },
+    "17": {
+      "slug": "minotaur-lending",
+      "name": "Minotaur Lending"
+    },
+    "saltmark-exchange": {
+      "id": 18,
+      "name": "Saltmark Exchange"
+    },
+    "18": {
+      "slug": "saltmark-exchange",
+      "name": "Saltmark Exchange"
+    },
+    "vegetable-animals-market": {
+      "id": 19,
+      "name": "Vegetable Animals market"
+    },
+    "19": {
+      "slug": "vegetable-animals-market",
+      "name": "Vegetable Animals market"
+    },
+    "the-dartois-seer": {
+      "id": 20,
+      "name": "The Dartois Seer"
+    },
+    "20": {
+      "slug": "the-dartois-seer",
+      "name": "The Dartois Seer"
+    },
+    "dartois-seer": {
+      "id": 20,
+      "name": "The Dartois Seer"
+    },
+    "faulty-birch": {
+      "id": 21,
+      "name": "Faulty Birch"
+    },
+    "21": {
+      "slug": "faulty-birch",
+      "name": "Faulty Birch"
+    },
+    "powell-market": {
+      "id": 22,
+      "name": "Powell Market"
+    },
+    "22": {
+      "slug": "powell-market",
+      "name": "Powell Market"
+    },
+    "masters-monastery": {
+      "id": 23,
+      "name": "Master's Monastery"
+    },
+    "23": {
+      "slug": "masters-monastery",
+      "name": "Master's Monastery"
+    },
+    "mell-weft-textiles": {
+      "id": 24,
+      "name": "Mell & Weft Textiles"
+    },
+    "24": {
+      "slug": "mell-weft-textiles",
+      "name": "Mell & Weft Textiles"
+    },
+    "silver-mind-general-store": {
+      "id": 25,
+      "name": "Silver Mind General Store"
+    },
+    "25": {
+      "slug": "silver-mind-general-store",
+      "name": "Silver Mind General Store"
+    },
+    "supine-flats": {
+      "id": 26,
+      "name": "Supine Flats"
+    },
+    "26": {
+      "slug": "supine-flats",
+      "name": "Supine Flats"
+    },
+    "majestic-diviner": {
+      "id": 27,
+      "name": "Majestic Diviner"
+    },
+    "27": {
+      "slug": "majestic-diviner",
+      "name": "Majestic Diviner"
+    },
+    "opulent-flats": {
+      "id": 28,
+      "name": "Opulent Flats"
+    },
+    "28": {
+      "slug": "opulent-flats",
+      "name": "Opulent Flats"
+    },
+    "pagoda-of-nerull": {
+      "id": 29,
+      "name": "Pagoda of Nerull"
+    },
+    "29": {
+      "slug": "pagoda-of-nerull",
+      "name": "Pagoda of Nerull"
+    },
+    "glowing-monk-rare-books": {
+      "id": 30,
+      "name": "Glowing Monk Rare Books"
+    },
+    "30": {
+      "slug": "glowing-monk-rare-books",
+      "name": "Glowing Monk Rare Books"
+    },
+    "city-of-willip-market": {
+      "id": 31,
+      "name": "City of Willip Market"
+    },
+    "31": {
+      "slug": "city-of-willip-market",
+      "name": "City of Willip Market"
+    },
+    "the-lake-and-lady": {
+      "id": 32,
+      "name": "The Lake and Lady"
+    },
+    "32": {
+      "slug": "the-lake-and-lady",
+      "name": "The Lake and Lady"
+    },
+    "lake-and-lady": {
+      "id": 32,
+      "name": "The Lake and Lady"
+    },
+    "caelan-mords-warehouse": {
+      "id": 33,
+      "name": "Caelan Mord's warehouse"
+    },
+    "33": {
+      "slug": "caelan-mords-warehouse",
+      "name": "Caelan Mord's warehouse"
+    },
+    "hound-savings": {
+      "id": 34,
+      "name": "Hound Savings"
+    },
+    "34": {
+      "slug": "hound-savings",
+      "name": "Hound Savings"
+    },
+    "willow-and-the-rooster": {
+      "id": 35,
+      "name": "Willow and the Rooster"
+    },
+    "35": {
+      "slug": "willow-and-the-rooster",
+      "name": "Willow and the Rooster"
+    },
+    "star-grain-co": {
+      "id": 36,
+      "name": "Star Grain Co."
+    },
+    "36": {
+      "slug": "star-grain-co",
+      "name": "Star Grain Co."
+    },
+    "penitent-school": {
+      "id": 37,
+      "name": "Penitent School"
+    },
+    "37": {
+      "slug": "penitent-school",
+      "name": "Penitent School"
+    },
+    "le-galois-squat": {
+      "id": 38,
+      "name": "Le Galois squat"
+    },
+    "38": {
+      "slug": "le-galois-squat",
+      "name": "Le Galois squat"
+    },
+    "walking-mountain": {
+      "id": 39,
+      "name": "Walking Mountain"
+    },
+    "39": {
+      "slug": "walking-mountain",
+      "name": "Walking Mountain"
+    },
+    "the-limping-queen": {
+      "id": 40,
+      "name": "The Limping Queen"
+    },
+    "40": {
+      "slug": "the-limping-queen",
+      "name": "The Limping Queen"
+    },
+    "limping-queen": {
+      "id": 40,
+      "name": "The Limping Queen"
+    },
+    "white-trap": {
+      "id": 41,
+      "name": "White Trap"
+    },
+    "41": {
+      "slug": "white-trap",
+      "name": "White Trap"
+    },
+    "exquisite-school": {
+      "id": 42,
+      "name": "Exquisite School"
+    },
+    "42": {
+      "slug": "exquisite-school",
+      "name": "Exquisite School"
+    },
+    "the-goose-yards": {
+      "id": 43,
+      "name": "The Goose Yards"
+    },
+    "43": {
+      "slug": "the-goose-yards",
+      "name": "The Goose Yards"
+    },
+    "goose-yards": {
+      "id": 43,
+      "name": "The Goose Yards"
+    },
+    "harcourt-squat": {
+      "id": 44,
+      "name": "Harcourt squat"
+    },
+    "44": {
+      "slug": "harcourt-squat",
+      "name": "Harcourt squat"
+    },
+    "temple-of-fharlanghn": {
+      "id": 45,
+      "name": "Temple of Fharlanghn"
+    },
+    "45": {
+      "slug": "temple-of-fharlanghn",
+      "name": "Temple of Fharlanghn"
+    },
+    "the-fir-and-anvil": {
+      "id": 46,
+      "name": "The Fir and Anvil"
+    },
+    "46": {
+      "slug": "the-fir-and-anvil",
+      "name": "The Fir and Anvil"
+    },
+    "fir-and-anvil": {
+      "id": 46,
+      "name": "The Fir and Anvil"
+    },
+    "bard-and-the-nymph": {
+      "id": 47,
+      "name": "Bard and the Nymph"
+    },
+    "47": {
+      "slug": "bard-and-the-nymph",
+      "name": "Bard and the Nymph"
+    },
+    "masterful-school": {
+      "id": 48,
+      "name": "Masterful School"
+    },
+    "48": {
+      "slug": "masterful-school",
+      "name": "Masterful School"
+    },
+    "willip": {
+      "id": 49,
+      "name": "Willip"
+    },
+    "49": {
+      "slug": "willip",
+      "name": "Willip"
+    },
+    "river-vallorca": {
+      "id": 50,
+      "name": "River Vallorca"
+    },
+    "50": {
+      "slug": "river-vallorca",
+      "name": "River Vallorca"
+    },
+    "nyr-dyv": {
+      "id": 51,
+      "name": "Nyr Dyv"
+    },
+    "51": {
+      "slug": "nyr-dyv",
+      "name": "Nyr Dyv"
+    }
+  },
+  "gristmere-north": {
+    "1":  { "slug": "gristmere",             "name": "Gristmere" },
+    "2":  { "slug": "morrowick",             "name": "Morrowick" },
+    "3":  { "slug": "thistlemoor-forest",    "name": "Thistlemoor Forest" },
+    "4":  { "slug": "briarhollow-knolls",    "name": "Briarhollow Knolls" },
+    "5":  { "slug": "the-bone-cairns",       "name": "The Bone Cairns" },
+    "6":  { "slug": "currin-farm-fire",      "name": "The Currin Farm Fire" },
+    "7":  { "slug": "ore-trade-road",        "name": "Ore Trade Road" },
+    "8":  { "slug": "ferrin-cambray-attack", "name": "Ferrin Cambray Attack" },
+    "9":  { "slug": "surveyors-notes",       "name": "Surveyor's Notes" },
+    "10": { "slug": "vinters-rest",          "name": "Vinters Rest" },
+    "11": { "slug": "tinmere",               "name": "Tinmere" },
+    "12": { "slug": "selbrook",              "name": "Selbrook" },
+    "gristmere":             { "id": 1,  "name": "Gristmere" },
+    "morrowick":             { "id": 2,  "name": "Morrowick" },
+    "thistlemoor-forest":    { "id": 3,  "name": "Thistlemoor Forest" },
+    "gristmere-mercenary-camp": { "id": 3, "name": "Thistlemoor Forest" },
+    "mercenary-camp":        { "id": 3,  "name": "Thistlemoor Forest" },
+    "briarhollow-knolls":    { "id": 4,  "name": "Briarhollow Knolls" },
+    "the-bone-cairns":       { "id": 5,  "name": "The Bone Cairns" },
+    "bone-cairns":           { "id": 5,  "name": "The Bone Cairns" },
+    "currin-farm-fire":      { "id": 6,  "name": "The Currin Farm Fire" },
+    "currin-farm":           { "id": 6,  "name": "The Currin Farm Fire" },
+    "farm-fire":             { "id": 6,  "name": "The Currin Farm Fire" },
+    "ore-trade-road":        { "id": 7,  "name": "Ore Trade Road" },
+    "ferrin-cambray-attack": { "id": 8,  "name": "Ferrin Cambray Attack" },
+    "surveyors-notes":       { "id": 9,  "name": "Surveyor's Notes" },
+    "vinters-rest":          { "id": 10, "name": "Vinters Rest" },
+    "tinmere":               { "id": 11, "name": "Tinmere" },
+    "selbrook":              { "id": 12, "name": "Selbrook" }
+  }
+}

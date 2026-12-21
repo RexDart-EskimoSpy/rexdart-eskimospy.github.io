@@ -1,0 +1,636 @@
+{
+  "config": {
+    "anchor_debug": true
+  },
+  "neighbors": [
+    { "dir": "n",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
+    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
+    { "dir": "ne", "label": "The Weeping Stones",   "action": "open-location", "locationId": 12, "edge": "corner", "type": "ruin" },
+    { "dir": "w",  "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
+    { "dir": "w", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
+    { "dir": "w",  "label": "Brackenford",           "href": "map-brackenford.html", "type": "village" },
+    { "dir": "nw", "label": "The Haunted River",     "action": "open-location", "locationId": 13, "edge": "corner", "type": "water" },
+    { "dir": "e",  "label": "The Roadside Standing Stone", "href": "map-morrowick.html#location-21", "type": "standing_stone" },
+    { "dir": "e",  "label": "The Old Flan Bridge",   "href": "map-morrowick.html#location-19", "type": "ruin" },
+    { "dir": "e",  "label": "Morrowick",             "href": "map-morrowick.html", "type": "town" }
+
+
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "The Goat and Gallows Inn",
+      "type": "tavern",
+      "coords": [
+        140,
+        780,
+        290,
+        836
+      ],
+      "images": [
+        {
+          "src": "../locations/goat.jpg",
+          "caption": "The Goat and Gallows Inn"
+        },
+        {
+          "src": "images/GoatAndGallowsNight.png",
+          "caption": "The Goat and Gallows Inn at night"
+        },
+        {
+          "src": "../scenes/part-4-1.jpg",
+          "caption": "The King's Grain Convoy fills the Stoneford commons"
+        },
+        {
+          "src": "../scenes/part-4-3.jpg",
+          "caption": "Jacques juggles daggers to distract the convoy's soldiers"
+        }
+      ],
+      "desc": "Stoneford's only public house, run by the widow {{npc:Ma'am Rowan}}. The taproom is the social heart of the village — market gossip, militia complaints, and traveling merchants all pass through here. A weathered gallows stands outside, a relic of past justice that gives the inn its grim name.",
+      "known": [
+        "{{npc:Ma'am Rowan}} keeps it. She brews the ale herself and knows everything that happens in Stoneford.",
+        "{{npc:Joran the Reeve}} holds counsel here most days — he prefers the common room to his own house.",
+        "[[Aether]] and [[Jasper]] spotted a frightened man sitting alone — Garrick Harl, a Brackenford migrant who had recently arrived with his wife. [[Aether]] flashed the Cult of Iuz necklace to gauge Garrick's reaction; the man nearly panicked, confirming he had some connection to the cult. [[Aether]] and [[Jasper]] bluffed that they were fellow cult members and that Garrick and his wife were expected at a meeting at 2 a.m. Garrick bolted from the inn."
+      ],
+      "history": [
+        "[[Jacques]] arrived in Stoneford with nothing and walked through that door on his first day in town. He met [[Vesper]] here — they sized each other up and immediately formed a partnership.",
+        "[[Jasper]] stopped here on his travels. [[Jacques]] was struck by his stories and the two found common ground — both far from wherever they started."
+      ],
+      "rumors": [
+        "Some say the gallows are haunted. On moonless nights, the creaking of a noose can be heard in the wind."
+      ],
+      "connections": [
+        "{{11|The Old Lantern House}} — Joran the Reeve drinks here and gambles there; the two places know each other's secrets.",
+        "[Chronicle IV — The King's Grain Convoy](../chronicle-4.html#the-king-s-grain-convoy) — the Crown's convoy camped on the commons; the Wardens gathered intelligence here.",
+        "[Chronicle IV — Secrets of the Goat and Gallows](../chronicle-4.html#secrets-of-the-goat-and-gallows) — Osric Dane revealed himself here and issued the mission to Willip."
+      ],
+      "npcs": [
+        {
+          "name": "Ma'am Rowan",
+          "role": "Innkeeper",
+          "note": "Female human. Large in size and heart. A respected and honorary leader in the community. She knows everything happening in Stoneford."
+        },
+        {
+          "name": "Joran the Reeve",
+          "role": "Reeve of Willip",
+          "note": "The Baron of Willip's representative in Stoneford. Not a bad man, but he unquestioningly carries out his duties. He has a gambling problem and can often be found here rather than working."
+        }
+      ],
+      "slug": "the-goat-and-gallows-inn",
+      "slug_aliases": [
+        "goat-and-gallows-inn"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Church of St. Cuthbert",
+      "type": "temple",
+      "coords": [
+        430,
+        560,
+        590,
+        620
+      ],
+      "images": [
+        {
+          "src": "../locations/cuthbert.jpg",
+          "caption": "The Church of St. Cuthbert"
+        },
+        {
+          "src": "images/graveyardStoneford.png",
+          "caption": "The graveyard of Stoneford"
+        }
+      ],
+      "desc": "A small stone chapel dedicated to {{god:St. Cuthbert}} at the heart of the village. {{npc:Brother Aldred}} is its aging but devout caretaker, serving as both spiritual leader and de facto advisor to the villagers. He preaches discipline and vigilance, and constantly warns of the dangers from the north.",
+      "known": [
+        "{{npc:Brother Aldred}} first asked the Wardens to help find the missing fisherman — it was the beginning of everything.",
+        "[[Jacques]] assists Brother Aldred here, posing as a Priest of {{god:St. Cuthbert}}. His divine power actually comes from *{{god:Ralishaz}}*.",
+        "{{npc:Brother Aldred}} does not know [[Jacques]] is involved in the gambling house on the edge of town. [[Jacques]] intends to keep it that way."
+      ],
+      "connections": [
+        "{{11|The Old Lantern House}} — [[Jacques]] runs it covertly. The two locations are connected by his double life.",
+        "[St. Cuthbert](../gods.html#cuthbert) — the god Jacques ostensibly serves.",
+        "[Chronicle I — The Curse on the River](../chronicle-1.html#the-curse-on-the-river) — Brother Aldred sent the Wardens to find the missing fisherman, beginning everything.",
+        "[Chronicle IV — The King's Grain Convoy](../chronicle-4.html#the-king-s-grain-convoy) — Father Brennan's sermon confronted Jacques here."
+      ],
+      "npcs": [
+        {
+          "name": "Brother Aldred",
+          "role": "Priest of St. Cuthbert",
+          "note": "Male human. Aging but devout. Serves as the village's spiritual leader and advisor. He first engaged the Wardens on behalf of Stoneford."
+        },
+        {
+          "name": "Brother Jacques IV",
+          "role": "Assistant Priest",
+          "portrait": "../images/Brother%20Jacques%20of%20St%20Cuthbert.jpg",
+          "note": "[[Jacques]] is a Dragonborn cleric of {{god:Ralishaz}}, posing as a Priest of {{god:St. Cuthbert}}. He and [[Vesper]] run a covert gambling house on the edge of town."
+        }
+      ],
+      "slug": "church-of-st-cuthbert"
+    },
+    {
+      "id": 3,
+      "name": "Old Guard Tower",
+      "type": "castle",
+      "coords": [
+        875,
+        468,
+        1010,
+        525
+      ],
+      "image": {
+        "src": "../locations/tower.jpg",
+        "caption": "The Old Guard Tower"
+      },
+      "desc": "A half-ruined watchtower dating back to Furyondy's early wars with {{god:Iuz}}. Once part of a chain of defensive outposts along the river, it has long since fallen into disrepair. {{npc:Ser Harwin}} and a small militia now occupy it, doing their best to keep order.",
+      "known": [
+        "{{npc:Ser Harwin}} and the village militia are garrisoned here. The militia is fifteen men — untested against a true foe."
+      ],
+      "rumors": [
+        "The tower sits atop an ancient war cache sealed away since the days of *King Thrommel I*."
+      ],
+      "npcs": [
+        {
+          "name": "Ser Harwin",
+          "role": "Militia Captain",
+          "note": "Retired officer of the Crown's Army. A good but broken man often found at the bottom of a bottle. He and his poorly trained men provide the watch for Stoneford."
+        }
+      ],
+      "slug": "old-guard-tower"
+    },
+    {
+      "id": 4,
+      "name": "Smith Family Farm",
+      "type": "farm",
+      "coords": [
+        525,
+        285,
+        760,
+        335
+      ],
+      "desc": "A farmstead north of the village near the bend in the Vallorca. The home of [[Frances]] and his family, whose land has been worked for generations.",
+      "known": [
+        "[[Frances]] grew up here. His family has farmed this land for generations.",
+        "In a vision, [[Frances]] learned that he is **the next Thrommel** — not a king, but a servant who carries the weight of the people."
+      ],
+      "history": [
+        "[[Frances]]'s father passed down an ancient scabbard — a relic tied to **Valdrek**, a sword of the Flan Thrommels. The scabbard found its way to this family through generations of connection to the land, and the land to something older still."
+      ],
+      "npcs": [
+        {
+          "name": "Frances Smith",
+          "role": "The Wardens",
+          "portrait": "../images/Frances%20Smith.jpg",
+          "note": "Human Fighter. A farmer from Stoneford, made strong by working this land."
+        }
+      ],
+      "slug": "smith-family-farm"
+    },
+    {
+      "id": 5,
+      "name": "Grain Mill",
+      "type": "shop",
+      "coords": [
+        684,
+        780,
+        822,
+        815
+      ],
+      "desc": "The local grain mill beside the river, processing barley and rye for the village. The waterwheel is a familiar sound to anyone living near the ford.",
+      "known": [
+        "Edris the Miller runs it."
+      ],
+      "npcs": [
+        {
+          "name": "Edris the Miller",
+          "role": "Miller",
+          "note": "Male human. Runs the local grain mill, processing barley and rye for the village."
+        }
+      ],
+      "slug": "grain-mill"
+    },
+    {
+      "id": 6,
+      "name": "The Commons",
+      "type": "landmark",
+      "coords": [
+        230,
+        950,
+        385,
+        985
+      ],
+      "images": [
+        {
+          "src": "../locations/standing-stone.jpg",
+          "caption": "The Standing Stone in the middle of the Commons"
+        },
+        {
+          "src": "../scenes/part-4-1.jpg",
+          "caption": "The King's Grain Convoy fills the commons"
+        },
+        {
+          "src": "../scenes/part-1-3.jpg",
+          "caption": "Villagers gather at dusk by the Standing Stone as Syfka is laid to rest"
+        }
+      ],
+      "desc": "A muddy field where villagers gather for market days, religious festivals, and militia musters. At its center stands an ancient carved {{7|standing stone}} — a relic of the Flan people who once lived here before Furyondy's rise.",
+      "known": [
+        "The commons are used for market days and militia musters. The rest of the year, sheep and goats graze here.",
+        "The {{7|Standing Stone}} at its centre is said to hum before a storm."
+      ],
+      "connections": [
+        "{{7|Standing Stone}} — at the heart of the commons.",
+        "[Chronicle IV — The King's Grain Convoy](../chronicle-4.html#the-king-s-grain-convoy) — the King's Grain Convoy filled the commons; Aether heard the stone hum here."
+      ],
+      "npcs": [],
+      "slug": "the-commons",
+      "slug_aliases": [
+        "commons"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Standing Stone",
+      "type": "standing_stone",
+      "coords": [
+        140,
+        1024,
+        265,
+        1053
+      ],
+      "images": [
+        {
+          "src": "images/WardensOfStoneford.png",
+          "caption": "The Wardens at the Standing Stone",
+          "anchor": "top"
+        },
+        {
+          "src": "../scenes/part-1-3.jpg",
+          "caption": "Villagers gather at dusk by the Standing Stone as Syfka is laid to rest",
+          "anchor": "top"
+        },
+        {
+          "src": "../scenes/part-4-2.jpg",
+          "caption": "Aether kneels before the shimmering Standing Stone at night",
+          "anchor": "bottom"
+        }
+      ],
+      "desc": "An ancient carved menhir on the village commons, a relic of the Flan people who lived here before Furyondy's rise. Locals claim it hums before a storm. Some say it is linked to old magic best left undisturbed.",
+      "known": [
+        "The Wardens consecrated this ground and laid {{npc:Syfka the Witch|Syfka}}'s bones to rest here, lifting the Curse of Syfka.",
+        "The stone hums before a storm. The connection to Flan magic appears to be real."
+      ],
+      "history": [
+        "{{npc:Syfka the Witch}} was a witch of the Flan people drowned in {{10|the Vallorca}} by her own village. Her dying curse haunted the river and the land for generations.",
+        "The Wardens recovered her bones from the {{12|Weeping Stones}} barrow, defeated her spirit, and returned here to consecrate the ground and lay her to rest. The curse broke at that moment."
+      ],
+      "connections": [
+        "{{12|The Weeping Stones}} — Syfka's bones were recovered from the barrow there and brought here.",
+        "{{13|The Haunted River}} — the curse that was lifted originated with Syfka's death in the Vallorca.",
+        "[The Raven Queen](../gods.html#raven-queen) — Dell's Lady; the stone network may be connected to her interest in the Wardens.",
+        "[Chronicle I — A Festival for the Dead](../chronicle-1.html#a-festival-for-the-dead) — Syfka's bones were laid to rest here and the curse was broken.",
+        "[Names and Titles — Menhir](../flan.html#names) — the old Flan word for Standing Stones like this one."
+      ],
+      "npcs": [
+        {
+          "name": "Dell Avi'Oso",
+          "role": "The Wardens",
+          "portrait": "../images/Dell%20Avi'Oso.jpg",
+          "note": "Goliath Warlock."
+        },
+        {
+          "name": "Frances Smith",
+          "role": "The Wardens",
+          "portrait": "../images/Frances%20Smith.jpg",
+          "note": "Human Fighter."
+        },
+        {
+          "name": "Vesper Stormshadow",
+          "role": "The Wardens",
+          "portrait": "../images/Vesper%20Stormshadow.jpg",
+          "note": "Elf Rogue."
+        },
+        {
+          "name": "Brother Jacques IV",
+          "role": "The Wardens",
+          "portrait": "../images/Brother%20Jacques%20of%20St%20Cuthbert.jpg",
+          "note": "Dragonborn Cleric."
+        },
+        {
+          "name": "Aether",
+          "role": "The Wardens",
+          "portrait": "../images/Aether.jpg",
+          "note": "Human Wizard."
+        },
+        {
+          "name": "Theron Lydane",
+          "role": "The Wardens",
+          "portrait": "../images/Theron%20Lydane.jpg",
+          "note": "Aasimar Paladin."
+        },
+        {
+          "name": "Topher McMeadow",
+          "role": "Close Associate",
+          "portrait": "../images/Topher%20McMeadow.jpg",
+          "note": "Halfling Druid."
+        },
+        {
+          "name": "Jasper Tygurai",
+          "role": "The Wardens",
+          "portrait": "../npc/jasper-tygurai.jpg",
+          "note": "Human Bard."
+        }
+      ],
+      "slug": "standing-stone"
+    },
+    {
+      "id": 8,
+      "name": "Smithy",
+      "type": "shop",
+      "coords": [
+        285,
+        1095,
+        362,
+        1130
+      ],
+      "desc": "The village smithy near the commons, where Baldric works tirelessly to maintain weapons, tools, and horseshoes for Stoneford.",
+      "known": [
+        "Baldric the Smith keeps it. He's a Dragonborn — unusual in a village this small."
+      ],
+      "npcs": [
+        {
+          "name": "Baldric the Smith",
+          "role": "Blacksmith",
+          "note": "Male Dragonborn. Maintains weapons, tools, and horseshoes for the hamlet. Works tirelessly near the commons."
+        }
+      ],
+      "slug": "smithy"
+    },
+    {
+      "id": 9,
+      "name": "Tanner",
+      "type": "shop",
+      "coords": [
+        300,
+        1240,
+        390,
+        1275
+      ],
+      "desc": "The tanner's yard on the southern edge of the village, where Fredrick processes hides and furs for trade with passing merchants.",
+      "known": [
+        "Fredrick the Tanner works here."
+      ],
+      "npcs": [
+        {
+          "name": "Fredrick the Tanner",
+          "role": "Tanner",
+          "note": "Male human. Processes hides and furs, trading with merchants for supplies."
+        }
+      ],
+      "slug": "tanner"
+    },
+    {
+      "id": 11,
+      "name": "The Old Lantern House",
+      "type": "gaming",
+      "images": [
+        {
+          "src": "../locations/lantern-house.jpg",
+          "caption": "The Old Lantern House"
+        }
+      ],
+      "desc": "A disused guardhouse on the outskirts of Stoneford, repurposed as a covert gambling den. Cockfighting, card tables, and dice games run here for locals and passing traders. It operates quietly — *no sign outside, no announcement made*.",
+      "known": [
+        "[[Jacques]] and [[Vesper]] run the operation together. It was their idea from the start.",
+        "{{npc:Joran the Reeve}} is a regular. He will not utter a word about it."
+      ],
+      "connections": [
+        "{{1|The Goat and Gallows Inn}} — Joran the Reeve is a regular at both; the inn and the den share a secret.",
+        "{{2|Church of St. Cuthbert}} — [[Jacques]] maintains his cover as a priest there while running this operation.",
+        "[Chronicle IV — Secrets of the Goat and Gallows](../chronicle-4.html#secrets-of-the-goat-and-gallows) — Jacques and Vesper visited Maud here and left with 50 gp in earnings."
+      ],
+      "gm": {
+        "notes": [
+          "Jacques fled Willip after drawing 'Ruin' from a Deck of Many Things — lost all his wealth overnight. He took the ledgers and ran.",
+          "He still owes money to former customers in Willip who placed side bets not on the official books. He worries about being recognised as more traders pass through town.",
+          "His long-term goal: reconstruct the Deck of Many Things to draw the Wish card and recover his fortune — or find the cloaked stranger who set him up.",
+          "Vesper tried to con Jacques on the day they met. It didn't work. They formed an immediate bond over the shared realisation."
+        ]
+      },
+      "npcs": [
+        {
+          "name": "Brother Jacques IV",
+          "role": "Proprietor",
+          "portrait": "../images/Brother%20Jacques%20of%20St%20Cuthbert.jpg",
+          "note": "[[Jacques]] co-runs the house with [[Vesper]]. Originally from {{willip:49|Willip}}, where he worked as a cleric and ran gambling operations until a streak of catastrophic bad luck forced him to flee."
+        },
+        {
+          "name": "Vesper Stormshadow",
+          "role": "Proprietor",
+          "portrait": "../images/Vesper%20Stormshadow.jpg",
+          "note": "[[Vesper]] co-runs the house with [[Jacques]]. An elf who has lived in Stoneford long enough that everyone knows him — and knows very little about him."
+        },
+        {
+          "name": "Maud \"Three-Penny\" Kress",
+          "role": "Operator",
+          "note": "The public face of the Old Lantern House. Runs the floor night to night."
+        },
+        {
+          "name": "Joran the Reeve",
+          "role": "Regular",
+          "note": "The Reeve is a degenerate gambler. He will not breathe a word about the operation."
+        }
+      ],
+      "slug": "the-old-lantern-house",
+      "slug_aliases": [
+        "old-lantern-house"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "The Weeping Stones",
+      "type": "ruin",
+      "images": [
+        {
+          "src": "../locations/weeping.jpg",
+          "caption": "The Weeping Stones"
+        },
+        {
+          "src": "images/syfka-the-witch-on-dais.png",
+          "caption": "After opening the altar, the spirit of Syfka appears",
+          "anchor": "top-right"
+        },
+        {
+          "src": "../scenes/part-1-1.jpg",
+          "caption": "The Wardens face the spirit of Syfka in her flooded burial chamber",
+          "anchor": "top"
+        },
+        {
+          "src": "../scenes/part-1-2.jpg",
+          "caption": "The Wardens fight off an ambush among the Weeping Stones as a rider watches from afar",
+          "anchor": "top-right"
+        },
+        {
+          "src": "images/the-black-rider-in-the-distance.png",
+          "caption": "Who is this mysterious shadowy rider?",
+          "anchor": "bottom-right"
+        }
+      ],
+      "desc": "A ruined barrow mound northeast of Stoneford, believed to be a place for locking away evil spirits and objects. The Flan built it long before Furyondy's rise.",
+      "known": [
+        "The Wardens fought {{npc:Syfka the Witch|Syfka}}'s spirit here and recovered her bones, later laid to rest at the {{7|Standing Stone}}.",
+        "The barrow was used to contain things that couldn't be destroyed — only sealed away.",
+        "[[Jasper]] used *Comprehend Languages* to decipher the ritual prayer found on the scroll at the marsh obelisk — the words that opened the barrow's stone door. His pendant glowed briefly when Jacques cast *Detect Magic* at the standing stones outside.",
+        "[[Jasper]] was nearly killed during the bandit ambush at the stones when the Party emerged from the barrow. The bandits — followers of the Black Rider — had been tracking the Wardens since they made camp in the marsh."
+      ],
+      "connections": [
+        "{{7|Standing Stone}} — Syfka's bones were consecrated there after the Wardens broke the curse.",
+        "{{13|The Haunted River}} — the river spirits that haunted the Vallorca were also tied to Syfka's curse.",
+        "[Chronicle I — Into the Barrow](../chronicle-1.html#into-the-barrow) — the Wardens entered the barrow, defeated Syfka's spirit, and recovered her bones."
+      ],
+      "npcs": [],
+      "slug": "the-weeping-stones",
+      "slug_aliases": [
+        "weeping-stones"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "The Haunted River",
+      "type": "water",
+      "images": [
+        {
+          "src": "../locations/spirits.jpg",
+          "caption": "Spirits haunted this stretch of the Vallorca"
+        }
+      ],
+      "desc": "A stretch of the Vallorca where spirits haunted the waters, the lingering curse of {{npc:Syfka the Witch}}. {{npc:Brother Aldred}} first sent the Wardens here in search of a missing fisherman. What they found was something older — *a Flan village's guilt, still drowning*.",
+      "history": [
+        "{{npc:Syfka the Witch}} was a witch of the Flan people who once lived on this land before Furyondy's rise. The villagers drowned her in the Vallorca, fearing her power. Her dying words were a curse on the river and all who lived beside it — spirits haunted these waters for generations afterward.",
+        "Her bones were eventually moved to the {{12|Weeping Stones}} barrow for containment. When the Wardens broke the curse and laid her bones to rest at the {{7|Standing Stone}}, the river fell quiet for the first time in living memory."
+      ],
+      "known": [
+        "The Wardens fought river spirits here while searching for the missing fisherman — the quest that first brought them together.",
+        "The haunting was tied to Syfka's curse. With the curse lifted, the river has been quiet since."
+      ],
+      "connections": [
+        "{{7|Standing Stone}} — Syfka's bones were laid to rest there, lifting the curse.",
+        "{{10|River Vallorca}} — the same stretch of water.",
+        "{{12|The Weeping Stones}} — Syfka's spirit was sealed in the barrow there; the two hauntings share the same curse.",
+        "[Chronicle I — The Curse on the River](../chronicle-1.html#the-curse-on-the-river) — the missing fisherman and the river spirits that first drew the Wardens here."
+      ],
+      "npcs": [],
+      "slug": "the-haunted-river",
+      "slug_aliases": [
+        "haunted-river"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Cunningwoman's House",
+      "type": "residence",
+      "desc": "Home of {{npc:Ceyla the Elder}}, Stoneford's local healer and herbalist. Villagers come here for remedies, charms, and quiet counsel. The house smells of dried herbs and woodsmoke.",
+      "known": [
+        "Ceyla is the person to see for healing outside the {{2|church}} — and for matters people don't want {{npc:Brother Aldred}} to know about."
+      ],
+      "rumors": [
+        "She dabbles in druidic traditions. Some say her remedies work a little too well to be purely herbal."
+      ],
+      "connections": [
+        "{{2|Church of St. Cuthbert}} — the official alternative; villagers who want discretion come here instead."
+      ],
+      "npcs": [
+        {
+          "name": "Ceyla the Elder",
+          "role": "Cunningwoman",
+          "note": "Female human. Local healer, herbalist, and dabbler in druidic traditions. Respected — and quietly feared — by the village."
+        }
+      ],
+      "slug": "cunningwomans-house"
+    },
+    {
+      "id": 15,
+      "name": "The Schoolhouse",
+      "type": "school",
+      "desc": "A single-room timber hall where the village children are taught. Children's voices echo through it by day; by evening it falls quiet.",
+      "known": [
+        "Mistress Aevalyn runs it. She is an elf — unusual in a village this small, and *old enough to remember things no one else does*."
+      ],
+      "npcs": [
+        {
+          "name": "Mistress Aevalyn",
+          "role": "Schoolmistress",
+          "note": "Female elf. Teaches the village children. Her age and her knowledge of local history make her a quietly significant figure in Stoneford."
+        }
+      ],
+      "slug": "the-schoolhouse",
+      "slug_aliases": [
+        "schoolhouse"
+      ]
+    },
+    {
+      "id": 10,
+      "hotspot": "legend",
+      "coords": [
+        125,
+        404,
+        300,
+        452
+      ],
+      "name": "River Vallorca",
+      "type": "water",
+      "image": {
+        "src": "../locations/riverside.jpg",
+        "caption": "The Vallorca at Stoneford"
+      },
+      "desc": "The Vallorca flows east past Stoneford toward {{willip:49|Willip}} and the Nyr Dyv. The ford here — a wide, shallow crossing — allows carts and riders to pass safely in summer. Two wooden bridges span the river, though they need frequent repair after spring floods.",
+      "known": [
+        "The ford is passable in summer. The bridges are often in need of repair.",
+        "Osgar the Ferryman provides year-round crossing when the bridges are down."
+      ],
+      "connections": [
+        "{{13|The Haunted River}} — this stretch of the Vallorca was once haunted by spirits tied to Syfka's curse.",
+        "[Chronicle I — The Curse on the River](../chronicle-1.html#the-curse-on-the-river) — the missing fisherman was found in this stretch; the haunting began here."
+      ],
+      "npcs": [
+        {
+          "name": "Osgar the Ferryman",
+          "role": "Ferryman",
+          "note": "Male human, one-eyed. Operates the small ferry across the Vallorca River year-round."
+        }
+      ],
+      "slug": "river-vallorca"
+    },
+    {
+      "id": 16,
+      "name": "Stoneford",
+      "type": "village",
+      "hotspot": "legend",
+      "coords": [
+        41,
+        56,
+        524,
+        273
+      ],
+      "pinned": true,
+      "images": [
+        {
+          "src": "../locations/riverside2.jpg",
+          "caption": "Stoneford, a hamlet on the Vallorca"
+        },
+        {
+          "src": "../locations/riverside.jpg",
+          "caption": "The Vallorca at Stoneford"
+        }
+      ],
+      "desc": "A small farming hamlet on the Vallorca River, east of the Brackenveil Forest and west of Willip. The village is old enough to remember the Greyhawk Wars and the shadow of {{god:Iuz}} — most of its people have never left, and most expect they never will.",
+      "known": [
+        "Home village of the Wardens. Everything began here."
+      ],
+      "history": [
+        "The hamlet sits on an ancient Flan settlement — the {{7|Standing Stone}} and the {{12|Weeping Stones}} barrow predate Furyondy's rise by centuries."
+      ],
+      "npcs": [],
+      "slug": "stoneford"
+    }
+  ]
+}

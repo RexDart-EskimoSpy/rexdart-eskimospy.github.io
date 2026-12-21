@@ -1,0 +1,109 @@
+{
+  "generated": "2026-12-18T21:44:58Z",
+  "party": [
+    {
+      "key": "Dell",
+      "label": "Dell Avi'Oso",
+      "source": "party",
+      "img": "../images/Dell%20Avi'Oso.jpg",
+      "href": "../party.html#dell",
+      "aliases": [
+        "Dell",
+        "Dell Avi'Oso"
+      ],
+      "kind": "Goliath Warlock · Archfey Patron",
+      "meta": "Background: Acolyte · Level 5"
+    },
+    {
+      "key": "Frances",
+      "label": "Frances Smith",
+      "source": "party",
+      "img": "../images/Frances%20Smith.jpg",
+      "href": "../party.html#frances",
+      "aliases": [
+        "Frances",
+        "Frances Smith"
+      ],
+      "kind": "Human Fighter · Champion",
+      "meta": "Background: Farmer · Level 5"
+    },
+    {
+      "key": "Vesper",
+      "label": "Vesper Stormshadow",
+      "source": "party",
+      "img": "../images/Vesper%20Stormshadow.jpg",
+      "href": "../party.html#vesper",
+      "aliases": [
+        "Vesper",
+        "Vesper Stormshadow"
+      ],
+      "kind": "Elf Rogue · Thief",
+      "meta": "Background: Charlatan · Level 5"
+    },
+    {
+      "key": "Jacques",
+      "label": "Brother Jacques IV",
+      "source": "party",
+      "img": "../images/Brother%20Jacques%20of%20St%20Cuthbert.jpg",
+      "href": "../party.html#jacques",
+      "aliases": [
+        "Jacques",
+        "Brother Jacques IV",
+        "Brother Jacques"
+      ],
+      "kind": "Dragonborn Cleric of Olidammara · Trickery Domain",
+      "meta": "Background: Charlatan · Level 5"
+    },
+    {
+      "key": "Aether",
+      "label": "Aether",
+      "source": "party",
+      "img": "../images/Aether.jpg",
+      "href": "../party.html#aether",
+      "aliases": [
+        "Aether"
+      ],
+      "kind": "Human Wizard · Evoker",
+      "meta": "Background: Sage · Level 5"
+    },
+    {
+      "key": "Theron",
+      "label": "Theron Lydane",
+      "source": "party",
+      "img": "../images/Theron%20Lydane.jpg",
+      "href": "../party.html#theron",
+      "aliases": [
+        "Theron",
+        "Theron Lydane"
+      ],
+      "kind": "Aasimar Paladin · Oath of Glory",
+      "meta": "Background: Entertainer · Level 5"
+    },
+    {
+      "key": "Topher",
+      "label": "Topher McMeadow",
+      "source": "party",
+      "img": "../images/Topher%20McMeadow.jpg",
+      "href": "../party.html#topher",
+      "aliases": [
+        "Topher",
+        "Topher McMeadow"
+      ],
+      "kind": "Halfling Druid · Circle of the Land",
+      "meta": "Background: Sage · Level 5"
+    },
+    {
+      "key": "Jasper",
+      "aliases": [
+        "Jasper",
+        "Jasper Tygurai"
+      ],
+      "label": "Jasper Tygurai",
+      "source": "npc",
+      "img": "../npc/jasper-tygurai.jpg",
+      "kind": "",
+      "meta": "",
+      "href": "../npcs.html#jasper"
+    }
+  ]
+}
