@@ -270,10 +270,10 @@
       "name": "Harrowstead",
       "type": "town",
       "pinned": "bottom",
-      "desc": "A settlement due south of Brackenford, in the direction the Brackenford villagers were taken after Isolde's ceremony. Brother Halveth — the handler for Vrath's Seekers of Iuz cell — is known to be hiding here.",
+      "desc": "A settlement due south of Brackenford, in the direction the Brackenford villagers were taken after {{npc:Isolde|Isolde's}} ceremony. Brother Halveth — the handler for {{npc:vrath|Vrath's}} Seekers of {{god:Iuz}} cell — is known to be hiding here.",
       "known": [
         "Mule testimony from Brackenford suggested the fleeing villagers headed south — toward Harrowstead.",
-        "Documents recovered from the Seekers of Iuz cell confirmed that their handler, Brother Halveth, is currently based in Harrowstead. The Wardens chose to leave this thread for another day."
+        "Documents recovered from the Seekers of Iuz cell confirmed that their handler, {{npc:Brother Halveth}}, is currently based in Harrowstead. The Wardens chose to leave this thread for another day."
       ],
       "connections": [
         "[Chronicle IV — Leaving Brackenford](../chronicle-4.html#leaving-brackenford) — Betsy the mule saw wagons leave town heading south.",
@@ -284,6 +284,12 @@
           "name": "Brother Halveth",
           "role": "Seekers of Iuz handler",
           "note": "The handler for Vrath's Seeker cell, confirmed to be hiding in Harrowstead. The Wardens have not yet moved on this lead."
+        }
+      ],
+      "images": [
+        {
+          "src": "../maps/crypt-map.jpg",
+          "caption": "This map was collected from the Seekers at the Crypt of 100 Kings"
         }
       ],
       "gm": {
