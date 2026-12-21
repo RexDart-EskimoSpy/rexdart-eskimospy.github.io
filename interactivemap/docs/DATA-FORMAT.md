@@ -319,7 +319,7 @@ Use these as the canonical `"type"` value in JSON data files:
 | `warehouse`     | Warehouse                 | `warehouse.svg`      | Storage, docks, cargo yards |
 | `school`        | School                    | `book.svg`           | Schools, academies, libraries |
 | `residence`     | Residence                 | `house.svg`          | Homes, flats, squats |
-| `farm`          | Farm                      | `wheat.svg`          | Farms, homesteads, agricultural holdings |
+| `farm`          | Farm                      | `wheat-upright.svg`  | Farms, homesteads, agricultural holdings |
 | `ruin`          | Ruin                      | `arch-square.svg`    | Ruined buildings, abandoned structures |
 | `landmark`      | Landmark                  | `star-8-point.svg`   | Monuments, town overviews, notable features with no better type |
 | `water`         | Water / River             | `water.svg`          | Rivers, lakes, waterways |
@@ -336,7 +336,7 @@ Use these as the canonical `"type"` value in JSON data files:
 | `charity`       | Soup Kitchen / Almshouse  | `soup.svg`           | Soup kitchens, almshouses, charitable establishments |
 | `camp`          | Camp                      | `tent.svg`           | Camps, temporary settlements |
 | `map`           | Map                       | folding map (inline) | Neighbour-band tab that links to another interactive map — do not use on regular locations |
-| `town`          | Town / Settlement         | 8-point star (inline)| Town or settlement reachable from this map — used in neighbour bands |
+| `town`          | Town / Settlement         | `village.svg`        | Town or settlement reachable from this map — used in neighbour bands |
 
 Omit `type` (or set `""`) if no category fits cleanly.
 
@@ -359,7 +359,7 @@ descriptor, or use case:
 | `alms`, `soup`, `kitchen`, `almshouse` | `charity` |
 | `bazaar`, `stall` | `market` |
 | `horse`, `corral` | `stable` |
-| `homestead` | `farm` |
+| `homestead`, `wheat` | `farm` |
 | `dock`, `wharf`, `port` | `harbor` |
 | `entrance` | `gate` |
 | `abandoned` | `ruin` |
@@ -369,6 +369,9 @@ descriptor, or use case:
 | `lender` | `bank` |
 | `storage`, `depot` | `warehouse` |
 | `route`, `trail`, `path` | `road` |
+| `star` | `landmark` |
+| `menhir` | `standing_stone` |
+| `city`, `village`, `hamlet` | `town` |
 
 ### Adding a new type
 
