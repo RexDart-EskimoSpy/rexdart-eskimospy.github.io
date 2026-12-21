@@ -8,7 +8,7 @@
     { "dir": "e", "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
     { "dir": "e", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
     { "dir": "e", "label": "Stoneford",           "href": "map-stoneford.html",   "type": "village" },
-    { "dir": "s", "label": "The Flannish Mound",   "action": "open-location", "locationId": 5, "type": "ruin" }
+    { "dir": "s", "label": "The Flannish Mound",   "action": "open-location", "locationId": 5, "type": "cave" }
   ],
   "locations": [
     {
@@ -162,7 +162,7 @@
     {
       "id": 5,
       "name": "The Flannish Mound",
-      "type": "ruin",
+      "type": "cave",
       "image": {
         "src": "../locations/flan-mound.jpg",
         "caption": "The Flannish Mound"
@@ -183,8 +183,8 @@
         "Inside, Flan sacred imagery had been desecrated with graffiti of Iuz. A riddle in Abyssal barred the inner door. Beyond it: a robe room, a blood-tainted ritual basin, and finally the ceremony chamber.",
         "[[Aether]] took a cultist's necklace bearing *the spiral symbol of Iuz* — while wearing it, he heard unintelligible whispers in Abyssal.",
         "A Shadow Demon guarded the flooded antechamber before the ceremony room.",
-        "{{npc:Isolde}} conducted her ritual here with four senior cultists, including {{npc:Elder Mortwyn}} and {{npc:Tollan Redcap}}. When the Wardens gained the upper hand, Isolde dropped a fireball on the entire room, killing her fellow cultists and leaving Frances and Jacques near death. *She then walked calmly back to the village.*",
-        "[[Jasper]] fought through the mound with the Party and was present when Isolde's fireball ended the ceremony."
+        "{{npc:Isolde}} conducted her ritual here with four senior cultists, including {{npc:Elder Mortwyn}} and {{npc:Tollan Redcap}}. When the Wardens gained the upper hand, Isolde dropped a fireball on the entire room, killing her fellow cultists and leaving [[Frances]] and [[Jacques]] near death. *She then walked calmly back to the village.*",
+        "- [[Aether]] was able to escape the attack and hid outside before returning to aid his companions."
       ],
       "history": [
         "The mound dates to the Flan era. The stone decorations atop it were damaged; {{god:Iuz}}'s cultists repurposed its inner chambers for their own rites."
