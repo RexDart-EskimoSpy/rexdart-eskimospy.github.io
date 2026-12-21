@@ -601,6 +601,7 @@ body.lightbox-open { overflow: hidden; }
   line-height: 1.55;
   color: var(--ink);
   margin: 0;
+  text-indent: 1em each-line;
 }
 .drawer-divider {
   border: none;
