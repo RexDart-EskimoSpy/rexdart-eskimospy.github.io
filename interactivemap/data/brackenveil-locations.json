@@ -11,7 +11,7 @@
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
     { "dir": "nw", "label": "Oakenshire",          "action": "open-location", "locationId": 11, "edge": "corner", "type": "town" },
     { "dir": "s",  "label": "Harrowstead",         "action": "open-location", "locationId": 10, "type": "town"},
-    { "dir": "sw", "label": "The Flannish Mound",  "action": "open-location", "locationId": 3,  "edge": "corner", "type": "ruin" },
+    { "dir": "sw", "label": "The Flannish Mound",  "action": "open-location", "locationId": 3,  "edge": "corner", "type": "cave" },
     { "dir": "ne", "label": "The Weeping Stones",  "action": "open-location", "locationId": 9, "type": "ruin", "edge": "corner" }
   ],
   "locations": [
@@ -85,8 +85,8 @@
     },
     {
       "id": 3,
-      "name": "Flannish Mound",
-      "type": "ruin",
+      "name": "The Flannish Mound",
+      "type": "cave",
       "desc": "An ancient Flan burial mound on the southwest edge of the Brackenveil region, south of Brackenford. Its stone entrance leads into a network of ritual chambers repurposed by the Cult of Iuz.",
       "known": [
         "The Cult of Iuz converted the mound's inner chambers for their ceremonies. The Wardens followed cultist tracks here from Brackenford on the Night of Black Robes.",
@@ -173,8 +173,8 @@
     {
       "id": 6,
       "name": "Iron Fang Watch",
-      "type": "ruin",
-      "desc": "The ruin of an old Flannish watchtower in the centre of the Brackenveil Forest, near the Trade Road. Bandits loyal to the Black Rider used it as a forward camp.",
+      "type": "castle",
+      "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the Black Rider used it as a forward camp.",
       "known": [
         "The Wardens traveled northeast from Stoneford and found this ruin occupied by the Black Rider's bandits. The fight drew out carrion crawlers from within the structure. By the skin of their teeth the Wardens prevailed — but the bandit captain escaped on horseback toward the forest.",
         "Documents captured here revealed the Black Rider's real identity as Ser Caldus of the Shattered Banner, and included a map pointing to a campsite deeper in the Brackenveil Forest.",

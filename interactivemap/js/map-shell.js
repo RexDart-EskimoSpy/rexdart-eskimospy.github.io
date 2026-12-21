@@ -35,13 +35,15 @@
 const ALL_MAPS = [
   /* ---- Map Atlas (overview of all maps) ---- */
   { name: 'Atlas',           href: 'map-atlas.html',       interactive: 'atlas' },
+  { name: "separator" },
   /* ---- Interactive maps (full location data) ---- */
-  { name: 'Stoneford',       href: 'map-stoneford.html',   interactive: true  },
-  { name: 'Brackenford',     href: 'map-brackenford.html', interactive: true  },
-  { name: 'Morrowick',       href: 'map-morrowick.html',   interactive: true  },
-  { name: 'Gristmere',       href: 'map-gristmere.html',   interactive: true  },
-  { name: 'Willip',          href: 'map-willip.html',      interactive: true  },
+  { name: 'Stoneford',       href: 'map-stoneford.html',   interactive: 'village'  },
+  { name: 'Brackenford',     href: 'map-brackenford.html', interactive: 'village'  },
+  { name: 'Morrowick',       href: 'map-morrowick.html',   interactive: 'town'  },
+  { name: 'Gristmere',       href: 'map-gristmere.html',   interactive: 'town'  },
+  { name: 'Willip',          href: 'map-willip.html',      interactive: 'city'  },
   /* ---- stub: page exists, location data not yet added ---- */
+  { name: "separator" },
   { name: 'Stoneford, Brackenford and the Brackenveil', href: 'map-brackenveil.html',          interactive: 'stub' },
   { name: 'Gristmere, Northern Reaches',                href: 'map-gristmere-north.html',      interactive: true  },
   { name: 'Eastern Furyondy',    href: 'map-eastern-furyondy.html',    interactive: true  },
@@ -86,6 +88,12 @@ const ALL_MAPS = [
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
       '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"/>' +
     '</svg>';
+
+    /* City/town/village icon */
+  const SVG_CITY_ICON = 
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 11" width="1em" height="1em" fill="currentColor" aria-hidden="true">' +
+  '<path d="M2.777,2.3.3,5.6a.272.272,0,0,0-.05.15A.25.25,0,0,0,.5,6H1V9.745A.255.255,0,0,0,1.255,10h2.49A.255.255,0,0,0,4,9.745H4V5.467A.253.253,0,0,1,4.064,5.3L5,4.5,3.2,2.316A.255.255,0,0,0,2.777,2.3ZM3,7H2V6H3ZM9.75,3h-.5A.25.25,0,0,0,9,3.25V5.2L7.658,4.126a.253.253,0,0,0-.316,0L5.1,5.926a.253.253,0,0,0-.095.2V9.747A.253.253,0,0,0,5.253,10H6.747A.253.253,0,0,0,7,9.747H7V8H8V9.747A.253.253,0,0,0,8.253,10H9.747A.253.253,0,0,0,10,9.747h0V3.25A.25.25,0,0,0,9.75,3ZM7,7H6V6H7ZM9,7H8V6H9Z"/>' +
+  '</svg>';
 
   /* Atlas icon — 2×2 grid of map tiles, same stroke style as other icons. */
   const SVG_ATLAS_ICON =
@@ -147,25 +155,34 @@ const ALL_MAPS = [
   var prevWasAtlas = false;
   var hitNonTrue   = false;
   const pickerEntries = ALL_MAPS.map(function (m) {
+    if (m.name === "separator" || m.name === "sep") //If a separator, return here
+    {
+      return '<hr class="map-picker-sep" role="separator">'; 
+    }
+
     const isCurrent = m.href === filename || m.href === './' + filename;
     const iconSlot = m.interactive === 'atlas'
       ? '<span class="map-picker-icon" aria-hidden="true">' + SVG_ATLAS_ICON + '</span>'
-      : m.interactive
-        ? '<span class="map-picker-icon" aria-hidden="true">' + SVG_MAP_ICON + '</span>'
-        : '<span class="map-picker-icon map-picker-icon--empty" aria-hidden="true"></span>';
-    var sep = '';
-    if (prevWasAtlas) {
+      : m.interactive === 'city' || m.interactive === 'town' || m.interactive === 'village'
+        ? '<span class="map-picker-icon" aria-hidden="true">' + SVG_CITY_ICON + '</span>'
+        : m.interactive
+          ? '<span class="map-picker-icon" aria-hidden="true">' + SVG_MAP_ICON + '</span>'
+          : '<span class="map-picker-icon map-picker-icon--empty" aria-hidden="true"></span>';
+    // var sep = '';  //Remove logic checks for separator, just use "name": "separator" in the object
+    /* if (prevWasAtlas) {
       sep = '<hr class="map-picker-sep" role="separator">';
     } else if (!hitNonTrue && m.interactive !== true && m.interactive !== 'atlas') {
       hitNonTrue = true;
       sep = '<hr class="map-picker-sep" role="separator">';
     }
-    prevWasAtlas = (m.interactive === 'atlas');
-    return sep + '<a href="' + m.href + '" class="map-picker-entry"' +
+    prevWasAtlas = (m.interactive === 'atlas');*/
+    return '<a href="' + m.href + '" class="map-picker-entry"' +
       (isCurrent ? ' aria-current="page"' : '') + '>' +
       iconSlot +
       '<span class="map-picker-name">' + m.name + '</span>' +
     '</a>';
+
+
   }).join('');
 
   /* ---- <header> ---------------------------------------------------------- */

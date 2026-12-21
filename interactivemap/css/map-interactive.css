@@ -448,7 +448,7 @@ html { touch-action: manipulation; }
 .carousel-prev,
 .carousel-next {
   position: absolute;
-  top: calc(50% - 10px); /* centre on image, not on caption */
+  top: calc(50% - 10px); /* center on image, not on caption */
   transform: translateY(-50%);
   background: rgba(0,0,0,0.45);
   color: #fff;
@@ -704,7 +704,7 @@ body.lightbox-open { overflow: hidden; }
 .npc-mini-next { right: 0; border-radius: 0 4px 4px 0; }
 .npc-mini-carousel:hover .npc-mini-prev,
 .npc-mini-carousel:hover .npc-mini-next { opacity: 1; }
-/* Dot pips — centred strip at the bottom */
+/* Dot pips — centered strip at the bottom */
 .npc-mini-dots {
   position: absolute;
   bottom: 3px;
@@ -1246,8 +1246,8 @@ details[open].anchor-debug summary {
 .map-band-se { grid-column: 3; grid-row: 3; }
 
 /* Band flex layout
-   N/S: row, centred horizontally (arrow at center of edge), label flows right/left of arrow.
-   W/E: row, centred vertically,   label to left (W) or right (E) of arrow — rotated 90°.
+   N/S: row, centered horizontally (arrow at center of edge), label flows right/left of arrow.
+   W/E: row, centered vertically,   label to left (W) or right (E) of arrow — rotated 90°.
    Corners: positioned absolutely at the map-touching corner pixel.              */
 .map-band-n  { display: flex; flex-direction: row; align-items: flex-end;   justify-content: center; padding: 0 4px;  min-height: 44px; }
 .map-band-s  { display: flex; flex-direction: row; align-items: flex-start; justify-content: center; padding: 0 4px;  min-height: 44px; }

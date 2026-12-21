@@ -11,7 +11,7 @@
       "type": "landmark",
       "pinned": "top",
       "no_scroll": true,
-      "desc": "The heartland of the Wardens' travels — from the Vallorca River valley in the centre, east to Willip and the Nyr Dyv, west to the Stormcrag Hills and the Wolfsrun Forest. Stoneford, Brackenford, Morrowick, Gristmere and Willip are all in this region, connected by the road along the Vallorca."
+      "desc": "The heartland of the Wardens' travels — from the Vallorca River valley in the center, east to Willip and the Nyr Dyv, west to the Stormcrag Hills and the Wolfsrun Forest. Stoneford, Brackenford, Morrowick, Gristmere and Willip are all in this region, connected by the road along the Vallorca."
     },
     {
       "id": 2,
@@ -171,7 +171,8 @@
     {
       "id": 26,
       "name": "Iron Fang Watch",
-      "type": "castle"
+      "type": "castle",
+      "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the Black Rider used it as a forward camp."
     },
     {
       "id": 27,

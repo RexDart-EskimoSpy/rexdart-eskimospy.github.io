@@ -78,7 +78,7 @@ triggers the mobile popover flow (see below).
 
 ### Horizontal bands (N / S)
 
-Tabs lay out left-to-right inside the band.  The band is a flex row, centred.
+Tabs lay out left-to-right inside the band.  The band is a flex row, centered.
 If multiple tabs exist they are spaced evenly.  The N band's tabs point upward
 (tab tip faces up, arrow points up); the S band's tabs point downward.
 

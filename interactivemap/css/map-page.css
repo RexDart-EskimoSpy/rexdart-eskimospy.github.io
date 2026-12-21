@@ -31,7 +31,7 @@ body::after { display: none; }
 header p a { color: var(--cream); text-decoration: underline; opacity: 0.85; }
 header p a:hover { color: #fff; opacity: 1; }
 
-/* Chevron tab — sits below the crimson ribbon <p>, centred, as a small crimson drop-tab.
+/* Chevron tab — sits below the crimson ribbon <p>, centered, as a small crimson drop-tab.
    The <p> ribbon uses clip-path which clips children; this button is a sibling of <p>
    so its click area is fully intact. */
 #map-picker-btn {

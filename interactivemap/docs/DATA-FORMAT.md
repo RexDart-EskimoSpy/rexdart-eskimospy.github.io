@@ -24,7 +24,7 @@ Each map has exactly one file. The file is a JSON object with two top-level keys
                              // Defaults to true (auto-panning suppressed). Set false to
                              // re-enable auto-panning for this map.
                              // A ⊙/↔ button in the drawer header always lets the user
-                             // manually centre or reset zoom regardless of this setting.
+                             // manually center or reset zoom regardless of this setting.
                              // Per-location no_scroll:true continues to work independently.
   },
   "locations": [
@@ -283,7 +283,7 @@ A location can also be explicitly hidden regardless of content using `gm.hidden:
 drafting entries that aren't ready to be player-facing yet.
 
 Set `"no_scroll": true` on a location to open its drawer **without panning the map** to
-centre on it. Use this for entries like the map's own title label, where the hotspot is
+center on it. Use this for entries like the map's own title label, where the hotspot is
 decorative and repositioning the view would be disorienting:
 
 ```json
@@ -588,7 +588,7 @@ Links whose `href` starts with `http`, `https`, or `//` automatically get
 `target="_blank" rel="noopener"`. Relative links open in the same tab.
 
 Inline images are styled by `.md-inline-img` in `map-page.css`:
-max 200 px wide, gold border, vertically centred with surrounding text.
+max 200 px wide, gold border, vertically centered with surrounding text.
 
 ### Inline text formatting
 

@@ -299,8 +299,8 @@
 
   // Toggle state for the drawer refocus button.
   // 'fit'     — next press resets to zoom-to-fit overview (default; also the only mode
-  //             when noAutoFocus is false, since auto-pan already centred the view).
-  // 'hotspot' — next press centres on the current location's hotspot. Only reachable
+  //             when noAutoFocus is false, since auto-pan already centered the view).
+  // 'hotspot' — next press centers on the current location's hotspot. Only reachable
   //             when noAutoFocus is true; openDrawer() resets to this mode in that case.
   let focusBtnMode = 'fit';
 
@@ -325,8 +325,8 @@
     const btn = drawer.querySelector('.drawer-focus-btn');
     if (!btn) return;
     if (noAutoFocus && focusBtnMode === 'hotspot') {
-      btn.setAttribute('aria-label', 'Centre map on this location');
-      btn.setAttribute('title', 'Centre on map');
+      btn.setAttribute('aria-label', 'center map on this location');
+      btn.setAttribute('title', 'center on map');
       btn.innerHTML = FOCUS_BTN_ICON_HOTSPOT;
     } else {
       btn.setAttribute('aria-label', 'Reset map to overview');
@@ -350,8 +350,8 @@
   function openDrawer(loc, rectEl) {
     currentLoc = loc;
     // When no_auto_focus is active and the location is focusable, reset to 'hotspot'
-    // so the user can manually centre on it. If the location has no coords or no_scroll,
-    // stay in 'fit' mode — there's nothing to centre on.
+    // so the user can manually center on it. If the location has no coords or no_scroll,
+    // stay in 'fit' mode — there's nothing to center on.
     // Without no_auto_focus, always stay in 'fit' mode (auto-pan already ran).
     if (noAutoFocus && loc.coords && !loc.no_scroll) focusBtnMode = 'hotspot';
     updateFocusBtn();
@@ -801,7 +801,7 @@
         focusBtnMode = 'fit';
       } else {
         zoomToFit();
-        // Only offer to re-centre if there's actually a focusable location open
+        // Only offer to re-center if there's actually a focusable location open
         focusBtnMode = (noAutoFocus && currentLoc && currentLoc.coords && !currentLoc.no_scroll)
           ? 'hotspot' : 'fit';
       }
@@ -1814,10 +1814,10 @@
     wrap.style.width    = scaledW + 'px';
     wrap.style.height   = scaledH + 'px';
     // When the scaled map is smaller than the viewport in either axis, scrollLeft/Top
-    // cannot centre it (there is no overflow to scroll). Use margins so the
-    // frame (image + bands) is visually centred inside the viewport instead.
+    // cannot center it (there is no overflow to scroll). Use margins so the
+    // frame (image + bands) is visually centered inside the viewport instead.
     // Use the frame's full rendered size (includes band columns/rows) so that
-    // the bands don't push the image off-centre.
+    // the bands don't push the image off-center.
     const vw = viewport.clientWidth;
     const vh = viewport.clientHeight;
     const frameW = marginEl.offsetWidth  || scaledW;
@@ -1870,7 +1870,7 @@
   function applyScale(newScale, focalX, focalY) {
     // focalX/Y are viewport-relative coords of the zoom focal point.
     // We want the map pixel under the focal point to stay stationary.
-    // When the wrap is margin-centred (smaller than viewport), scrollLeft is 0
+    // When the wrap is margin-centered (smaller than viewport), scrollLeft is 0
     // but the map starts at marginLeft — account for that offset here.
     const marginL = parseInt(marginEl.style.marginLeft,  10) || 0;
     const marginT = parseInt(marginEl.style.marginTop,   10) || 0;
@@ -1907,7 +1907,7 @@
     scale = fitScale;
     syncWrapSize();
 
-    // Centre the frame (image + bands) in the viewport
+    // center the frame (image + bands) in the viewport
     viewport.scrollLeft = Math.max(0, (frame ? frame.offsetWidth  : imgW * scale) - vw) / 2;
     viewport.scrollTop  = Math.max(0, (frame ? frame.offsetHeight : imgH * scale) - vh) / 2;
     updateZoomLabel();
@@ -2005,7 +2005,7 @@
 
   // Touch: single-finger pan + two-finger pinch-to-zoom.
   // Both are handled here so touch-action:none can be set for the whole gesture.
-  // Native overflow scroll is NOT used — it cannot move a margin-centred wrap.
+  // Native overflow scroll is NOT used — it cannot move a margin-centered wrap.
   (function () {
     let touches = {}, pinchDist0 = null, panning = false, hasPanned = false;
     // Single-finger pan state
@@ -2171,11 +2171,11 @@
     viewport.addEventListener('pointercancel', () => { dragging = false; viewport.style.cursor = ''; });
   })();
 
-  // ---- Scroll map to centre a hotspot ------------------------------------
+  // ---- Scroll map to center a hotspot ------------------------------------
 
   function scrollToHotspot(loc) {
     // Coordinates are in original image space; scale them to current zoom.
-    // panMapTo handles both margin-centred and scroll-overflow axes.
+    // panMapTo handles both margin-centered and scroll-overflow axes.
     // Guard: coord-less locations have no coords to scroll to.
     // Guard: no_scroll:true suppresses panning (e.g. the map's own name label —
     //   clicking it should open the drawer without repositioning the view).
@@ -2269,7 +2269,7 @@
           bottomEl.insertAdjacentHTML('afterend', window.buildNeighborBands(neighbors, 'bottom'));
           bottomEl.remove();
         }
-        // Bands change the frame size — recalculate fit so the map centres correctly.
+        // Bands change the frame size — recalculate fit so the map centers correctly.
         requestAnimationFrame(zoomToFit);
       }
 
