@@ -337,6 +337,8 @@ Use these as the canonical `"type"` value in JSON data files:
 | `camp`          | Camp                      | `tent.svg`           | Camps, temporary settlements |
 | `map`           | Map                       | folding map (inline) | Neighbour-band tab that links to another interactive map — do not use on regular locations |
 | `town`          | Town / Settlement         | `village.svg`        | Town or settlement reachable from this map — used in neighbour bands |
+| `arch_bridge`   | Bridge                    | `arch-bridge.svg`    | Stone arch bridge, crossing, aqueduct |
+| `arch_bridge_water` | Bridge                | `arch-bridge-water.svg` | Arch bridge over water (includes wavy water line) |
 
 Omit `type` (or set `""`) if no category fits cleanly.
 
@@ -372,6 +374,8 @@ descriptor, or use case:
 | `star` | `landmark` |
 | `menhir` | `standing_stone` |
 | `city`, `village`, `hamlet` | `town` |
+| `bridge`, `arches`, `aqueduct` | `arch_bridge` |
+| `bridge_water`, `aqueduct_water` | `arch_bridge_water` |
 
 ### Adding a new type
 

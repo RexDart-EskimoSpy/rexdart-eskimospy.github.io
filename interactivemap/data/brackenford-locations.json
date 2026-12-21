@@ -7,7 +7,7 @@
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
     { "dir": "e", "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
     { "dir": "e", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
-    { "dir": "e", "label": "Stoneford",           "href": "map-stoneford.html",   "type": "map" },
+    { "dir": "e", "label": "Stoneford",           "href": "map-stoneford.html",   "type": "village" },
     { "dir": "s", "label": "The Flannish Mound",   "action": "open-location", "locationId": 5, "type": "ruin" }
   ],
   "locations": [
@@ -358,7 +358,7 @@
     {
       "id": 10,
       "name": "Brackenford",
-      "type": "landmark",
+      "type": "town",
       "hotspot": "legend",
       "coords": [
         44,

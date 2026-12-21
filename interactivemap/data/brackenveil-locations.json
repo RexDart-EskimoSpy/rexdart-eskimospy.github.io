@@ -3,9 +3,9 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "w",  "label": "Brackenford",        "href": "map-brackenford.html", "type": "map" },
-    { "dir": "e",  "label": "Stoneford",          "href": "map-stoneford.html", "type": "map" },
-    { "dir": "e",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "map" },
+    { "dir": "w",  "label": "Brackenford",        "href": "map-brackenford.html", "type": "village" },
+    { "dir": "e",  "label": "Stoneford",          "href": "map-stoneford.html", "type": "village" },
+    { "dir": "e",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "town" },
     { "dir": "n", "label":  "Fairhallow",          "action": "open-location", "locationId": 12, "type": "town" },
     { "dir": "n",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },

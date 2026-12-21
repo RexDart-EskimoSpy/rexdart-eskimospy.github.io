@@ -8,11 +8,11 @@
     { "dir": "ne", "label": "The Weeping Stones",   "action": "open-location", "locationId": 12, "edge": "corner", "type": "ruin" },
     { "dir": "w",  "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
     { "dir": "w", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
-    { "dir": "w",  "label": "Brackenford",           "href": "map-brackenford.html", "type": "map" },
+    { "dir": "w",  "label": "Brackenford",           "href": "map-brackenford.html", "type": "village" },
     { "dir": "nw", "label": "The Haunted River",     "action": "open-location", "locationId": 13, "edge": "corner", "type": "water" },
     { "dir": "e",  "label": "The Roadside Standing Stone", "href": "map-morrowick.html#location-21", "type": "standing_stone" },
     { "dir": "e",  "label": "The Old Flan Bridge",   "href": "map-morrowick.html#location-19", "type": "ruin" },
-    { "dir": "e",  "label": "Morrowick",             "href": "map-morrowick.html", "type": "map" }
+    { "dir": "e",  "label": "Morrowick",             "href": "map-morrowick.html", "type": "town" }
 
 
   ],
@@ -603,7 +603,7 @@
     {
       "id": 16,
       "name": "Stoneford",
-      "type": "landmark",
+      "type": "village",
       "hotspot": "legend",
       "coords": [
         41,

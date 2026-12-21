@@ -2,7 +2,7 @@
   "config": {},
   "neighbors": [
     { "dir": "w",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
-    { "dir": "s", "label": "Willip",                 "href": "map-willip.html",            "type": "map" },
+    { "dir": "s", "label": "Willip",                 "href": "map-willip.html",            "type": "city" },
     { "dir": "n",  "label": "The Horned Lands", "action": "open-location", "locationId": "54", "type": "landmark" },
     { "dir": "ne",  "label": "Shield Lands", "action": "open-location", "locationId": 5, "type": "landmark" },
     { "dir": "ne",  "label": "White Plume Mountains", "action": "open-location", "locationId": 59, "type": "mountain" }
@@ -35,7 +35,7 @@
     {
       "id": 3,
       "name": "Critwall Bridge",
-      "type": "landmark",
+      "type": "bridge_water",
       "desc": "The bridge over the River Veng at {{2|Critwall}} — once the principal crossing between Furyondy and the {{5|Shield Lands}}.",
       "known": [
         "- [[Dell]] crossed this bridge as a child, fleeing south with his mother among thousands of refugees with the Army of Iuz on their tail.",
@@ -284,7 +284,7 @@
     {
       "id": 43,
       "name": "Stoneford",
-      "type": "town",
+      "type": "village",
       "no_scroll": true,
       "desc": "A small farming village along the Vallorca River — home to the Wardens.",
       "href": "map-stoneford.html",
@@ -317,7 +317,7 @@
     {
       "id": 46,
       "name": "Willip",
-      "type": "town",
+      "type": "city",
       "no_scroll": true,
       "desc": "A city on the {{48|Nyr Dyv}} at the mouth of the Vallorca.",
       "href": "map-willip.html",
@@ -328,7 +328,7 @@
     {
       "id": 47,
       "name": "Brackenford",
-      "type": "town",
+      "type": "village",
       "no_scroll": true,
       "desc": "A village west of Stoneford on the Vallorca.",
       "href": "map-brackenford.html"

@@ -107,6 +107,10 @@
     map:       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"/></svg>',
     // town — two-building village cluster; from data/icons/village.svg
     town:      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 11" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M2.777,2.3.3,5.6a.272.272,0,0,0-.05.15A.25.25,0,0,0,.5,6H1V9.745A.255.255,0,0,0,1.255,10h2.49A.255.255,0,0,0,4,9.745H4V5.467A.253.253,0,0,1,4.064,5.3L5,4.5,3.2,2.316A.255.255,0,0,0,2.777,2.3ZM3,7H2V6H3ZM9.75,3h-.5A.25.25,0,0,0,9,3.25V5.2L7.658,4.126a.253.253,0,0,0-.316,0L5.1,5.926a.253.253,0,0,0-.095.2V9.747A.253.253,0,0,0,5.253,10H6.747A.253.253,0,0,0,7,9.747H7V8H8V9.747A.253.253,0,0,0,8.253,10H9.747A.253.253,0,0,0,10,9.747h0V3.25A.25.25,0,0,0,9.75,3ZM7,7H6V6H7ZM9,7H8V6H9Z"/></svg>',
+    // arch_bridge — stone arch bridge; from data/icons/arch-bridge.svg
+    arch_bridge: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 15" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M15 6C13.9 6 13 6.9 13 8L13 12L9.5 12L9.5 8C9.5 6.9 8.6 6 7.5 6C6.4 6 5.5 6.9 5.5 8L5.5 12L2 12L2 8C2 6.9 1.1 6 0 6L0 3L15 3L15 6Z"/></svg>',
+    // arch_bridge_water — arch bridge over water; from data/icons/arch-bridge-water.svg
+    arch_bridge_water: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 15" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M15 2L15 5C13.9 5 13 5.9 13 7L13 10.05C12.84 10.02 12.67 10 12.5 10C11.95 10 11.42 10.19 10.98 10.53L10.67 10.78C10.5 10.92 10.28 11 10.05 11L9.95 11C9.79 11 9.64 10.96 9.5 10.89L9.5 7C9.5 5.9 8.6 5 7.5 5C6.4 5 5.5 5.9 5.5 7L5.5 10.89C5.36 10.96 5.21 11 5.05 11L4.95 11C4.72 11 4.5 10.92 4.33 10.78L4.01 10.53C3.58 10.19 3.05 10 2.5 10C2.33 10 2.16 10.02 2 10.06L2 7C2 5.9 1.1 5 0 5L0 2L15 2ZM6.3 13.06L6.61 12.81C6.86 12.61 7.18 12.5 7.5 12.5C7.82 12.5 8.14 12.61 8.39 12.81L8.7 13.06C9.06 13.34 9.5 13.5 9.95 13.5L10.05 13.5C10.5 13.5 10.94 13.34 11.3 13.06L11.61 12.81C11.86 12.61 12.18 12.5 12.5 12.5C12.82 12.5 13.14 12.61 13.39 12.81L13.71 13.06C14.01 13.31 14.39 13.46 14.78 13.49L15 13.5L15 12L14.95 12C14.49 12 14.06 11.85 13.71 11.57L13.39 11.31C13.14 11.11 12.82 11 12.5 11C12.18 11 11.86 11.11 11.61 11.31L11.3 11.56C10.94 11.85 10.5 12 10.05 12L9.95 12C9.5 12 9.06 11.85 8.7 11.56L8.39 11.31C8.14 11.11 7.82 11 7.5 11C7.18 11 6.86 11.11 6.61 11.31L6.3 11.56C5.94 11.85 5.5 12 5.05 12L4.95 12C4.5 12 4.06 11.85 3.7 11.56L3.39 11.31C3.14 11.11 2.82 11 2.5 11C2.18 11 1.86 11.11 1.61 11.31L1.29 11.57C0.99 11.81 0.61 11.96 0.22 12L0 12L0 13.5L0.05 13.5C0.51 13.5 0.94 13.34 1.29 13.06L1.61 12.81C1.86 12.61 2.18 12.5 2.5 12.5C2.82 12.5 3.14 12.61 3.39 12.81L3.7 13.06C4.06 13.34 4.5 13.5 4.95 13.5L5.05 13.5C5.5 13.5 5.94 13.34 6.3 13.06Z"/></svg>',
     // fire — flame silhouette; from data/icons/fire-silhouette.svg
     fire:      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1em" height="1em" aria-hidden="true" fill="currentColor"><path d="m 98.59,51.16 c -4.23,0.92 -7.88,3.28 -9.59,7.35 -1.03,2.47 -2.47,8.85 -6.42,7.2 -1.89,-0.78 -1.86,-3.49 -1.64,-5.18 0.47,-3.47 2.03,-6.64 3.1,-9.94 1.1,-3.42 2.05,-6.86 2.73,-10.4 C 89.05,28.47 88.42,14.97 80.13,5.6 78.73,4 75.2,0.3 72.87,0.22 c -1.44,-0.04 -0.02,1.66 0.38,2.23 0.81,1.17 1.49,2.44 2.01,3.77 6.13,15.64 -8.98,27.55 -18.91,36.82 -4.76,4.45 -8.56,9.17 -11.98,14.68 -0.34,0.53 -1.09,2.31 -2.06,1.94 -1.15,-0.44 -1.27,-3.07 -1.63,-4.05 -0.68,-1.88 -1.73,-3.93 -3.08,-5.4 -2.61,-2.86 -6.26,-4.79 -10.21,-4.53 -0.15,0.01 -0.58,0.08 -1.11,0.2 -0.83,0.18 -3.05,0.47 -2.45,1.81 0.31,0.69 1.22,0.63 1.87,0.82 8.34,2.56 8.15,11.3 6.8,18.32 -2.44,12.78 -9.2,24.86 -4.4,38 5.66,15.49 23.38,25.16 39.46,22.5 4.39,-0.72 9.45,-2.14 13.39,-4.26 4.19,-2.26 8.78,-5.35 12.05,-8.83 4.21,-4.47 6.89,-10.2 7.68,-16.27 0.93,-7.02 -1.31,-13.64 -3.35,-20.27 -2.46,-8 -5.29,-21.06 4.93,-24.97 0.5,-0.2 1.5,-0.35 1.85,-0.88 1.3,-1.94 -4.94,-0.81 -5.52,-0.69 z"/></svg>',
     // fire_cutout — flame with evenodd inner cutout; from data/icons/fire-cutout.svg
@@ -151,6 +155,8 @@
     camp:          'Camp',
     map:           'Map',
     town:          'Town / Settlement',
+    arch_bridge:       'Bridge',
+    arch_bridge_water: 'Bridge',
     // palette-only entries (no location type key; available for future use)
     fire:          'Fire',
     fire_cutout:   'Fire',
@@ -246,6 +252,12 @@
     city:    'town',
     village: 'town',
     hamlet:  'town',
+    // arch_bridge / arch_bridge_water
+    bridge:          'arch_bridge',
+    arches:          'arch_bridge',
+    aqueduct:        'arch_bridge',
+    bridge_water:    'arch_bridge_water',
+    aqueduct_water:  'arch_bridge_water',
   };
 
   // Resolve a type string through LOCATION_ALIASES to its primary key.

@@ -2,20 +2,21 @@
   "config": {},
   "neighbors": [
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
-    { "dir": "e",  "label": "Willip",               "href": "map-willip.html",           "type": "map" }
+    { "dir": "e",  "label": "Willip",               "href": "map-willip.html",           "type": "city" }
   ],
   "locations": [
     {
       "id": 1,
       "name": "Eastern Furyondy Region",
       "type": "landmark",
+      "pinned": "top",
       "no_scroll": true,
       "desc": "The heartland of the Wardens' travels — from the Vallorca River valley in the centre, east to Willip and the Nyr Dyv, west to the Stormcrag Hills and the Wolfsrun Forest. Stoneford, Brackenford, Morrowick, Gristmere and Willip are all in this region, connected by the road along the Vallorca."
     },
     {
       "id": 2,
       "name": "Stoneford",
-      "type": "town",
+      "type": "village",
       "no_scroll": true,
       "desc": "A small farming village along the Vallorca River — home to the Wardens.",
       "href": "map-stoneford.html"
@@ -23,7 +24,7 @@
     {
       "id": 3,
       "name": "Brackenford",
-      "type": "town",
+      "type": "village",
       "no_scroll": true,
       "desc": "A village west of Stoneford on the Vallorca. The Wardens last found it emptied of its people.",
       "href": "map-brackenford.html"
@@ -47,7 +48,7 @@
     {
       "id": 6,
       "name": "Willip",
-      "type": "town",
+      "type": "city",
       "no_scroll": true,
       "desc": "A city on the Nyr Dyv at the mouth of the Vallorca.",
       "href": "map-willip.html"
@@ -85,8 +86,7 @@
         "Gristmere's economy depends heavily on ore from the Briarhollow Knolls.",
         "Vrak and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of Iuz.",
         "Rowan Roger-Reviers of Briarhollow Ore Traders paid the Wardens 80 gold for reopening the wagon trail."
-      ],
-      "pinned": "bottom"
+      ]
     },
     {
       "id": 11,
@@ -131,8 +131,7 @@
     {
       "id": 18,
       "name": "Greyfen Bluffs",
-      "type": "mountain",
-      "pinned": "bottom"
+      "type": "mountain"
     },
     {
       "id": 19,
@@ -235,63 +234,53 @@
     {
       "id": 38,
       "name": "Oakshadow Vale",
-      "type": "landmark",
-      "pinned": "bottom"
+      "type": "landmark"
     },
     {
       "id": 39,
       "name": "Stormcrag Hills",
-      "type": "mountain",
-      "pinned": "bottom"
+      "type": "mountain"
     },
     {
       "id": 40,
       "name": "Stonetread Heights",
-      "type": "mountain",
-      "pinned": "bottom"
+      "type": "mountain"
     },
     {
       "id": 41,
       "name": "Dreadwood Thickets",
-      "type": "forest",
-      "pinned": "bottom"
+      "type": "forest"
     },
     {
       "id": 42,
       "name": "Wolfsrun Forest",
-      "type": "forest",
-      "pinned": "bottom"
+      "type": "forest"
     },
     {
       "id": 43,
       "name": "Embercrest Hills",
-      "type": "mountain",
-      "pinned": "bottom"
+      "type": "mountain"
     },
     {
       "id": 44,
       "name": "Greenwood Verge",
-      "type": "forest",
-      "pinned": "bottom"
+      "type": "forest"
     },
     {
       "id": 45,
       "name": "The Barrow Fens",
-      "type": "landmark",
-      "pinned": "bottom"
+      "type": "landmark"
     },
     {
       "id": 46,
       "name": "Hollowmere Wilds",
-      "type": "forest",
-      "pinned": "bottom"
+      "type": "forest"
     },
     {
       "id": 47,
-      "name": "R. Vallorca",
+      "name": "Vallorca River",
       "type": "water",
-      "desc": "The Vallorca River flows east from the highlands through Brackenford, Stoneford, Morrowick, and Gristmere before turning south toward Willip and the Nyr Dyv.",
-      "pinned": "bottom"
+      "desc": "The Vallorca River flows east from the highlands through Brackenford, Stoneford, Morrowick, and Gristmere before turning south toward Willip and the Nyr Dyv."
     }
   ]
 }

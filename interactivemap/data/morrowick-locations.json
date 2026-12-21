@@ -6,12 +6,12 @@
     { "dir": "n",  "label": "Northern Reaches", "href": "map-gristmere-north.html", "type": "map" },
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
     { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
-    { "dir": "w",  "label": "The Old Flan Bridge",       "action": "open-location", "locationId": 19, "type": "ruin" },
+    { "dir": "w",  "label": "The Old Flan Bridge",       "action": "open-location", "locationId": 19, "type": "bridge_water" },
     { "dir": "w",  "label": "The Roadside Standing Stone", "action": "open-location", "locationId": 21, "type": "standing_stone" },
-    { "dir": "w",  "label": "Stoneford",                 "href": "map-stoneford.html", "type": "map" },
+    { "dir": "w",  "label": "Stoneford",                 "href": "map-stoneford.html", "type": "village" },
     { "dir": "s",  "label": "The Crypt of 100 Kings",    "action": "open-location", "locationId": 20, "type": "ruin" },
-    { "dir": "se", "label": "Gristmere",                 "href": "map-gristmere.html", "type": "map", "edge": "corner" },
-    { "dir": "e", "label": "Gristmere",                 "href": "map-gristmere.html", "type": "map", "edge": "corner" }
+    { "dir": "se", "label": "Gristmere",                 "href": "map-gristmere.html", "type": "town", "edge": "corner" },
+    { "dir": "e", "label": "Gristmere",                 "href": "map-gristmere.html", "type": "town", "edge": "corner" }
   ],
   "locations": [
     {
@@ -461,7 +461,7 @@
     {
       "id": 19,
       "name": "The Old Flan Bridge",
-      "type": "ruin",
+      "type": "bridge_water",
       "coords": [
         58,
         910,
@@ -636,7 +636,7 @@
     {
       "id": 22,
       "name": "Morrowick",
-      "type": "landmark",
+      "type": "town",
       "hotspot": "legend",
       "coords": [
         25,

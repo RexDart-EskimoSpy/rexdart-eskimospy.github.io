@@ -3,11 +3,11 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "s",  "label": "Gristmere",     "href": "map-gristmere.html",  "type": "map" },
-    { "dir": "w",  "label": "Morrowick",      "href": "map-morrowick.html",  "type": "map" },
+    { "dir": "s",  "label": "Gristmere",     "href": "map-gristmere.html",  "type": "town" },
+    { "dir": "w",  "label": "Morrowick",      "href": "map-morrowick.html",  "type": "town" },
     { "dir": "ne", "label": "Vinters Rest",   "action": "open-location", "locationId": 10, "type": "town", "edge": "corner" },
     { "dir": "e",  "label": "Tinmere",        "action": "open-location", "locationId": 11, "type": "town" },
-    { "dir": "se", "label": "Willip",        "href": "map-willip.html", "type": "map" },
+    { "dir": "se", "label": "Willip",        "href": "map-willip.html", "type": "city" },
     { "dir": "sw", "label": "Selbrook",       "action": "open-location", "locationId": 12, "type": "town", "edge": "corner" },
     { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
     { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" }
@@ -149,7 +149,7 @@
     {
       "id": 6,
       "name": "The Currin Farm Fire",
-      "type": "farm",
+      "type": "fire_cutout",
       "desc": "The Currin Farm, northwest of Gristmere's North Gate, marked on this survey as *The Farm Fire* — the site of the gnoll raid led by {{npc:Skarn the Red Jawed}} in which the barn was burned.",
       "known": [
         "The farm was attacked at night by gnolls led by {{npc:Skarn the Red Jawed}}. The barn was destroyed; the house was saved by the town's fire brigade.",

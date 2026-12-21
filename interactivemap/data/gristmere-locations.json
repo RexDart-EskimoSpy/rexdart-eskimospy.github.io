@@ -3,7 +3,7 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "nw", "label": "Morrowick",          "href": "map-morrowick.html",       "type": "map", "edge": "corner" },
+    { "dir": "nw", "label": "Morrowick",          "href": "map-morrowick.html",       "type": "town", "edge": "corner" },
     { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map", "edge": "corner" },
     { "dir": "n",  "label": "Northern Reaches", "href": "map-gristmere-north.html", "type": "map" },
     { "dir": "n",  "label": "Thistlewood Forest", "href": "map-gristmere-north.html#location-3", "type": "forest" },
@@ -11,16 +11,16 @@
     { "dir": "n",  "label": "Ferrin Cambray Attack", "href": "map-gristmere-north.html#location-8", "type": "landmark" },
     { "dir": "n",  "label": "The Bone Cairns", "href": "map-gristmere-north.html#location-5", "type": "ruin" },
     { "dir": "n",  "label": "Briarhollow Knolls", "href": "map-gristmere-north.html#location-4", "type": "mountain" },
-    { "dir": "e",  "label": "Willip",             "href": "map-willip.html",          "type": "map" },
-    { "dir": "se",  "label": "Willip",             "href": "map-willip.html",          "type": "map" },
-    { "dir": "w",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "map" },
+    { "dir": "e",  "label": "Willip",             "href": "map-willip.html",          "type": "city" },
+    { "dir": "se",  "label": "Willip",             "href": "map-willip.html",          "type": "city" },
+    { "dir": "w",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "town" },
     { "dir": "ne", "label": "De Bauvais Attack", "href": "map-gristmere-north.html#location-16", "type": "landmark" }
   ],
   "locations": [
     {
       "id": 1,
       "name": "Gristmere",
-      "type": "landmark",
+      "type": "town",
       "hotspot": "legend",
       "coords": [
         29,
