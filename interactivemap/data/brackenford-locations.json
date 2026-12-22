@@ -8,6 +8,7 @@
     { "dir": "e", "label": "Brackenveil Region", "href": "map-brackenveil.html", "type": "map" },
     { "dir": "e", "label": "The Bell and Buckle Inn", "href": "map-brackenveil.html#location-1", "type": "inn" },
     { "dir": "e", "label": "Stoneford",           "href": "map-stoneford.html",   "type": "village" },
+    { "dir": "s", "label": "The Copse South of Town",  "action": "open-location", "locationId": 9, "type": "forest" },
     { "dir": "s", "label": "The Flannish Mound",   "action": "open-location", "locationId": 5, "type": "cave" }
   ],
   "locations": [
@@ -339,8 +340,7 @@
       "known": [
         "The Wardens followed the cultists' tracks through this copse on the Night of Black Robes, arriving at the Flannish Mound beyond it.",
         "After Isolde's fireball and the destruction of the ceremony, [[Aether]] hid here and watched {{npc:Isolde}} walk calmly back through these trees toward the village.",
-        "The Wardens took their long rest here, hidden among the trees, before returning to find Brackenford empty and the church burned.",
-        "[[Jasper]] rested here with the Party after the ceremony, too wounded to pursue Isolde or investigate the village until morning."
+        "The Wardens took their long rest here, hidden among the trees, before returning to find Brackenford empty and the church burned to the ground."
       ],
       "connections": [
         "{{5|The Flannish Mound}} — through the trees to the south, where the cult held its ceremony.",
