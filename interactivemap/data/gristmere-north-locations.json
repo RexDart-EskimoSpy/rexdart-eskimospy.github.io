@@ -347,7 +347,40 @@
         }
       ],
       "slug": "to-de-bauvais-farm"
-    }
+    },
+    {
+      "id": 16,
+      "name": "The Crypt of 100 Kings",
+      "type": "ruin",
+      "desc": "The Flannish ruins south of Morrowick said to be a tomb the Flan had constructed long ago.",
+      "coords": [
+        261,
+        745,
+        562,
+        809
+      ],
+      "images": [
+        {
+          "src": "../locations/crypt.jpg",
+          "caption": "The Crypt of 100 Kings"
+        },
+        {
+          "src": "../maps/crypt-map.jpg",
+          "caption": "This map was collected from the Seekers indicating the location of the crypt"
+        }
+      ],
+      "known": [
+        "Local legend speculates that the crypt doesn't exist.",
+        "When the party arrives, it looks as if the earth has broken apart at the seams.  It is a site similar to the [Weeping Stones](map-stoneford.html#location-12).",
+        "- The hillside has a huge hole, as if the hills cleave it open...",
+        "Outside are another party's horses, and in the saddlebags were maps and documents originating from individuals known as the Seekers.  One of these was a map showing the crypt along a route from [Morrowick](map-morrowick.html) to [Harrowstead](map-brackenveil.html#location-10)."
+      ],
+      "connections": [
+        "[The Crypt of 100 Kings](map-morrowick.html#location-20) — See more of the story here",
+        "[Chronicle IV - The Weight Is Yours Now](../chronicle-6.html) — Additional info on the party's adventure in the crypt."
+      ],
+      "slug": "crypt-of-100-kings"
+    }    
   ]
   
 }
