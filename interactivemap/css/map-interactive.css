@@ -14,12 +14,12 @@ main.map-page { max-width: none; padding: 0; gap: 0; }
 html { touch-action: manipulation; }
 
 /* - Mobile view for header always on map pages - */
-  header{max-height: 4rem; display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center;padding:18px 16px 16px;text-align:left}
+  header{max-height: 5rem; display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center;padding:18px 16px 16px;text-align:left}
   header::after{inset:6px}
-  header::before{display:none; grid-column:1;grid-row:1 / span 2;width:56px;height:56px;margin:0;}
+  header::before{display:none; grid-column:1;grid-row:1 / span .5;width:56px;height:56px;margin:0;}
   header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:center;}
   header p{grid-column:2;margin-top:2px;font-size:15px}
-  header div.map-zoom-controls{grid-column:1;grid-row:2;margin-top: 16px; margin-left: -4px;}
+  header div.map-zoom-controls{grid-column:1;grid-row:3;margin-top: 22px; margin-left: 0px;}
   header div.banner-box{grid-column-start:1;grid-column-end:3;grid-row:2}
 
 @media(max-width:640px) {
@@ -30,6 +30,21 @@ html { touch-action: manipulation; }
 @media(max-width:320px) {
   header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(14px,6.4vw,21px);text-align:center;}
   header::before{display: none;}
+}
+
+/* Temp adjustment to banner images that flank left and right sides in non-mobile */
+@media(min-width: 1100px) {
+  header {
+    background-position: left max(24px,calc(50vw - 640px)) top 5px,right max(24px,calc(50vw - 640px)) top 5px;
+    background-size: clamp(170px,24vw,250px) auto;
+  }
+}
+
+@media(min-width: 900px) {
+  header {
+    background-position: left max(24px,calc(50vw - 640px)) top 5px,right max(24px,calc(50vw - 640px)) top 5px;
+    background-size: clamp(170px,24vw,250px) auto;
+  }
 }
 
 /* - Banner - */
@@ -120,6 +135,7 @@ html { touch-action: manipulation; }
   width: 32px;
   height: 32px;
   min-height: 32px;
+  min-width: 32px;
   padding: 0;
   justify-content: center;
 }
@@ -138,12 +154,14 @@ html { touch-action: manipulation; }
 #btn-zoom-fit {
   font-weight: 600;
   border-radius: 5px;
-  min-width: 32px;
+  /*min-width: 32px;*/
 }
+
 /* Zoom % label: fixed width, text-only */
 .map-zoom-label {
   width: 52px;
   min-height: 32px;
+  min-width: 52px;
   padding: 0;
   text-align: center;
   font-size: 19px !important;
@@ -156,6 +174,7 @@ html { touch-action: manipulation; }
 .map-zoom-label.map-toolbar-btn--small {
   width: 36px;
   min-height: 20px;
+  min-width: 32px;
   padding: 0;
   text-align: center;
   font-size: 12px !important;
@@ -177,10 +196,12 @@ html { touch-action: manipulation; }
   font-size: 16px;
   cursor: pointer;
   transition: background .15s, border-color .15s;
+  opacity: 40%;
 }
 .map-toolbar-btn:hover, .map-back:hover {
   background: #fff8e4;
   border-color: var(--crimson);
+  opacity: 100%;
 }
 .map-toolbar-btn img, .map-back img { width: 18px; height: 18px; }
 /* ---- Map viewport: scrollable/pannable ---- */
@@ -361,6 +382,7 @@ html { touch-action: manipulation; }
   /* Only animate transform (open/close slide). Height/width are set directly
      during drag — no transition there or the drawer lags behind the finger. */
   transition: transform .25s ease;
+  margin-right: -5px; /* kludge to hide the sidebar completely when in non-mobile mode and no location is loaded */
 }
 /* Desktop: right-side panel — flex row: handle on left, scroll content on right */
 @media (min-width: 900px) {

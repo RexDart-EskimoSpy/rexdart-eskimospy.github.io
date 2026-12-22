@@ -208,11 +208,11 @@ const ALL_MAPS = [
     '<h1>The Wardens of Stoneford</h1>' +
     /*'<div class="map-toolbar">' +*/
       '<div class="map-zoom-controls" role="group" aria-label="Zoom">' +
-        '<button id="btn-zoom-out" class="map-toolbar-btn--small" aria-label="Zoom out">' +
+        '<button id="btn-zoom-out" class="map-toolbar-btn" aria-label="Zoom out">' +
           '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="13" y2="8"/></svg>' +
         '</button>' +
-        '<button id="btn-zoom-fit" class="map-toolbar-btn--small map-zoom-label" aria-label="Reset zoom to fit">100%</button>' +
-        '<button id="btn-zoom-in"  class="map-toolbar-btn--small" aria-label="Zoom in">' +
+        '<button id="btn-zoom-fit" class="map-toolbar-btn map-zoom-label" aria-label="Reset zoom to fit">100%</button>' +
+        '<button id="btn-zoom-in"  class="map-toolbar-btn" aria-label="Zoom in">' +
           '<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="7" y="1" width="2" height="14" rx="1"/><rect x="1" y="7" width="14" height="2" rx="1"/></svg>' +
         '</button>' +
       '</div>' +
