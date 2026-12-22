@@ -44,8 +44,8 @@ const ALL_MAPS = [
   { name: 'Willip',          href: 'map-willip.html',      interactive: 'city'  },
   /* ---- stub: page exists, location data not yet added ---- */
   { name: "separator" },
-  { name: 'Stoneford, Brackenford and the Brackenveil', href: 'map-brackenveil.html',          interactive: 'stub' },
-  { name: 'Gristmere, Northern Reaches',                href: 'map-gristmere-north.html',      interactive: true  },
+  { name: 'Brackenveil', href: 'map-brackenveil.html',          interactive: 'stub' },
+  { name: 'Northern Reaches',                href: 'map-gristmere-north.html',      interactive: true  },
   { name: 'Eastern Furyondy',    href: 'map-eastern-furyondy.html',    interactive: true  },
   { name: 'The Northern Marches', href: 'map-northern-marches.html',   interactive: true  },
   /* ---- Static maps only (link to maps.html anchor) ---- */
@@ -124,6 +124,15 @@ const ALL_MAPS = [
       '<rect x="1" y="7" width="14" height="2" rx="1" transform="rotate(45 8 8)"/>' +
     '</svg>';
 
+  const SVG_LOCATIONS = 
+    '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M9 5a3 3 0 0 1 6 0"/>' +
+      '<path d="M7 8h10l-1 11H8z"/>' +
+      '<path d="M6 21h12"/>' +
+      '<path d="M12 11c2 2 2 5 0 5s-2-3 0-5z"/>' +
+    '</svg>'
+
+
   const NAV_LINKS =
     '<a href="../index.html">Great Hall</a>' +
     '<a href="../chronicle.html">The Chronicle</a>' +
@@ -134,6 +143,9 @@ const ALL_MAPS = [
     '<a href="../handouts.html">Handouts</a>' +
     '<a href="../lore.html">World Lore</a>' +
     '<a href="../gods.html">The Gods</a>';
+
+  const FOOTER_PARAGRAPH =
+  '<p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. \u00a9Wizards of the Coast LLC.</p>';
 
   /* ---- Nav icon stylesheet -----------------------------------------------
      css/nav-icons.css is the single source of truth for nav icon paths.
@@ -194,10 +206,28 @@ const ALL_MAPS = [
   const header = document.createElement('header');
   header.innerHTML =
     '<h1>The Wardens of Stoneford</h1>' +
-    '<p><a href="../maps.html">Map Room</a> \u2014 <strong>' + name + '</strong></p>' +
-    '<button id="map-picker-btn" aria-haspopup="true" aria-expanded="false" aria-controls="map-picker-panel">' +
-      SVG_CHEVRON_DOWN +
-    '</button>' +
+    /*'<div class="map-toolbar">' +*/
+      '<div class="map-zoom-controls" role="group" aria-label="Zoom">' +
+        '<button id="btn-zoom-out" class="map-toolbar-btn--small" aria-label="Zoom out">' +
+          '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="13" y2="8"/></svg>' +
+        '</button>' +
+        '<button id="btn-zoom-fit" class="map-toolbar-btn--small map-zoom-label" aria-label="Reset zoom to fit">100%</button>' +
+        '<button id="btn-zoom-in"  class="map-toolbar-btn--small" aria-label="Zoom in">' +
+          '<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="7" y="1" width="2" height="14" rx="1"/><rect x="1" y="7" width="14" height="2" rx="1"/></svg>' +
+        '</button>' +
+      '</div>' +
+      
+      '<div class="banner-box">' +
+        '<div class="banner-container">' +
+          '<div class="banner"><p><strong>' + name + '</strong></p></div>' +
+          '<button id="map-picker-btn" aria-haspopup="true" aria-expanded="false" aria-controls="map-picker-panel">' +
+            SVG_CHEVRON_DOWN +
+          '</button>' +
+        '</div>' +
+      '</div>' +
+    /*'</div>' +*/
+
+      '<button id="btn-locations" class="map-toolbar-btn--small" aria-expanded="false" aria-controls="map-loclist">' + SVG_LOCATIONS + '</button>' +
     '<nav aria-label="Pages">' + NAV_LINKS + '</nav>' +
     '<!-- Nav toggle button \u2014 always shown on map pages (nav hidden at all widths) -->' +
     '<button id="btn-nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">' +
@@ -215,9 +245,14 @@ const ALL_MAPS = [
   mobileNav.setAttribute('aria-label', 'Site navigation');
   mobileNav.hidden = true;
   mobileNav.innerHTML =
+          '<button id="mobile-nav-close" aria-label="Close navigation">' + SVG_CLOSE_X + '</button>' +
+
     '<div class="mobile-nav-header">' +
-      '<button id="mobile-nav-close" aria-label="Close navigation">' + SVG_CLOSE_X + '</button>' +
       '<p class="mobile-nav-title">The Wardens of Stoneford</p>' +
+      '<div class="spacer"></div>' +
+      '<img src="../art/emblem.svg" style="height:40px;width:40px;position:absolute;top:32px;" />' +
+      //'<div class="spacer"></div>' +
+      '<div class="rights">' + FOOTER_PARAGRAPH + '</div>' + 
     '</div>' +
     '<nav aria-label="Pages">' + NAV_LINKS.replace(/><a /g, '>\n    <a ').replace('<a ', '\n    <a ') + '\n  </nav>';
 
@@ -228,20 +263,8 @@ const ALL_MAPS = [
   const main = document.createElement('main');
   main.className = 'map-page';
   main.setAttribute('aria-label', 'Interactive map of ' + name);
+  main.id = "main";
   main.innerHTML =
-    '<div class="map-toolbar">' +
-      '<div class="map-zoom-controls" role="group" aria-label="Zoom">' +
-        '<button id="btn-zoom-out" class="map-toolbar-btn" aria-label="Zoom out">' +
-          '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="13" y2="8"/></svg>' +
-        '</button>' +
-        '<button id="btn-zoom-fit" class="map-toolbar-btn map-zoom-label" aria-label="Reset zoom to fit">100%</button>' +
-        '<button id="btn-zoom-in"  class="map-toolbar-btn" aria-label="Zoom in">' +
-          '<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="7" y="1" width="2" height="14" rx="1"/><rect x="1" y="7" width="14" height="2" rx="1"/></svg>' +
-        '</button>' +
-      '</div>' +
-      '<button id="btn-locations" class="map-toolbar-btn" aria-expanded="false" aria-controls="map-loclist">\u2630 Locations</button>' +
-    '</div>' +
-
     '<div class="map-viewport-row">' +
       '<div class="map-gutter" aria-hidden="true"></div>' +
       '<div class="map-viewport" aria-label="Scroll and pan to explore the map of ' + name + '">' +
@@ -286,7 +309,7 @@ const ALL_MAPS = [
     '<!-- Locations list -->' +
     '<div id="map-loclist" role="dialog" aria-modal="true" aria-label="All locations" hidden>' +
       '<div class="loclist-header">' +
-        '<h3>Locations</h3>' +
+        '<h3 class="title">' + SVG_LOCATIONS + '<span>Locations</span></h3>' +
         '<button class="loclist-close" aria-label="Close locations list">' +
           '<svg class="loclist-close-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="7" y="1" width="2" height="14" rx="1" transform="rotate(45 8 8)"/><rect x="1" y="7" width="14" height="2" rx="1" transform="rotate(45 8 8)"/></svg>' +
         '</button>' +
@@ -435,7 +458,7 @@ const ALL_MAPS = [
 
   /* ---- <footer> ---------------------------------------------------------- */
   const footer = document.createElement('footer');
-  footer.innerHTML = '<p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. \u00a9Wizards of the Coast LLC.</p>';
+  footer.innerHTML = /*FOOTER_PARAGRAPH*/ "";
 
   /* ---- Tooltip ----------------------------------------------------------- */
   const tooltip = document.createElement('div');
@@ -447,7 +470,7 @@ const ALL_MAPS = [
   document.body.appendChild(mobileNav);
   document.body.appendChild(mobileNavBackdrop);
   document.body.appendChild(main);
-  document.body.appendChild(footer);
+  //document.body.appendChild(footer);
   document.body.appendChild(tooltip);
 
   /* ---- Mobile nav flyout logic ------------------------------------------- */
@@ -539,3 +562,8 @@ const ALL_MAPS = [
     });
   })();
 })();
+
+// Use this to jump to the main id (which is the main element)
+/*window.addEventListener("DOMContentLoaded", (e) => {
+  window.scroll(0, document.getElementById("main").offsetTop);
+});*/

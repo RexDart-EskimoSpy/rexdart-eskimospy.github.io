@@ -13,6 +13,60 @@ main.map-page { max-width: none; padding: 0; gap: 0; }
    still allowing single-finger pan and programmatic pinch-zoom on the map viewport. */
 html { touch-action: manipulation; }
 
+/* - Mobile view for header always on map pages - */
+  header{max-height: 4rem; display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center;padding:18px 16px 16px;text-align:left}
+  header::after{inset:6px}
+  header::before{display:none; grid-column:1;grid-row:1 / span 2;width:56px;height:56px;margin:0;}
+  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:center;}
+  header p{grid-column:2;margin-top:2px;font-size:15px}
+  header div.map-zoom-controls{grid-column:1;grid-row:2;margin-top: 16px; margin-left: -4px;}
+  header div.banner-box{grid-column-start:1;grid-column-end:3;grid-row:2}
+
+@media(max-width:640px) {
+  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:center;}
+  header::before{display: none;}
+}
+
+@media(max-width:320px) {
+  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(14px,6.4vw,21px);text-align:center;}
+  header::before{display: none;}
+}
+
+/* - Banner - */
+
+.banner-box {
+  display: inline-flex;
+  flex-grow: 1;
+  justify-content: center;
+  vertical-align: center;
+}
+
+.banner-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner p {
+  width: fit-content;
+  margin: 8px auto 0;
+  padding: 5px 34px 6px;
+  background: var(--crimson);
+  color: var(--cream);
+  clip-path: polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%,14px 50%);
+
+  margin: 6px 0 0;
+  font-family: 'IM Fell English SC',Georgia,serif;
+  /*font-size: 19px;*/
+  font-size: 19px;
+  color: var(--cream);
+  max-height: 24px;
+}
+
+.banner {
+  text-align: center;
+  flex-grow: 2;
+}
+
 /* ---- Toolbar ---- */
 .map-toolbar {
   max-width: none;
@@ -20,8 +74,8 @@ html { touch-action: manipulation; }
   align-items: center;
   gap: 8px;
   padding: 8px 16px;
-  background: var(--cream);
-  border-bottom: 2px solid var(--gold);
+  /*background: var(--cream);
+  border-bottom: 2px solid var(--gold);*?
   position: sticky;
   top: 0;
   /* No z-index — sticky works without it. Omitting z-index means no stacking
@@ -35,8 +89,31 @@ html { touch-action: manipulation; }
   display: flex;
   align-items: center;
   gap: 2px;
+  z-index:500;
 }
-#btn-locations { margin-left: auto; } /* push Locations to right end of toolbar */
+/*#btn-locations { margin-left: auto; } /* push Locations to right end of toolbar */
+/* Nav toggle button — always visible, above the loclist (z-index:400) so it
+   remains reachable even when the locations sidebar is open.
+   Left side chosen to avoid conflict with right-side loclist panel. */
+#btn-locations {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--gold-title);
+  cursor: pointer;
+  z-index: 500;
+}
+#btn-locations:hover { background: rgba(255,255,255,0.1); }
+
+
 /* Zoom −/+ icon buttons: fixed 32×32 square */
 #btn-zoom-out,
 #btn-zoom-in {
@@ -46,14 +123,43 @@ html { touch-action: manipulation; }
   padding: 0;
   justify-content: center;
 }
+
+/* Zoom −/+ icon buttons: fixed 24×24 square */
+#btn-zoom-out.map-toolbar-btn--small,
+#btn-zoom-in.map-toolbar-btn--small {
+  width: 24px;
+  height: 24px;
+  min-height: 24px;
+  min-width: 24px;
+  padding: 0;
+  justify-content: center;
+}
+
+#btn-zoom-fit {
+  font-weight: 600;
+  border-radius: 5px;
+  min-width: 32px;
+}
 /* Zoom % label: fixed width, text-only */
 .map-zoom-label {
   width: 52px;
   min-height: 32px;
   padding: 0;
   text-align: center;
-  font-size: 14px !important;
-  font-family: 'EB Garamond', Georgia, serif !important;
+  font-size: 19px !important;
+  /*font-family: 'EB Garamond', Georgia, serif !important;*/ /* inherit; */
+  letter-spacing: 0.02em;
+  justify-content: center;
+}
+
+/* Zoom % label: fixed width, text-only */
+.map-zoom-label.map-toolbar-btn--small {
+  width: 36px;
+  min-height: 20px;
+  padding: 0;
+  text-align: center;
+  font-size: 12px !important;
+  /*font-family: 'EB Garamond', Georgia, serif !important;*/ /* inherit; */
   letter-spacing: 0.02em;
   justify-content: center;
 }
@@ -85,6 +191,36 @@ html { touch-action: manipulation; }
   flex-direction: row;
   align-items: stretch;
 }
+
+.map-toolbar-btn--small, .map-back--small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 20px;
+  /*padding: 0 14px;*/
+  background: var(--cream);
+  border: 1px solid var(--gold);
+  color: var(--crimson);
+  text-decoration: none;
+  font-family: 'IM Fell English SC', Georgia, serif;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.map-toolbar-btn--small:hover, .map-back--small:hover {
+  background: #fff8e4;
+  border-color: var(--crimson);
+}
+.map-toolbar-btn--small img, .map-back--small img { width: 18px; height: 18px; }
+/* ---- Map viewport: scrollable/pannable ---- */
+/* Flex row: gutter | viewport | gutter — gutters are outside the viewport so
+   touches on them reach the page scroll instead of the JS pan handler. */
+.map-viewport-row {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
 .map-gutter {
   flex: 0 0 12px;
   background: var(--parchment);
@@ -112,7 +248,7 @@ html { touch-action: manipulation; }
 /* On mobile, add extra bottom breathing room for browser controls */
 @media (max-width: 899px) {
   .map-viewport {
-    height: calc(100vh - 140px);
+    height: calc(100vh - 180px);
     padding-bottom: max(env(safe-area-inset-bottom, 0px), 60px);
   }
 }
@@ -844,6 +980,9 @@ body.lightbox-open { overflow: hidden; }
 }
 #map-loclist.open { transform: translateX(0); }
 
+#map-loclist .loclist-header h3 {alignment-baseline: baseline; display:flex; gap:.5em;}
+#map-loclist .loclist-header h3 svg {height: 24px; width: 24px;}
+
 .loclist-header {
   display: flex;
   align-items: center;
@@ -861,6 +1000,9 @@ body.lightbox-open { overflow: hidden; }
   color: var(--crimson);
 }
 .loclist-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;  
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
@@ -1418,4 +1560,10 @@ button.neighbor-dropdown-entry {
   border-left-color: var(--gold-light);
   color: var(--gold-title);
   outline: none;
+}
+
+footer { display: inherit; padding-bottom: 0px;}
+
+@media(min-width:900px) {
+  footer { display: inherit; padding-bottom: 0px; }
 }
