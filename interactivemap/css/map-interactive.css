@@ -14,7 +14,10 @@ main.map-page { max-width: none; padding: 0; gap: 0; }
 html { touch-action: manipulation; }
 
 /* - Mobile view for header always on map pages - */
-  header{max-height: 5rem; display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center;padding:18px 16px 16px;text-align:left}
+  header{max-height: 5rem; display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center;padding:18px 16px 16px;text-align:left;
+  position: fixed;
+  top: 0;
+  }
   header::after{inset:6px}
   header::before{display:none; grid-column:1;grid-row:1 / span .5;width:56px;height:56px;margin:0;}
   header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:center;}
@@ -196,7 +199,7 @@ html { touch-action: manipulation; }
   font-size: 16px;
   cursor: pointer;
   transition: background .15s, border-color .15s;
-  opacity: 40%;
+  opacity: 80%;
 }
 .map-toolbar-btn:hover, .map-back:hover {
   background: #fff8e4;
@@ -246,22 +249,25 @@ html { touch-action: manipulation; }
   flex: 0 0 12px;
   background: var(--parchment);
 }
-.map-gutter:first-child {
+.map-gutter--left {
   border-right: 1px solid #b8892b;
 }
-.map-gutter:last-child {
+.map-gutter--right {
   border-left: 1px solid #b8892b;
 }
 
 .map-viewport {
+  position: sticky;
+  top: 0;
   flex: 1 1 0;
   min-width: 0;
   overflow: hidden;
-  background: var(--parchment);
+  /*background: var(--parchment);*/
   /* Height: fill remaining viewport below toolbar + site header.
      padding-bottom reserves space for mobile browser chrome + home indicator. */
-  height: calc(100vh - 180px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  height: calc(100vh - 120px);  /*Previously 180px just like mobile */
+  height: calc(100dvh - 120px);  /*Previously 180px just like mobile */
+  /*padding-bottom: env(safe-area-inset-bottom, 0px);*/
   cursor: grab;
   box-sizing: border-box;
 }
@@ -270,7 +276,7 @@ html { touch-action: manipulation; }
 @media (max-width: 899px) {
   .map-viewport {
     height: calc(100vh - 180px);
-    padding-bottom: max(env(safe-area-inset-bottom, 0px), 60px);
+    /*padding-bottom: max(env(safe-area-inset-bottom, 0px), 60px);*/
   }
 }
 
@@ -371,48 +377,53 @@ html { touch-action: manipulation; }
 
 /* ---- Detail drawer (right on desktop, bottom sheet on mobile) ---- */
 #map-drawer {
-  position: fixed;
-  z-index: 400;
+  /*position: fixed;*/
+  /*z-index: 400;*/
   background: var(--card);
   border: 2px solid var(--gold);
-  outline: 3px double var(--gold);
-  outline-offset: 3px;
+  /*outline: 3px double var(--gold);*/
+  /*outline-offset: 3px;*/
   overflow: hidden;
   display: flex;
   /* Only animate transform (open/close slide). Height/width are set directly
      during drag — no transition there or the drawer lags behind the finger. */
   transition: transform .25s ease;
-  margin-right: -5px; /* kludge to hide the sidebar completely when in non-mobile mode and no location is loaded */
 }
 /* Desktop: right-side panel — flex row: handle on left, scroll content on right */
 @media (min-width: 900px) {
   #map-drawer {
-    top: auto; right: 0; bottom: 0;
-    height: 100vh;      /* fallback for browsers without dvh */
-    height: 100dvh;     /* shrinks when mobile address bar is visible */
+    position: fixed;
+    top: var(--mobile-header-height, 117px); right: 0; bottom: 0;
+    /*height: 100vh;      /* fallback for browsers without dvh */
+    /*height: 100dvh;     /* shrinks when mobile address bar is visible */
     width: 360px;
     flex-direction: row;
     transform: translateX(100%);
     border-right: none;
+    /*min-height: calc(100vh - var(--picker-top, 0px));*/
   }
-  #map-drawer.open { transform: translateX(0); }
+  #map-drawer.open { transform: translateX(0); /*position: relative;*/ }
   /* Grip state: collapse height to header strip, anchored at bottom */
   #map-drawer.grip {
     transform: translateX(0);
     width: 360px;
     height: 64px;
+    min-height: revert;
+    opacity: 70%;
   }
-  #map-drawer.grip .drawer-scroll { overflow: hidden; }
+  #map-drawer.grip .drawer-scroll { overflow: hidden; /*min-width: revert; */ }
 }
 /* Mobile: bottom sheet — flex column: handle on top, scroll content below */
 @media (max-width: 899px) {
   #map-drawer {
+    position: fixed;
     left: 0; right: 0; bottom: 0;
     height: 60vh;
     flex-direction: column;
     transform: translateY(100%);
     border-bottom: none;
     will-change: transform;
+    min-width: 100%;
   }
   #map-drawer.open { transform: translateY(0); }
   /* Grip state: shrink height to header strip, stay at bottom */
@@ -457,9 +468,10 @@ html { touch-action: manipulation; }
 /* Inner scroll container */
 .drawer-scroll {
   flex: 1 1 0;
-  min-height: 0; /* required for flex overflow to work */
+  /*min-height: calc(100vh - var(--picker-top, 0px));*/ /*may not be needed */
   min-width: 0;
   overflow-y: auto;
+  scrollbar-width:none;
 }
 
 .drawer-header {
@@ -560,7 +572,7 @@ html { touch-action: manipulation; }
 #map-drawer.grip .drawer-close-icon {
   transform: rotate(0deg);
 }
-.drawer-body { padding: 16px 20px 24px; }
+.drawer-body { padding: 16px 20px 24px; } /* The bottom value may need to be adjusted in the future if we encounter issues with curved corner displays (iPad)*/
 .drawer-image-wrap { margin: -16px -20px 16px; position: relative; }
 .drawer-image { display: block; width: 100%; height: auto; border-bottom: 3px double var(--gold); }
 .drawer-image-caption { margin: 0; padding: 6px 20px 0; font-size: 13px; font-style: italic; color: var(--ink); opacity: .65; }

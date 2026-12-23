@@ -31,6 +31,32 @@ body::after { display: none; }
 header p a { color: var(--cream); text-decoration: underline; opacity: 0.85; }
 header p a:hover { color: #fff; opacity: 1; }
 
+/* header link data goes here */
+.header-link
+{
+  color: var(--cream, currentColor);
+  text-decoration:none;
+}
+
+.header-link:active
+{
+color: var(--gold-title);   
+
+}
+.header-link:focus-visible {
+  outline: 3px solid var(--gold-title);
+  outline-offset: 3px;
+}
+
+.header-link:hover, .header-link:focus {
+
+color: var(--gold-title);
+}
+
+.header-link:visited
+{
+  color: var(--cream, revert);
+}
 /* Chevron tab — sits below the crimson ribbon <p>, centered, as a small crimson drop-tab.
    The <p> ribbon uses clip-path which clips children; this button is a sibling of <p>
    so its click area is fully intact. */
@@ -85,11 +111,26 @@ header p a:hover { color: #fff; opacity: 1; }
   transform: translateY(-100%);
   transition: transform .25s ease;
   padding: 12px 0 8px;
-  overflow-y: auto;
+
+  /* Flex */
+  display: flex;
+  flex-direction: column;
+
+  /* Needed for scroll on #mobile-nav nav */
+  /*overflow-y: auto;
   overscroll-behavior: contain;
   max-height: 90vh;
+*/
 }
-#mobile-nav.open { transform: translateY(0); }
+#mobile-nav.open { 
+  transform: translateY(0); 
+}
+
+#mobile-nav.open nav {
+    /*top: calc(var(--nav-top, 0px) + 10px);*/
+    flex-shrink: 0;
+    justify-content: revert;
+}
 
 /* Nav flyout header row */
 #mobile-nav .mobile-nav-header {
@@ -98,9 +139,10 @@ header p a:hover { color: #fff; opacity: 1; }
   justify-content: space-between;
   padding: 0 16px 10px;
   border-bottom: 1px solid var(--gold);
-  margin-bottom: 4px;
+  /*margin-bottom: 4px;*/ /* This is the space between the bottom gold border and the <nav> element in the menu */
   gap: 16px;
   flex-direction: column;
+  flex-shrink: 0;
 }
 #mobile-nav .mobile-nav-title {
   font-family: 'IM Fell English SC', Georgia, serif;
@@ -139,8 +181,25 @@ header p a:hover { color: #fff; opacity: 1; }
 #mobile-nav nav {
   display: flex !important;
   flex-direction: column;
-  padding: 4px 0;
+  /*padding: var(--nav-top,120px) 0 4px;*/
+  /*padding: 120px 0 4px;*/
+
+  /* Keep the menu on the left except in mobile */
+  width: 100%;
+  max-width: none;
+  max-height: calc(100dvh - var(--nav-top, 0px));
+  overflow-y:auto;
+  scroll-behavior: auto;
+  scrollbar-width:none;
+  flex-wrap:nowrap;
+  
 }
+
+@media (min-width: 1140px) {
+  #mobile-nav nav { max-width: none }
+}
+
+
 #mobile-nav nav a {
   display: flex;
   align-items: center;
@@ -178,16 +237,32 @@ header p a:hover { color: #fff; opacity: 1; }
   inset: 0;
   background: rgba(42,22,12,0.5);
   z-index: 9490;
-  touch-action: none;
+  touch-action:pan-y;
 }
 #mobile-nav-backdrop.open { display: block; }
 
-#mobile-nav .mobile-nav-header .rights {
+#mobile-nav .mobile-nav-header .rights, .rights{
   color: var(--gold);
   font-size: 14px;
   flex-shrink: 2;
   justify-content: center;
   font-weight: 600;
+  padding: 0 12px;
+}
+
+#mobile-nav nav *:last-child { /* Allows some room on the last element to see the item (i.e. curved corners on tablet) */
+  margin-bottom:30px;
+}
+
+@media (max-width: 640px) {
+  #mobile-nav {
+    height: 100%;
+    max-height: revert;
+  }
+
+  #mobile-nav nav {
+
+  }
 }
 
 .spacer {
@@ -234,7 +309,7 @@ header p a:hover { color: #fff; opacity: 1; }
 #map-picker-panel {
   display: none;
   position: fixed;
-  top: var(--picker-top, 0px);
+  top: 0;
   left: 0;
   right: 0;
   z-index: 9400;
@@ -250,8 +325,10 @@ header p a:hover { color: #fff; opacity: 1; }
   overflow-y: auto;
   max-height: calc(100% - var(--picker-top, 0px));
   scroll-behavior: auto;
+  scrollbar-width:none;
 }
 #map-picker-panel.open {
+  top: var(--picker-top, 0px);
   display: flex;
   transform: translateY(0);
   opacity: 1;
@@ -298,4 +375,7 @@ header p a:hover { color: #fff; opacity: 1; }
 }
 .map-picker-icon--empty {
   /* blank slot — takes same space as icon slot */
+}
+#map-picker-panel:last-child { /* Allows some room on the last element to see the item (i.e. curved corners on tablet) */
+  margin-bottom:6px;
 }

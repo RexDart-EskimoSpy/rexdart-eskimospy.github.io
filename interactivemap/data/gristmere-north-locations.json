@@ -352,6 +352,7 @@
       "id": 17,
       "name": "The Crypt of 100 Kings",
       "type": "ruin",
+      "hotspot": "legend",
       "desc": "The Flannish ruins south of Morrowick said to be a tomb the Flan had constructed long ago.",
       "coords": [
         261,
@@ -379,7 +380,11 @@
         "[The Crypt of 100 Kings](map-morrowick.html#location-20) — See more of the story here",
         "[Chronicle IV - The Weight Is Yours Now](../chronicle-6.html) — Additional info on the party's adventure in the crypt."
       ],
-      "slug": "crypt-of-100-kings"
+      "slug": "crypt-of-100-kings",
+      "gm": {
+        "hidden": false,
+        "status": "ready"
+      }
     }    
   ]
   

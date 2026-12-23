@@ -132,6 +132,8 @@ const ALL_MAPS = [
       '<path d="M12 11c2 2 2 5 0 5s-2-3 0-5z"/>' +
     '</svg>'
 
+  const FOOTER_PARAGRAPH =
+  '<p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. \u00a9Wizards of the Coast LLC.</p>';
 
   const NAV_LINKS =
     '<a href="../index.html">Great Hall</a>' +
@@ -142,11 +144,10 @@ const ALL_MAPS = [
     '<a href="../maps.html" aria-current="page">Map Room</a>' +
     '<a href="../handouts.html">Handouts</a>' +
     '<a href="../lore.html">World Lore</a>' +
-    '<a href="../gods.html">The Gods</a>';
+    '<a href="../gods.html">The Gods</a>' + 
+    '<div class="rights">' + FOOTER_PARAGRAPH + '</div>';
 
-  const FOOTER_PARAGRAPH =
-  '<p>The Wardens of Stoneford is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. \u00a9Wizards of the Coast LLC.</p>';
-
+  
   /* ---- Nav icon stylesheet -----------------------------------------------
      css/nav-icons.css is the single source of truth for nav icon paths.
      Inject it as a <link> so the browser resolves URLs relative to the HTML
@@ -248,11 +249,12 @@ const ALL_MAPS = [
           '<button id="mobile-nav-close" aria-label="Close navigation">' + SVG_CLOSE_X + '</button>' +
 
     '<div class="mobile-nav-header">' +
-      '<p class="mobile-nav-title">The Wardens of Stoneford</p>' +
-      '<div class="spacer"></div>' +
-      '<img src="../art/emblem.svg" style="height:40px;width:40px;position:absolute;top:32px;" />' +
+      '<p class="mobile-nav-title"><a class="header-link" href="/index.html">The Wardens of Stoneford</a></p>' +
+      '<div class="spacer" style="height: 0;">' + 
+      '<img src="../art/emblem.svg" style="height:40px;width:40px;position:relative;top:-10px;padding-left:2px;z-index:500;" />' +
+      '</div>' +
       //'<div class="spacer"></div>' +
-      '<div class="rights">' + FOOTER_PARAGRAPH + '</div>' + 
+
     '</div>' +
     '<nav aria-label="Pages">' + NAV_LINKS.replace(/><a /g, '>\n    <a ').replace('<a ', '\n    <a ') + '\n  </nav>';
 
@@ -266,7 +268,7 @@ const ALL_MAPS = [
   main.id = "main";
   main.innerHTML =
     '<div class="map-viewport-row">' +
-      '<div class="map-gutter" aria-hidden="true"></div>' +
+      '<div class="map-gutter map-gutter--left" aria-hidden="true"></div>' +
       '<div class="map-viewport" aria-label="Scroll and pan to explore the map of ' + name + '">' +
         '<div class="map-frame">' +
           '<div id="map-band-top"></div>' +
@@ -279,28 +281,33 @@ const ALL_MAPS = [
           '<div id="map-band-bottom"></div>' +
         '</div>' +
       '</div>' +
-      '<div class="map-gutter" aria-hidden="true"></div>' +
+
+      
+      '<div class="map-gutter map-gutter--right" aria-hidden="true"></div>' +
+
+      '<!-- Detail drawer -->' +
+      '<div id="map-drawer" role="dialog" aria-modal="true" aria-label="Location details" hidden>' +
+        '<div class="drawer-resize-handle" aria-hidden="true"></div>' +
+        '<div class="drawer-scroll">' +
+          '<div class="drawer-header">' +
+            '<h3 id="drawer-title"></h3>' +
+            '<div class="drawer-header-actions">' +
+              '<button class="drawer-locs-btn" aria-label="Open locations list" aria-controls="map-loclist" title="Locations">' +
+                '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0"/><path d="M7 8h10l-1 11H8z"/><path d="M6 21h12"/><path d="M12 11c2 2 2 5 0 5s-2-3 0-5z"/></svg>' +
+              '</button>' +
+              '<button class="drawer-focus-btn" aria-label="Reset map to overview" title="Reset overview"></button>' +
+              '<button class="drawer-close" aria-label="Close location details">' +
+                '<svg class="drawer-close-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="7" y="1" width="2" height="14" rx="1"/><rect x="1" y="7" width="14" height="2" rx="1"/></svg>' +
+              '</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="drawer-body" id="drawer-body"></div>' +
+        '</div>' +
+      '</div>' +
+      
     '</div>' +
 
-    '<!-- Detail drawer -->' +
-    '<div id="map-drawer" role="dialog" aria-modal="true" aria-label="Location details" hidden>' +
-      '<div class="drawer-resize-handle" aria-hidden="true"></div>' +
-      '<div class="drawer-scroll">' +
-        '<div class="drawer-header">' +
-          '<h3 id="drawer-title"></h3>' +
-          '<div class="drawer-header-actions">' +
-            '<button class="drawer-locs-btn" aria-label="Open locations list" aria-controls="map-loclist" title="Locations">' +
-              '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0"/><path d="M7 8h10l-1 11H8z"/><path d="M6 21h12"/><path d="M12 11c2 2 2 5 0 5s-2-3 0-5z"/></svg>' +
-            '</button>' +
-            '<button class="drawer-focus-btn" aria-label="Reset map to overview" title="Reset overview"></button>' +
-            '<button class="drawer-close" aria-label="Close location details">' +
-              '<svg class="drawer-close-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="7" y="1" width="2" height="14" rx="1"/><rect x="1" y="7" width="14" height="2" rx="1"/></svg>' +
-            '</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="drawer-body" id="drawer-body"></div>' +
-      '</div>' +
-    '</div>' +
+
 
     '<div id="map-drawer-grip" aria-label="Reopen location details" role="button" tabindex="0" hidden>' +
       '<span id="drawer-grip-label"></span>' +
@@ -484,6 +491,8 @@ const ALL_MAPS = [
     function openNav() {
       panel.hidden = false;
       panel.removeAttribute('hidden');
+      const headerBottom = (document.querySelector('#mobile-nav .mobile-nav-header').getBoundingClientRect().height);
+      document.documentElement.style.setProperty('--nav-top', headerBottom + 'px');
       requestAnimationFrame(() => panel.classList.add('open'));
       backdrop.classList.add('open');
       btn.setAttribute('aria-expanded', 'true');
@@ -503,12 +512,14 @@ const ALL_MAPS = [
     backdrop.addEventListener('click', closeNav);
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
 
-    panel.querySelectorAll('nav a').forEach(a => a.addEventListener('click', closeNav));
+    panel.querySelectorAll('nav *').forEach(a => a.addEventListener('click', closeNav));
 
     // Block touch scroll from bleeding through to the map/page behind the panel.
     // overscroll-behavior:contain only works when the element itself scrolls;
     // when content is short, preventDefault on touchmove is the reliable fix.
+    // Bugged Code, scrolling is blocked unless you hold down the touch for a beat and then scroll, will be disabled for now.
     panel.addEventListener('touchmove', e => {
+      /*
       const atTop    = panel.scrollTop === 0;
       const atBottom = panel.scrollTop + panel.clientHeight >= panel.scrollHeight - 1;
       const goingUp   = e.touches[0].clientY > (panel._lastTouchY || e.touches[0].clientY);
@@ -516,9 +527,9 @@ const ALL_MAPS = [
       if ((atTop && goingUp) || (atBottom && goingDown)) {
         e.preventDefault();
       }
-      panel._lastTouchY = e.touches[0].clientY;
+      panel._lastTouchY = e.touches[0].clientY;*/
     }, { passive: false });
-    panel.addEventListener('touchstart', e => { panel._lastTouchY = e.touches[0].clientY; }, { passive: true });
+    panel.addEventListener('touchstart', e => { /*panel._lastTouchY = e.touches[0].clientY; */}, { passive: true });
   })();
 
   /* ---- Map-picker dropdown logic ----------------------------------------- */
